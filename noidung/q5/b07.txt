@@ -1,0 +1,79 @@
+# 7|成语故事|Chuyện thành ngữ
+s: 根本, 不管…都…, 既然…就…, 其中, 偷偷; ba truyện thành ngữ
+g: Đọc hiểu và kể lại truyện thành ngữ
+g: Dùng 不管…都…, 既然…就…
+V
+成语|d|thành ngữ (thành ngữ)
+国王|d|vua (quốc vương)
+滥竽充数|tn|trà trộn cho đủ số (lạm vu sung số)|làn yú chōng shù
+乐器|d|nhạc cụ (nhạc khí)|yuè qì
+乐队|d|dàn nhạc (nhạc đội)|yuè duì
+合奏|đ|hòa tấu (hợp tấu)
+独奏|đ|độc tấu (độc tấu)
+吹|đ|thổi; khoác lác (xuy)
+吹牛|lh|khoác lác (xuy ngưu)
+根本|p|hoàn toàn (không) (căn bản)
+混|đ|trà trộn (hỗn)
+吓|đ|dọa, sợ (hách)|xià
+溜|đ|lẻn, chuồn (lưu)|liū
+自相矛盾|tn|tự mâu thuẫn (tự tương mâu thuẫn)
+矛|d|cái mâu, giáo (mâu)
+盾|d|cái khiên (thuẫn)
+从前|d|ngày xưa (tòng tiền)
+顾客|d|khách hàng (cố khách)
+举|đ|giơ (cử)
+坚固|t|chắc chắn (kiên cố)
+锋利|t|sắc bén (phong lợi)
+刺|đ|đâm (thích)
+不管|n|bất kể (bất quản)
+其中|d|trong đó (kỳ trung)
+既然|n|đã … thì (ký nhiên)
+刻舟求剑|tn|khắc thuyền tìm gươm (khắc chu cầu kiếm)
+剑|d|gươm (kiếm)
+记号|d|dấu (ký hiệu)
+岸|d|bờ (ngạn)
+偷偷|p|lén lút (thâu thâu)
+G 根本 + 不 / 没|Phủ định triệt để
+> "Hoàn toàn không, căn bản là không".
+他根本不会吹这种乐器。|Anh ta hoàn toàn không biết thổi nhạc cụ này.
+G 不管…都…|不管 + (từ nghi vấn / A 还是 B / A 不 A) + 都 / 也 …
+> "Bất kể …": sau 不管 phải có nhiều khả năng.
+不管天气好不好，他都去跑步。|Bất kể thời tiết tốt hay không, anh ấy đều đi chạy.
+不管多难，我也要学下去。|Dù khó đến đâu tôi cũng học tiếp.
+G 既然…就…|既然 + sự thật đã rõ，(chủ ngữ) + 就 + kết luận
+> "Đã … thì …". Khác 因为 (nêu nguyên nhân khách quan).
+既然你不舒服，就早点儿休息吧。|Đã khó chịu thì nghỉ sớm đi.
+G 其中|…，其中 + …
+> "Trong số đó", không đứng sau danh từ như 里.
+我们班有二十个学生，其中八个是女生。|Lớp tôi có 20 học sinh, trong đó 8 bạn nữ.
+R Lạm vu sung số
+从前有一个国王，喜欢听吹竽，而且一定要听合奏。|Ngày xưa có một vị vua thích nghe thổi vu, mà nhất định phải nghe hòa tấu.
+他的乐队有三百人，其中有一个姓南郭的先生，根本不会吹竽。|Dàn nhạc của ông có ba trăm người, trong đó có một ông họ Nam Quách, hoàn toàn không biết thổi vu.
+每次合奏的时候，他就混在里边，装出很入迷的样子，国王一点儿也没发现。|Mỗi lần hòa tấu, ông ta trà trộn vào trong, giả vờ say mê, vua không hề phát hiện.
+后来，老国王死了，他的儿子当了国王。|Về sau vua già mất, con trai lên ngôi.
+新国王也喜欢听吹竽，不过他喜欢听独奏，让他们一个一个地吹。|Vua mới cũng thích nghe thổi vu, nhưng thích nghe độc tấu, bảo họ thổi từng người một.
+南郭先生吓坏了，只好偷偷地溜走了。|Ông Nam Quách sợ quá, đành lén chuồn mất.
+R Tự mâu thuẫn
+有一个人在街上卖矛和盾。|Có một người bán mâu và khiên trên phố.
+他举起盾喊：“我的盾最坚固，不管多锋利的矛都刺不透！”|Anh ta giơ khiên lên rao: "Khiên của tôi chắc nhất, dù mâu sắc đến đâu cũng không đâm thủng!"
+一会儿，他又举起矛喊：“我的矛最锋利，不管多坚固的盾都刺得透！”|Lát sau, anh ta lại giơ mâu lên rao: "Mâu của tôi sắc nhất, dù khiên chắc đến đâu cũng đâm thủng!"
+一位顾客问：“既然这样，用你的矛刺你的盾，结果会怎么样呢？”|Một người khách hỏi: "Đã thế thì lấy mâu của anh đâm khiên của anh, kết quả sẽ thế nào?"
+那个人一句话也说不出来。|Người kia không nói nên lời.
+R Khắc thuyền tìm gươm
+有个人坐船过河，不小心把剑掉到河里去了。|Có người đi thuyền qua sông, không cẩn thận làm rơi gươm xuống sông.
+他马上在船上刻了一个记号，说：“我的剑是从这儿掉下去的。”|Anh ta lập tức khắc một dấu trên thuyền, nói: "Gươm của tôi rơi từ chỗ này."
+船到岸边以后，他才从有记号的地方跳下水去找剑。|Thuyền cập bờ, anh ta mới nhảy xuống nước tìm gươm từ chỗ có dấu.
+船已经走了很远，剑却没有动，他怎么找得到呢？|Thuyền đã đi rất xa mà gươm thì không di chuyển, sao anh ta tìm được?
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Vì sao ông Nam Quách bỏ trốn?|bị ốm|*vua mới bắt thổi từng người|bị đuổi
+?@R2|Người bán hàng bị hỏi khó vì điều gì?|bán đắt|*lời nói tự mâu thuẫn|hàng hỏng
+?@R3|Vì sao không tìm được gươm?|gươm bị trộm|nước quá sâu|*thuyền đã đi còn gươm vẫn ở chỗ cũ
+X read|Chọn thành ngữ hợp tình huống
+?|Không biết hát nhưng đứng trong dàn hợp xướng mấp máy môi.|*滥竽充数|自相矛盾|刻舟求剑
+?|Vừa nói "tôi không bao giờ nói dối" vừa kể mình hay nói dối.|滥竽充数|*自相矛盾|刻舟求剑
+?|Dùng cách cũ, không để ý hoàn cảnh đã thay đổi.|滥竽充数|自相矛盾|*刻舟求剑
+X read|Chọn từ thích hợp
+?|___你去不去，我都要去。|既然|*不管|其中
+?|___你知道错了，就应该改。|*既然|不管|根本
+?|我___不认识他，怎么会骗他呢？|*根本|其中|既然
+E Kể lại bằng lời của bạn một truyện thành ngữ và nêu bài học (8–10 câu).|我想介绍一个成语故事，叫“刻舟求剑”。从前，有一个人坐船过河，不小心把剑掉到水里去了。他一点儿也不着急，在船上刻了一个记号，说：“既然剑是从这儿掉下去的，就从这儿找吧。”船到了岸边，他跳下水去找，可是根本找不到。为什么呢？因为船走了，剑却没有走。这个故事告诉我们，情况变了，方法也要改变。不管做什么事，都不能只用老办法。|Tôi muốn giới thiệu một truyện thành ngữ tên là "Khắc thuyền tìm gươm". Ngày xưa có người đi thuyền qua sông, không cẩn thận làm rơi gươm xuống nước. Anh ta chẳng sốt ruột chút nào, khắc một dấu trên thuyền, nói: "Đã rơi từ đây thì tìm từ đây." Thuyền đến bờ, anh ta nhảy xuống tìm, nhưng hoàn toàn không thấy. Vì sao? Vì thuyền đã đi mà gươm thì không. Câu chuyện nói với chúng ta: tình hình thay đổi thì cách làm cũng phải đổi. Bất kể làm việc gì cũng không thể chỉ dùng cách cũ.

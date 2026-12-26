@@ -1,0 +1,73 @@
+# 5|这是王老师|Đây là thầy giáo Vương
+s: Thanh mẫu zh ch sh r; câu 是; mời khách, cảm ơn
+p: 37–45
+g: Đọc đúng âm uốn lưỡi zh ch sh r và phân biệt với z c s
+g: Giới thiệu người với 这是…
+g: Mời khách vào nhà, cảm ơn và đáp lại
+S 🔤 Ngữ âm: âm uốn lưỡi zh ch sh r
+<table class="grid-table cmp"><tr><td>zh</td><td>gần "tr" miền Nam, không bật hơi: [[这 zhè]] [[中 zhōng]]</td></tr><tr><td>ch</td><td>như zh, bật hơi mạnh: [[茶 chá]] [[吃 chī]]</td></tr><tr><td>sh</td><td>gần "s" uốn lưỡi: [[是 shì]] [[十 shí]]</td></tr><tr><td>r</td><td>gần "r" nhẹ, không rung: [[日 rì]] [[人 rén]]</td></tr><tr><td>zhi chi shi ri</td><td>chữ i đọc gần "ư", lưỡi vẫn cong: [[知 zhī]] [[吃 chī]] [[是 shì]] [[日 rì]]</td></tr></table>
+<h3>Phân biệt lưỡi thẳng và lưỡi cong</h3>
+<table class="grid-table"><tr><th>z c s</th><th>zh ch sh</th></tr><tr><td>[[字 zì]]</td><td>[[至 zhì]]</td></tr><tr><td>[[四 sì]]</td><td>[[是 shì]]</td></tr><tr><td>[[三 sān]]</td><td>[[山 shān]]</td></tr><tr><td>[[草 cǎo]]</td><td>[[炒 chǎo]]</td></tr></table>
+V
+这|đt|đây, này (giá)
+是|đ|là (thị)
+老师|d|thầy, cô giáo (lão sư)
+您|đt|ngài, ông, bà (kính trọng)
+请|đ|mời, xin (thỉnh)
+进|đ|vào (tiến)
+坐|đ|ngồi (tọa)
+喝|đ|uống (hát)
+茶|d|trà (trà)
+谢谢|đ|cảm ơn (tạ tạ)
+不客气|c|không có gì, đừng khách sáo
+工作|dđ|công việc; làm việc (công tác)
+身体|d|sức khỏe, thân thể (thân thể)
+十|s|mười (thập)
+日|d|ngày, mặt trời (nhật)
+王|r|họ Vương
+G Câu với 是|A + 是 + B
+> 是 nối hai danh từ, giống "là". Phủ định: 不是 (bú shì). Hỏi: …是…吗？
+这是王老师。|Đây là thầy Vương.
+他是我哥哥。|Anh ấy là anh trai tôi.
+这不是茶。|Đây không phải là trà.
+! Chức danh đứng <b>sau</b> họ: 王老师 (thầy Vương), không nói 老师王.
+G Lời mời lịch sự với 请|请 + động từ
+> 请 đặt đầu câu, dùng khi mời hoặc yêu cầu lịch sự.
+请进！|Mời vào!
+请坐！|Mời ngồi!
+请喝茶！|Mời uống trà!
+G Hỏi thăm sức khỏe, công việc|身体好吗？ · 工作忙吗？
+> Với người lớn tuổi hoặc thầy cô dùng 您 thay 你.
+您身体好吗？|Ông có khỏe không ạ?
+你工作忙吗？|Công việc của bạn có bận không?
+D Khách đến nhà|Con giới thiệu mẹ với thầy giáo.
+学生|王老师，您好！这是我妈妈。|Chào thầy Vương ạ! Đây là mẹ em.
+老师|您好！请进！请坐！|Chào chị! Mời vào! Mời ngồi!
+妈妈|谢谢！|Cảm ơn thầy!
+老师|不客气，请喝茶。|Đừng khách sáo, mời chị uống trà.
+D Hỏi thăm
+妈妈|您工作忙吗？|Công việc của thầy có bận không?
+老师|不太忙。您身体好吗？|Không bận lắm. Chị có khỏe không?
+妈妈|很好，谢谢您！|Rất khỏe, cảm ơn thầy!
+X listen|Nghe và chọn pinyin đúng (lưỡi thẳng hay lưỡi cong)
+?是||sì|*shì
+?四||*sì|shì
+?茶||cá|*chá|zhá
+?这||zè|*zhè|chè
+?山||sān|*shān
+?日||*rì|shì|lì
+X listen|Nghe hội thoại và chọn đáp án
+?@D1|Người học sinh giới thiệu ai?|bố|*mẹ|anh trai
+?@D1|Thầy giáo mời uống gì?|*trà|bia|nước
+?@D2|Công việc của thầy thế nào?|rất bận|*không bận lắm|rất khỏe
+X read|Chọn câu đáp phù hợp
+?|谢谢！|没关系！|*不客气！|对不起！
+?|对不起！|*没关系！|不客气！|谢谢！
+?|您身体好吗？|很忙。|*很好，谢谢！|请坐。
+?|Đây là thầy Vương.|这是老师王。|*这是王老师。|这王老师是。
+X write|Điền chữ Hán
+_这___王老师。|是|là
+_请___茶。|喝|uống
+_你工作___吗？|忙|bận
+_不___气！|客|đừng khách sáo
+C <p>Người Trung Quốc mời trà ngay khi khách đến. Khi được rót trà, người miền Nam Trung Quốc thường gõ nhẹ hai ngón tay xuống bàn để cảm ơn.</p>

@@ -1,0 +1,76 @@
+# 26|田芳去哪儿了|Điền Phương đi đâu rồi
+s: Trợ từ ngữ khí 了; 不是…吗; 又 và 再
+g: Kể việc đã xảy ra với 了 cuối câu, phủ định 没
+g: Phân biệt 又 (đã lặp lại) và 再 (sẽ lặp lại)
+g: Nói chuyện điện thoại
+V
+喂|th|a lô (uy)|wéi
+阿姨|d|cô, dì (a di)
+中学|d|trường trung học (trung học)
+出国|lh|ra nước ngoài (xuất quốc)
+关机|lh|tắt máy (quan cơ)
+开机|lh|mở máy (khai cơ)
+对了|c|à phải rồi
+忘|đ|quên (vong)
+响|đ|kêu, reo (hưởng)
+踢|đ|đá (thích)
+足球|d|bóng đá (túc cầu)
+队|d|đội (đội)
+赢|đ|thắng (doanh)
+输|đ|thua (thâu)
+比|đ|so; tỉ số (tỉ)
+祝贺|đ|chúc mừng (chúc hạ)
+已经|p|đã (dĩ kinh)
+托福|d|TOEFL
+考|đ|thi (khảo)
+考试|lh|thi; kỳ thi (khảo thí)
+陪|đ|đi cùng, bầu bạn (bồi)
+得|đ|được, giành được (đắc)|dé
+满分|d|điểm tối đa (mãn phân)
+奖学金|d|học bổng (tưởng học kim)
+送行|lh|tiễn (tống hành)
+见面|lh|gặp mặt (kiến diện)
+成功|đ|thành công (thành công)
+一路平安|tn|thượng lộ bình an
+G Trợ từ ngữ khí 了|Câu + 了 · Phủ định: 没(有) + động từ (bỏ 了)
+> Đặt ở <b>cuối câu</b>, khẳng định việc đã xảy ra. Khi phủ định dùng 没 và <b>bỏ 了</b>. Hỏi: …了吗？ hoặc …了没有？
+你昨天去哪儿了？|Hôm qua bạn đi đâu?
+我去商店买衣服了。|Tôi đi cửa hàng mua quần áo.
+昨天我没去上课。|Hôm qua tôi không đi học.
+你吃饭了没有？|Bạn ăn cơm chưa?
+G 不是…吗？|Câu phản vấn khẳng định
+> "Chẳng phải … sao?" Người nói nhấn mạnh điều đã biết.
+你不是想出国吗？|Chẳng phải bạn muốn ra nước ngoài sao?
+G 又 và 再|又 + động từ + 了 (đã lặp lại) · 再 + động từ (sẽ lặp lại)
+> Cả hai đều là "lại".
+他昨天没来，今天又没来。|Hôm qua anh ấy không đến, hôm nay lại không đến.
+他不在，你晚上再打吧。|Anh ấy không có nhà, tối bạn gọi lại nhé.
+D Tìm Tiểu Vũ
+阿兰|喂！阿姨，您好！我是阿兰，小雨在家吗？|A lô! Cháu chào cô! Cháu là A Lan, Tiểu Vũ có nhà không ạ?
+阿姨|小雨不在，她去中学同学家了。|Tiểu Vũ không có nhà, nó sang nhà bạn học cấp ba rồi.
+阿兰|她什么时候回来？|Khi nào bạn ấy về ạ?
+阿姨|她没说。你打她的手机吧。|Nó không nói. Cháu gọi di động cho nó đi.
+阿兰|我打了，但是她关机了。|Cháu gọi rồi, nhưng bạn ấy tắt máy.
+阿姨|那你晚上再打吧。|Thế tối cháu gọi lại nhé.
+D Lại đi đá bóng à
+小雨|昨天下午你去哪儿了？手机响了，你怎么不接？|Chiều qua bạn đi đâu? Điện thoại reo sao bạn không nghe?
+小龙|对不起，我去踢足球了，没带手机。|Xin lỗi, mình đi đá bóng, không mang điện thoại.
+小雨|你又去踢足球了！你们队赢了还是输了？|Bạn lại đi đá bóng rồi! Đội bạn thắng hay thua?
+小龙|我们队赢了，二比一。|Đội mình thắng, 2–1.
+小雨|祝贺你们！对了，你不是要考托福吗？报名了没有？|Chúc mừng các bạn! À phải rồi, chẳng phải bạn định thi TOEFL sao? Đăng ký chưa?
+小龙|已经报名了。|Đăng ký rồi.
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|Tiểu Vũ đã đi đâu?|cửa hàng|*nhà bạn học|trường học
+?@D1|Vì sao A Lan không gọi được di động?|sai số|không ai nghe|*máy đã tắt
+?@D2|Đội của Tiểu Long thế nào?|*thắng 2–1|thua 1–2|hòa
+?@D2|Tiểu Long đã đăng ký thi TOEFL chưa?|*rồi|chưa
+X read|Chọn 又 hay 再
+?|他昨天来了，今天___来了。|*又|再
+?|请你___说一遍。|又|*再
+?|我明天___去看他。|又|*再
+?|你怎么___没来上课？|*又|再
+X read|Chọn câu đúng
+?|Hôm qua tôi không đi học.|昨天我不去上课了。|*昨天我没去上课。|昨天我没去上课了。
+?|Bạn ăn cơm chưa?|你吃饭没有了？|*你吃饭了没有？|你没有吃饭了？
+?|Chẳng phải bạn là sinh viên sao?|*你不是学生吗？|你是不学生吗？|你是学生不是了？
+E Kể bạn đã làm gì hôm qua (5–6 câu, dùng 了 cuối câu và 没).|昨天是星期天，我没去上课。上午我去超市买东西了。下午我跟朋友一起去踢足球了，我们队赢了，大家都很高兴。晚上我没看电视，在家复习课文了。|Hôm qua là chủ nhật, tôi không đi học. Buổi sáng tôi đi siêu thị mua đồ. Buổi chiều tôi đi đá bóng cùng bạn, đội tôi thắng, mọi người đều rất vui. Buổi tối tôi không xem ti vi, ở nhà ôn bài khóa.

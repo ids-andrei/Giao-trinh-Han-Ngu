@@ -1,0 +1,76 @@
+# 11|我看见了飞碟|Tôi đã nhìn thấy đĩa bay
+s: 只见, 不约而同, 无奈, tính từ + 下去 / 下来, 渐渐, 彼此
+g: Tả cảnh tượng và diễn biến nhanh
+g: Dùng 只见, 不约而同, tính từ + 下来
+V
+飞碟|d|đĩa bay (phi điệp)
+森林|d|rừng (sâm lâm)
+草原|d|thảo nguyên (thảo nguyên)
+味道|d|mùi vị (vị đạo)
+鲜美|t|tươi ngon (tiên mỹ)
+激动|t|xúc động, kích động (kích động)
+太阳|d|mặt trời (thái dương)|tài yáng
+作家|d|nhà văn (tác gia)
+急促|t|gấp gáp (cấp xúc)
+连忙|p|vội vàng (liên mang)
+不约而同|tn|không hẹn mà cùng
+天空|d|bầu trời (thiên không)|tiān kōng
+只见|đ|chỉ thấy (chỉ kiến)|zhǐ jiàn
+巨大|t|khổng lồ (cự đại)
+耀眼|t|chói mắt (diệu nhãn)
+明显|t|rõ rệt (minh hiển)
+神奇|t|thần kỳ (thần kỳ)
+无奈|đ|đành chịu; tiếc rằng (vô nại)
+难得|t|hiếm có (nan đắc)|nán dé
+直|p|thẳng; cứ (trực)
+降落|đ|hạ xuống (giáng lạc)|jiàng luò
+星星|d|ngôi sao (tinh tinh)|xīng xing
+速度|d|tốc độ (tốc độ)
+渐渐|p|dần dần (tiệm tiệm)
+恢复|đ|khôi phục (khôi phục)
+彼此|đt|lẫn nhau (bỉ thử)
+宇宙|d|vũ trụ (vũ trụ)
+地球|d|trái đất (địa cầu)
+存在|đ|tồn tại (tồn tại)
+生物|d|sinh vật (sinh vật)
+无数|t|vô số (vô số)|wú shù
+G 只见|只见 + cảnh trước mắt
+> "Chỉ thấy …", dùng trong văn kể để dẫn cảnh vừa đập vào mắt. Chủ ngữ thường lược bỏ.
+他打开门，只见外边站着一个人。|Anh ấy mở cửa, chỉ thấy bên ngoài có một người đứng.
+G Tính từ + 下来 / 下去 / 起来|安静下来 · 冷下去 · 亮起来
+> 下来: từ động sang tĩnh, từ sáng sang tối. 下去: tiếp tục như thế. 起来: bắt đầu tăng.
+天渐渐黑下来了。|Trời dần tối lại.
+这样下去，身体会坏的。|Cứ thế này sức khỏe sẽ hỏng.
+G 不约而同|不约而同(地) + động từ
+> Nhiều người cùng làm giống nhau mà không hẹn trước.
+听到这个消息，大家不约而同地笑了。|Nghe tin này, mọi người không hẹn mà cùng cười.
+G 无奈|Vế 1，无奈 + lý do bất khả kháng
+> "Tiếc rằng, khổ nỗi".
+我很想去，无奈没有时间。|Tôi rất muốn đi, tiếc là không có thời gian.
+R Tôi đã nhìn thấy đĩa bay
+那年夏天，我和几位作家去新疆旅行。|Mùa hè năm đó, tôi cùng mấy nhà văn đi du lịch Tân Cương.
+那里有美丽的森林和草原，羊肉的味道非常鲜美，我们好像到了仙境。|Ở đó có rừng và thảo nguyên tươi đẹp, thịt cừu vị rất ngon, chúng tôi như lạc vào cõi tiên.
+一天傍晚，太阳下山了，天渐渐黑下来，大家坐在草地上聊天儿。|Một buổi chiều tối, mặt trời xuống núi, trời dần tối, mọi người ngồi trò chuyện trên bãi cỏ.
+忽然，外边有人急促地喊：“快来看啊！天上有东西！”|Bỗng có người gọi gấp: "Mau ra xem! Trên trời có cái gì kìa!"
+我们连忙跑过去，不约而同地抬起头来。|Chúng tôi vội chạy tới, không hẹn mà cùng ngẩng đầu.
+只见天空中有一个巨大的、发亮的圆东西，它的光非常耀眼。|Chỉ thấy trên bầu trời có một vật tròn khổng lồ phát sáng, ánh sáng của nó vô cùng chói mắt.
+它转着转着，速度明显慢下来，好像要降落。|Nó quay mãi, tốc độ chậm lại rõ rệt, như sắp hạ xuống.
+我激动得说不出话来，想把它拍下来，无奈照相机放在屋里了。|Tôi xúc động nói không nên lời, muốn chụp lại, tiếc là máy ảnh để trong nhà.
+几分钟以后，它越飞越高，变成了一颗小星星，最后不见了。|Mấy phút sau, nó càng bay càng cao, biến thành một ngôi sao nhỏ, cuối cùng biến mất.
+草原恢复了安静，我们彼此看着，谁也没说话。|Thảo nguyên trở lại yên tĩnh, chúng tôi nhìn nhau, không ai nói gì.
+宇宙里有无数的星星，除了地球以外，别的地方到底有没有生物存在呢？|Trong vũ trụ có vô số vì sao, ngoài trái đất ra, nơi khác rốt cuộc có sinh vật tồn tại không?
+那天晚上，我翻来覆去睡不着{zháo}，那个神奇的情景，我永远忘不了。|Đêm đó tôi trằn trọc không ngủ được, cảnh tượng thần kỳ ấy tôi mãi không quên.
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Chuyện xảy ra ở đâu?|Bắc Kinh|*Tân Cương|Vân Nam
+?@R1|Vật thể trông thế nào?|*tròn, khổng lồ, phát sáng|dài, màu đen|nhỏ như con chim
+?@R1|Vì sao tác giả không chụp được ảnh?|trời tối|máy hỏng|*máy ảnh để trong nhà
+X read|Chọn từ thích hợp
+?|我推开窗户，___外边下着大雪。|*只见|无奈|彼此
+?|我想帮你，___我也不会。|只见|*无奈|渐渐
+?|教室里慢慢安静___了。|起来|*下来|出来
+?|老师一说完，大家___地站起来。|彼此|无数|*不约而同
+X write|Điền từ
+_春天到了，天气渐渐暖和___了。|起来
+_你别再说___了，我不想听。|下去
+_我们虽然不常见面，但是___此很关心。|彼
+E Tả một cảnh tượng khó quên (10 câu, dùng 只见, 渐渐, 不约而同, tính từ + 下来/起来).|去年夏天，我和朋友去海边看日出。早上四点，天还黑着，我们就出发了。到了海边，那儿已经有很多人，大家都安静地等着。渐渐地，天亮起来了，海水也变成了红色。忽然，有人喊：“快看！”只见一个红红的太阳从海里慢慢升起来，光越来越耀眼。大家不约而同地拿出手机照相，有的人激动得跳了起来。几分钟以后，太阳完全出来了，海边又恢复了安静。我们彼此看着，都笑了。那个美丽的情景，我永远忘不了。|Mùa hè năm ngoái, tôi và bạn ra biển ngắm bình minh. 4 giờ sáng, trời còn tối, chúng tôi đã xuất phát. Đến bờ biển, ở đó đã có rất nhiều người, ai cũng lặng lẽ đợi. Dần dần, trời sáng lên, nước biển cũng đổi sang màu đỏ. Bỗng có người kêu: "Nhìn kìa!" Chỉ thấy một mặt trời đỏ rực từ từ nhô lên khỏi biển, ánh sáng ngày càng chói. Mọi người không hẹn mà cùng rút điện thoại chụp ảnh, có người xúc động nhảy lên. Mấy phút sau, mặt trời lên hẳn, bờ biển lại yên tĩnh. Chúng tôi nhìn nhau, cùng cười. Cảnh tượng tươi đẹp ấy tôi mãi không quên.

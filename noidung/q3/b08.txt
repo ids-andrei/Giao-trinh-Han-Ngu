@@ -1,0 +1,73 @@
+# 8|我的眼镜摔坏了|Kính của tôi rơi vỡ rồi
+s: Câu bị động ý nghĩa; lượng từ lặp lại
+g: Nói vật bị làm sao mà không cần chữ 被
+g: Kể sự cố, tai nạn nhỏ
+V
+眼镜|d|kính mắt (nhãn kính)
+摔|đ|ngã, rơi vỡ (suất)
+摔跤|lh|ngã (suất giao)
+掉|đ|rơi (điệu)
+地上|d|trên mặt đất (địa thượng)|dì shang
+怕|đ|sợ (phạ)
+照|đ|chụp; soi (chiếu)
+闭|đ|nhắm (bế)
+油画|d|tranh sơn dầu (du họa)
+放大|đ|phóng to (phóng đại)
+倍|l|lần, gấp (bội)
+碰|đ|va, chạm (bính)
+起|l|vụ (khởi)
+事故|d|tai nạn (sự cố)
+整|t|cả, đúng (chỉnh)
+别提了|c|thôi đừng nhắc nữa
+倒霉|t|xui xẻo (đảo mi)
+保证|đ|bảo đảm (bảo chứng)
+遵守|đ|tuân thủ (tuân thủ)
+规则|d|quy tắc (quy tắc)
+造成|đ|gây ra (tạo thành)
+拥挤|t|đông đúc, chen chúc (ủng tễ)
+主要|t|chủ yếu (chủ yếu)
+原因|d|nguyên nhân (nguyên nhân)
+之一|c|một trong (chi nhất)
+引起|đ|gây nên (dẫn khởi)
+赶快|p|mau, nhanh chóng (cản khoái)
+发展|dđ|phát triển (phát triển)
+平时|d|ngày thường (bình thời)
+G Câu bị động ý nghĩa|Vật chịu tác động + động từ + thành phần khác
+> Chủ ngữ là vật, ai làm không quan trọng, <b>không cần 被</b>. Động từ phải có thành phần đi sau (了, bổ ngữ…).
+我的眼镜摔坏了。|Kính của tôi rơi vỡ rồi.
+照片放大了两倍。|Ảnh đã được phóng to gấp hai.
+衣服洗干净了。|Quần áo giặt sạch rồi.
+G Lượng từ lặp lại|AA + 都 · 一 + AA
+> "Mỗi, tất cả": 个个都, 张张都, 天天. Phải có 都 theo sau và chỉ làm chủ ngữ hoặc trạng ngữ thời gian.
+这些照片张张都很好看。|Những bức ảnh này bức nào cũng đẹp.
+他天天都迟到。|Ngày nào anh ấy cũng đến muộn.
+G …之一|Danh từ + 之一
+> "Một trong những …".
+人多是交通拥挤的主要原因之一。|Đông người là một trong những nguyên nhân chính khiến giao thông tắc nghẽn.
+D Xui xẻo quá
+小雨|大卫，你怎么没戴眼镜？|David, sao bạn không đeo kính?
+大卫|别提了，今天真倒霉！眼镜摔坏了。|Thôi đừng nhắc nữa, hôm nay xui thật! Kính rơi vỡ rồi.
+小雨|怎么摔的？|Rơi thế nào?
+大卫|早上我起晚了，怕迟到，骑车骑得很快。路上人多，我碰到了一个人，自己也摔跤了，眼镜掉在地上了。|Sáng mình dậy muộn, sợ trễ nên đạp xe rất nhanh. Đường đông người, mình va phải một người, bản thân cũng ngã, kính rơi xuống đất.
+小雨|那个人没事吧？|Người đó không sao chứ?
+大卫|没事。可是我到教室的时候，已经九点一刻了，整整迟到了一个小时。|Không sao. Nhưng lúc mình đến lớp đã 9 giờ 15, muộn đúng một tiếng.
+小雨|赶快去买一副新眼镜吧，以后骑车慢一点儿。|Mau đi mua kính mới đi, sau này đạp xe chậm thôi.
+R Giao thông trong thành phố
+最近几年，我们这个城市发展得很快，汽车比以前增加了两倍。|Mấy năm gần đây, thành phố chúng tôi phát triển rất nhanh, ô tô tăng gấp hai lần so với trước.
+路修好了，可是车也多了，所以上下班的时候，条条马路都很拥挤。|Đường sửa xong rồi nhưng xe cũng nhiều lên, nên giờ đi làm và tan tầm đường nào cũng đông nghịt.
+昨天这儿就出了一起交通事故，两辆车碰坏了，幸好没有人受伤。|Hôm qua ở đây xảy ra một vụ tai nạn giao thông, hai chiếc xe va nhau hỏng, may mà không có ai bị thương.
+有的人骑车太快，有的人开车打手机，不遵守交通规则是造成事故的主要原因之一。|Có người đạp xe quá nhanh, có người lái xe gọi điện thoại, không tuân thủ luật giao thông là một trong những nguyên nhân chính gây tai nạn.
+要是人人都遵守规则，事故就会少得多。|Nếu ai cũng tuân thủ luật lệ thì tai nạn sẽ ít đi nhiều.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Kính của David bị sao?|bị mất|*rơi vỡ|bị lấy trộm
+?@D1|David đến lớp lúc mấy giờ?|8:15|*9:15|9:45
+?@R1|Nguyên nhân chính gây tai nạn mà bài nói đến?|đường xấu|*không tuân thủ luật giao thông|trời mưa
+X read|Chọn câu đúng
+?|Thư viết xong rồi.|信被写了完。|*信写完了。|信完写了。
+?|Học sinh nào cũng rất chăm.|学生个很努力。|*学生个个都很努力。|个个学生很努力都。
+?|Quần áo giặt sạch rồi.|*衣服洗干净了。|衣服干净洗了。|衣服洗了干净着。
+X write|Điền từ
+_北京是世界上最大的城市之___。|一
+_这些苹果___都很甜。(quả nào cũng)|个个
+_手机___坏了，不能用了。(rơi)|摔
+E Kể một ngày xui xẻo (6–7 câu, dùng câu bị động ý nghĩa).|昨天我真倒霉！早上闹钟坏了，我起晚了。骑车去学校的时候，又碰到了一棵树，车碰坏了，眼镜也摔坏了。到教室的时候，课已经上完了一节。中午我的钱包又丢了，饭也没吃。希望明天别再这么倒霉了。|Hôm qua tôi thật xui! Buổi sáng đồng hồ báo thức hỏng, tôi dậy muộn. Lúc đạp xe đến trường lại đâm vào cây, xe hỏng, kính cũng vỡ. Đến lớp thì đã học xong một tiết. Buổi trưa lại mất ví, cơm cũng không ăn. Mong ngày mai đừng xui như vậy nữa.

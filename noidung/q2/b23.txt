@@ -1,0 +1,84 @@
+# 23|学校里边有邮局吗|Trong trường có bưu điện không
+s: Phương vị từ; câu tồn tại với 在, 有, 是; hỏi đường
+g: Chỉ vị trí với 里边, 旁边, 对面…
+g: Hỏi đường và chỉ đường
+g: Nói khoảng cách với 离
+V
+东边|d|phía đông (đông biên)
+西边|d|phía tây (tây biên)
+南边|d|phía nam (nam biên)
+北边|d|phía bắc (bắc biên)
+前边|d|phía trước (tiền biên)
+后边|d|phía sau (hậu biên)
+左边|d|bên trái (tả biên)
+右边|d|bên phải (hữu biên)
+里边|d|bên trong (lý biên)
+外边|d|bên ngoài (ngoại biên)
+上边|d|bên trên (thượng biên)
+下边|d|bên dưới (hạ biên)
+离|g|cách (ly)
+远|t|xa (viễn)
+近|t|gần (cận)
+地方|d|chỗ, nơi (địa phương)
+足球场|d|sân bóng đá (túc cầu trường)
+劳驾|c|làm phiền, cho hỏi (lao giá)
+打听|đ|hỏi thăm (đả thính)
+博物馆|d|bảo tàng (bác vật quán)
+和平|d|hòa bình (hòa bình)
+广场|d|quảng trường (quảng trường)
+中间|d|ở giữa (trung gian)
+从|g|từ (tòng)
+到|đ|đến (đáo)
+一直|p|thẳng, suốt (nhất trực)
+红绿灯|d|đèn giao thông (hồng lục đăng)
+往|g|về phía (vãng)
+拐|đ|rẽ (quải)
+马路|d|đường cái (mã lộ)
+路|d|đường (lộ)
+座|l|tòa, ngọn (tọa)
+白色|d|màu trắng (bạch sắc)
+米|l|mét (mễ)
+G Phương vị từ|Danh từ + 里边 / 前边 / 旁边 …
+> Từ chỉ hướng đứng <b>sau</b> danh từ: "trước trường" là 学校前边. Khi làm định ngữ thì đứng trước và thêm 的: 前边的楼.
+图书馆在教学楼北边。|Thư viện ở phía bắc giảng đường.
+外边的车是谁的？|Chiếc xe ở bên ngoài là của ai?
+G Ba câu chỉ sự tồn tại|Vật + 在 + nơi · Nơi + 有 + vật · Nơi + 是 + vật
+> 在: nói vật đã biết ở đâu. 有: nơi đó có gì (vật chưa xác định). 是: xác định vật ở đó là gì.
+邮局在学校里边。|Bưu điện ở trong trường.
+学校里边有一个邮局。|Trong trường có một bưu điện.
+银行东边是博物馆。|Phía đông ngân hàng là bảo tàng.
+G Giới từ 离, 从, 往|A 离 B + 远 / 近 · 从 A 到 B · 往 + hướng + động từ
+> 离 nói khoảng cách; 从 nói điểm xuất phát; 往 nói hướng đi.
+我家离学校很近。|Nhà tôi cách trường rất gần.
+从这儿到博物馆有多远？|Từ đây đến bảo tàng bao xa?
+到红绿灯那儿往左拐。|Đến chỗ đèn giao thông thì rẽ trái.
+D Trong trường có gì
+阿明|小雨，学校里边有邮局吗？|Tiểu Vũ, trong trường có bưu điện không?
+小雨|有，在图书馆西边。|Có, ở phía tây thư viện.
+阿明|离这儿远吗？|Cách đây có xa không?
+小雨|不远，很近。你看，前边那座白色的楼就是图书馆。|Không xa, rất gần. Bạn xem, tòa nhà trắng phía trước chính là thư viện.
+阿明|图书馆东边是什么地方？|Phía đông thư viện là chỗ nào?
+小雨|是一个足球场。|Là một sân bóng đá.
+D Hỏi đường
+安娜|劳驾，我打听一下儿，和平博物馆在哪儿？|Làm phiền, cho tôi hỏi thăm, bảo tàng Hòa Bình ở đâu ạ?
+路人|在人民广场东边。|Ở phía đông quảng trường Nhân Dân.
+安娜|离这儿有多远？|Cách đây bao xa ạ?
+路人|从这儿到那儿大概有七八百米。|Từ đây đến đó khoảng bảy, tám trăm mét.
+安娜|怎么走呢？|Đi thế nào ạ?
+路人|你从这儿一直往东走，到红绿灯那儿往左拐，马路右边有一座白色的大楼，那就是博物馆。|Bạn đi thẳng về phía đông, đến chỗ đèn giao thông thì rẽ trái, bên phải đường có một tòa nhà lớn màu trắng, đó chính là bảo tàng.
+安娜|谢谢您！|Cảm ơn ông!
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|Bưu điện ở đâu so với thư viện?|phía đông|*phía tây|phía bắc
+?@D1|Phía đông thư viện là gì?|*sân bóng đá|bưu điện|ngân hàng
+?@D2|Đến đèn giao thông thì đi thế nào?|*rẽ trái|rẽ phải|đi thẳng
+?@D2|Bảo tàng cách đó bao xa?|70–80 m|*700–800 m|7–8 km
+X read|Chọn 在 / 有 / 是 cho đúng
+?|邮局___银行旁边。|*在|有|是
+?|学校后边___一个公园。|在|*有
+?|我家对面___和平医院。|在|*是
+?|桌子上___三本书。|在|*有
+X read|Chọn giới từ đúng
+?|我家___学校不远。|从|*离|往
+?|一直___前走。|从|离|*往
+?|___我家到公司要半个小时。|*从|离|往
+E Tả vị trí các nơi quanh trường hoặc nhà bạn (5–6 câu).|我家离学校不远，从我家到学校大概有五百米。我家前边有一个公园，公园旁边是一家超市。超市对面是银行。学校在公园后边，学校里边有图书馆，也有足球场。|Nhà tôi cách trường không xa, từ nhà tôi đến trường khoảng năm trăm mét. Trước nhà tôi có một công viên, bên cạnh công viên là siêu thị. Đối diện siêu thị là ngân hàng. Trường ở phía sau công viên, trong trường có thư viện, cũng có sân bóng.

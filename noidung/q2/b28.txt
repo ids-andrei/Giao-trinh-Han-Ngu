@@ -1,0 +1,79 @@
+# 28|我吃了早饭就来了|Tôi ăn sáng xong là đến ngay
+s: 了…就…; 就 và 才; 要是…就…; 虽然…但是…
+g: Nói hai việc nối tiếp ngay
+g: Phân biệt 就 (sớm, nhanh) và 才 (muộn, chậm)
+g: Nói về thuê nhà
+V
+租|đ|thuê (tô)
+套|l|căn, bộ (sáo)
+房子|d|nhà (phòng tử)
+满意|t|hài lòng (mãn ý)
+有的|đt|có cái, có người (hữu đích)
+周围|d|xung quanh (chu vi)
+环境|d|môi trường (hoàn cảnh)
+乱|t|lộn xộn (loạn)
+厨房|d|nhà bếp (trù phòng)
+卧室|d|phòng ngủ (ngọa thất)
+客厅|d|phòng khách (khách sảnh)
+面积|d|diện tích (diện tích)
+层|l|tầng (tầng)
+阳光|d|ánh nắng (dương quang)
+妻子|d|vợ (thê tử)
+情况|d|tình hình (tình huống)
+才|p|mới (muộn, chậm) (tài)
+堵车|lh|tắc đường (đổ xa)
+赶|đ|vội, kịp (cản)
+要是|n|nếu
+房租|d|tiền thuê nhà (phòng tô)
+虽然|n|tuy (tuy nhiên)
+真|p|thật (chân)
+条|l|con (sông, đường), cái (quần) (điều)
+河|d|sông (hà)
+交通|d|giao thông (giao thông)
+方便|t|thuận tiện (phương tiện)
+车站|d|bến xe, nhà ga (xa trạm)
+地铁|d|tàu điện ngầm (địa thiết)
+附近|d|gần đây, lân cận (phụ cận)
+体育馆|d|nhà thi đấu (thể dục quán)
+公共汽车|d|xe buýt (công cộng khí xa)
+G Động từ 1 + 了…就 + động từ 2|Làm xong việc 1 là làm ngay việc 2
+> Việc sẽ xảy ra không có 了 cuối câu; việc đã xảy ra thêm 了 ở cuối câu.
+我吃了早饭就去学校。|Tôi ăn sáng xong là đi học ngay.
+昨天他下了课就回家了。|Hôm qua anh ấy tan học là về nhà ngay.
+G 就 và 才|Thời gian + 就 + động từ + 了 · Thời gian + 才 + động từ
+> 就: người nói thấy <b>sớm, nhanh, ít</b>. 才: thấy <b>muộn, chậm, lâu</b>; câu 才 không dùng 了.
+八点上课，她七点就来了。|8 giờ học, 7 giờ cô ấy đã đến rồi.
+八点上课，他八点半才来。|8 giờ học, 8 rưỡi anh ấy mới đến.
+G 要是…就…|要是 + điều kiện，(chủ ngữ) + 就 + kết quả
+> "Nếu … thì …". 就 đứng sau chủ ngữ của vế sau.
+要是房租便宜，我就租。|Nếu tiền nhà rẻ thì tôi thuê.
+G 虽然…但是…|虽然 + A，但是 + B
+> "Tuy … nhưng …".
+虽然房子不大，但是很方便。|Tuy nhà không rộng nhưng rất tiện.
+D Sao bây giờ mới đến
+王老师|我八点就来了，你怎么八点半才来？|8 giờ thầy đã đến rồi, sao 8 rưỡi em mới đến?
+大卫|对不起，我吃了早饭就来了，但是路上堵车。|Em xin lỗi, em ăn sáng xong là đi ngay, nhưng trên đường tắc xe.
+王老师|你坐公共汽车来的吗？|Em đi xe buýt đến à?
+大卫|对。要是坐地铁，就不会这么晚。|Vâng. Nếu đi tàu điện ngầm thì đã không muộn thế này.
+R Thuê nhà
+安娜想在学校附近租一套房子。|Anna muốn thuê một căn nhà gần trường.
+昨天她下了课就去看房子了。|Hôm qua tan học xong cô ấy đi xem nhà ngay.
+她看了三套，有的太小，有的周围环境不好，她都不满意。|Cô ấy xem ba căn, có căn quá nhỏ, có căn môi trường xung quanh không tốt, cô ấy đều không hài lòng.
+今天她又看了一套，在六层，有一个客厅、一个卧室和一个厨房。|Hôm nay cô ấy lại xem một căn, ở tầng 6, có một phòng khách, một phòng ngủ và một bếp.
+房子前边有一条小河，阳光也很好。|Trước nhà có một con sông nhỏ, ánh nắng cũng rất tốt.
+虽然房租有点儿贵，但是交通很方便，附近就有地铁站。|Tuy tiền thuê hơi đắt, nhưng giao thông rất thuận tiện, ngay gần có ga tàu điện ngầm.
+安娜非常喜欢，看了以后就租了。|Anna rất thích, xem xong liền thuê luôn.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Vì sao David đến muộn?|dậy muộn|*tắc đường|nhầm giờ
+?@R1|Căn nhà Anna thuê ở tầng mấy?|tầng 3|*tầng 6|tầng 9
+?@R1|Điểm chưa tốt của căn nhà là gì?|xa ga tàu|ồn ào|*tiền thuê hơi đắt
+X read|Chọn 就 hay 才
+?|电影七点开始，他六点半___来了。|*就|才
+?|电影七点开始，她七点半___来。|就|*才
+?|我昨天很晚___睡觉。|就|*才
+?|他五岁___会写字了。|*就|才
+X write|Điền từ nối
+_要是明天不下雨，我们___去爬山。|就
+___他学习很努力，但是考试考得不好。|虽然
+_昨天我起了床___去跑步了。|就
+E Tả căn nhà hoặc căn phòng bạn đang ở (6 câu, dùng 虽然…但是…, 要是…就…).|我租了一套房子，在三层，有一个客厅、两个卧室和一个小厨房。虽然面积不大，但是阳光很好。周围环境很安静，附近有地铁站和超市，交通非常方便。要是房租便宜一点儿，就更好了。|Tôi thuê một căn nhà ở tầng 3, có một phòng khách, hai phòng ngủ và một bếp nhỏ. Tuy diện tích không lớn nhưng nắng rất đẹp. Môi trường xung quanh rất yên tĩnh, gần đó có ga tàu điện ngầm và siêu thị, giao thông vô cùng thuận tiện. Nếu tiền thuê rẻ hơn một chút thì càng tốt.

@@ -1,0 +1,71 @@
+# 1|你好|Xin chào
+s: Thanh mẫu b p m f d t n l g k h; vận mẫu a o e i u ü ai ei ao ou; bốn thanh điệu
+p: 1–12
+g: Đọc được 11 thanh mẫu và 10 vận mẫu đầu tiên, ghép thành âm tiết
+g: Phân biệt bốn thanh điệu và đọc đúng 你好 (hai thanh 3 đi liền)
+g: Chào hỏi, nhận mặt và viết 11 chữ đầu tiên
+S 🔤 Ngữ âm: thanh mẫu, vận mẫu, thanh điệu
+<p>Một âm tiết tiếng Hán gồm <b>thanh mẫu</b> (phụ âm đầu) + <b>vận mẫu</b> (phần vần) + <b>thanh điệu</b>. Ví dụ <b>hǎo</b> = h + ao + thanh 3. Bấm vào chữ gạch chân để nghe.</p>
+<h3>Bốn thanh điệu</h3>
+<table class="grid-table"><tr><th>Thanh 1 ā</th><th>Thanh 2 á</th><th>Thanh 3 ǎ</th><th>Thanh 4 à</th></tr><tr><td>cao, đều (55), như "ba" kéo dài</td><td>từ giữa lên cao (35), gần dấu sắc</td><td>xuống thấp rồi lên (214)</td><td>từ cao xuống mạnh (51), dứt khoát</td></tr><tr><td>[[妈 mā]] mẹ</td><td>[[麻 má]] gai, đay</td><td>[[马 mǎ]] ngựa</td><td>[[骂 mà]] mắng</td></tr><tr><td>[[八 bā]] tám</td><td>[[拔 bá]] nhổ</td><td>[[靶 bǎ]] bia bắn</td><td>[[爸 bà]] bố</td></tr></table>
+<h3>Thanh mẫu</h3>
+<table class="grid-table cmp"><tr><td>b [p]</td><td>gần "p" không bật hơi: [[八 bā]] [[白 bái]]</td></tr><tr><td>p [pʰ]</td><td>bật hơi mạnh, tờ giấy trước miệng phải bay: [[怕 pà]] [[跑 pǎo]]</td></tr><tr><td>m, f</td><td>như "m", "ph" tiếng Việt: [[马 mǎ]] [[飞 fēi]]</td></tr><tr><td>d [t]</td><td>như "t" trong "ta": [[大 dà]] [[都 dōu]]</td></tr><tr><td>t [tʰ]</td><td>như "th" bật hơi mạnh: [[他 tā]] [[头 tóu]]</td></tr><tr><td>n, l</td><td>như tiếng Việt: [[你 nǐ]] [[来 lái]]</td></tr><tr><td>g [k]</td><td>như "c" trong "ca": [[狗 gǒu]] [[高 gāo]]</td></tr><tr><td>k [kʰ]</td><td>"kh" có bật hơi, không phải "kh" của "không": [[口 kǒu]] [[开 kāi]]</td></tr><tr><td>h [x]</td><td>giữa "h" và "kh": [[好 hǎo]] [[喝 hē]]</td></tr></table>
+<h3>Vận mẫu</h3>
+<table class="grid-table cmp"><tr><td>a, o, e</td><td>a như "a"; o gần "ua" ngắn: [[波 bō]]; e gần "ưa/ơ": [[饿 è]]</td></tr><tr><td>i, u, ü</td><td>[[一 yī]] [[五 wǔ]] [[鱼 yú]]. ü: giữ lưỡi như "i" nhưng tròn môi (gần "uy")</td></tr><tr><td>ai, ei, ao, ou</td><td>[[白 bái]] [[黑 hēi]] [[好 hǎo]] [[口 kǒu]]</td></tr></table>
+<h3>Quy tắc viết</h3>
+<ul><li>i, u, ü đứng một mình viết là <b>yi, wu, yu</b>.</li><li>Dấu thanh đặt trên nguyên âm chính (miệng mở to nhất): hǎo, měi, lóu. Trên i thì bỏ chấm: nǐ.</li><li><b>Biến điệu thanh 3:</b> hai thanh 3 đi liền thì chữ trước đọc thành thanh 2: nǐ hǎo đọc là <i>ní hǎo</i> (vẫn viết nǐ hǎo).</li></ul>
+V
+你|đt|bạn, anh, chị... (nhĩ)
+好|t|tốt, khỏe, đẹp (hảo)
+你好|c|xin chào
+一|s|một (nhất)
+五|s|năm (ngũ)
+八|s|tám (bát)
+大|t|to, lớn (đại)
+不|p|không (bất)
+口|d|miệng; (lượng từ) nhân khẩu (khẩu)
+白|t|trắng (bạch)
+女|t|nữ (nữ)
+马|d|con ngựa (mã)
+G Chào hỏi với 你好|你好！ → 你好！
+> Lời chào thông dụng nhất, dùng mọi lúc, với người quen lẫn người lạ. Đáp lại cũng bằng 你好！
+你好！|Xin chào!
+G Phủ định với 不|不 + tính từ / động từ
+> 不 đứng <b>trước</b> tính từ hoặc động từ. Trước thanh 4, 不 đọc thành thanh 2: 不大 bú dà.
+不好|không tốt
+不大|không to
+不白|không trắng
+D Gặp nhau|Hai người gặp nhau trước cổng trường.
+A|你好！|Xin chào!
+B|你好！|Xin chào!
+X listen|Nghe và chọn thanh điệu đúng
+?妈||*mā|má|mǎ|mà
+?马||mā|má|*mǎ|mà
+?爸||bā|bá|bǎ|*bà
+?拔||bā|*bá|bǎ|bà
+?你||nī|ní|*nǐ|nì
+?大||dā|dá|dǎ|*dà
+X listen|Nghe và chọn thanh mẫu đúng (bật hơi hay không)
+?八||*b|p|=bā
+?怕||b|*p|=pà
+?大||*d|t|=dà
+?他||d|*t|=tā
+?狗||*g|k|=gǒu
+?口||g|*k|=kǒu
+X listen|Nghe và chọn vận mẫu đúng
+?白||*ai|ei|ao|ou|=bái
+?好||ai|ei|*ao|ou|=hǎo
+?口||ai|ei|ao|*ou|=kǒu
+?黑||ai|*ei|ao|ou|=hēi
+X read|Quy tắc viết pinyin
+?|Âm "u" đứng một mình viết là|yu|*wu|uu|=五 wǔ
+?|"nǐ hǎo" khi nói đọc là|nǐ hào|*ní hǎo|nì hǎo|=thanh 3 + thanh 3 → thanh 2 + thanh 3
+?|Dấu thanh trong "hao" (thanh 3) đặt ở|*hǎo|haǒ|=đặt trên nguyên âm mở to nhất
+?|不大 đọc là|bù dà|*bú dà|bǔ dà|=trước thanh 4, 不 đọc thanh 2
+X write|Viết chữ Hán theo nghĩa
+_số tám → ___|八
+_số năm → ___|五
+_xin chào → ___|你好
+_không to → ___|不大
+_con ngựa → ___|马
+C <p>Ở Trung Quốc, 你好 khá lịch sự và trung tính. Bạn bè thân thường chào bằng tên hoặc hỏi "ăn cơm chưa" (吃了吗). Khi gặp lần đầu, 你好 luôn an toàn.</p>

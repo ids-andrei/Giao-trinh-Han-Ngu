@@ -1,0 +1,74 @@
+# 2|我们那儿的冬天跟北京一样冷|Mùa đông ở chỗ chúng tôi lạnh như Bắc Kinh
+s: So sánh bằng 跟…一样; 不但…而且…
+g: Nói hai thứ giống hoặc khác nhau
+g: Nói về bốn mùa, thời tiết, múi giờ
+V
+分|đ|chia (phân)
+一样|t|giống nhau (nhất dạng)
+历史|d|lịch sử (lịch sử)
+老|t|già, cũ (lão)
+国家|d|quốc gia (quốc gia)
+时差|d|chênh lệch múi giờ (thời sai)
+夜|d|đêm (dạ)
+季节|d|mùa (quý tiết)
+春天|d|mùa xuân (xuân thiên)
+夏天|d|mùa hè (hạ thiên)
+秋天|d|mùa thu (thu thiên)
+热|t|nóng (nhiệt)
+刮风|lh|nổi gió (quát phong)
+风|d|gió (phong)
+下雪|lh|tuyết rơi (hạ tuyết)
+雪|d|tuyết (tuyết)
+下雨|lh|mưa (hạ vũ)
+雨|d|mưa (vũ)
+听写|dđ|nghe viết chính tả (thính tả)
+周末|d|cuối tuần (chu mạt)
+出去|đ|đi ra ngoài (xuất khứ)
+不但|n|không những (bất đãn)
+而且|n|mà còn (nhi thả)
+只是|p|chỉ là (chỉ thị)
+研究|dđ|nghiên cứu (nghiên cứu)
+产生|đ|nảy sinh (sản sinh)
+改革|dđ|cải cách (cải cách)
+开放|đ|mở cửa (khai phóng)
+一切|đt|tất cả (nhất thiết)
+G So sánh bằng|A + 跟 + B + 一样 (+ tính từ / động từ)
+> "A giống B", "A … như B". Phủ định: 跟…<b>不一样</b>. Không dùng 很 trước 一样.
+我们那儿的冬天跟北京一样冷。|Mùa đông ở chỗ chúng tôi lạnh như Bắc Kinh.
+我的书包跟你的不一样。|Cặp của tôi không giống cặp của bạn.
+妹妹跟姐姐一样喜欢唱歌。|Em gái cũng thích hát như chị.
+G 不但…而且…|不但 + A，而且 + B
+> "Không những … mà còn …". Cùng chủ ngữ: chủ ngữ đứng trước 不但. Khác chủ ngữ: 不但 đứng trước chủ ngữ thứ nhất.
+这儿的夏天不但热，而且常常下雨。|Mùa hè ở đây không những nóng mà còn hay mưa.
+不但我喜欢她，而且大家都喜欢她。|Không những tôi quý cô ấy mà mọi người đều quý.
+G Động từ không chủ ngữ chỉ thời tiết|下雨 · 下雪 · 刮风
+> Câu nói thời tiết không cần chủ ngữ. Muốn nói to nhỏ, chen vào giữa: 下大雨, 刮大风.
+昨天夜里下大雪了。|Đêm qua tuyết rơi nhiều.
+春天常常刮风。|Mùa xuân hay có gió.
+D Bốn mùa
+林老师|阿明，越南一年有几个季节？|A Minh, Việt Nam một năm có mấy mùa?
+阿明|北方有四个季节，跟中国一样；南方只有两个季节，一个常下雨，一个不下雨。|Miền Bắc có bốn mùa, giống Trung Quốc; miền Nam chỉ có hai mùa, một mùa hay mưa, một mùa không mưa.
+林老师|河内的冬天跟北京一样冷吗？|Mùa đông Hà Nội có lạnh như Bắc Kinh không?
+阿明|没有北京冷，也不下雪。只是有时候刮风下雨，很不舒服。|Không lạnh bằng Bắc Kinh, cũng không có tuyết. Chỉ là có khi gió mưa, rất khó chịu.
+林老师|越南跟中国有时差吗？|Việt Nam với Trung Quốc có lệch múi giờ không?
+阿明|有，差一个小时。现在北京十点，河内九点。|Có, lệch một tiếng. Bây giờ Bắc Kinh 10 giờ, Hà Nội 9 giờ.
+R Mùa thu Bắc Kinh
+北京一年分四个季节，春天、夏天、秋天和冬天。|Bắc Kinh một năm chia bốn mùa: xuân, hạ, thu và đông.
+春天很短，常常刮风；夏天很热，有时候下大雨。|Mùa xuân rất ngắn, hay có gió; mùa hè rất nóng, có khi mưa to.
+冬天不但冷，而且时间很长。|Mùa đông không những lạnh mà còn kéo dài.
+秋天是北京最好的季节，不冷也不热，很少刮风下雨。|Mùa thu là mùa đẹp nhất của Bắc Kinh, không lạnh cũng không nóng, ít khi gió mưa.
+每到周末，人们都喜欢出去玩儿，留学生也跟北京人一样，常去公园、爬山。|Cứ đến cuối tuần, mọi người đều thích ra ngoài chơi, lưu học sinh cũng như người Bắc Kinh, hay đi công viên, leo núi.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Miền Nam Việt Nam có mấy mùa?|bốn|*hai|ba
+?@D1|Bắc Kinh 10 giờ thì Hà Nội mấy giờ?|11 giờ|10 giờ|*9 giờ
+?@R1|Mùa đẹp nhất của Bắc Kinh là mùa nào?|xuân|hè|*thu
+X read|Chọn câu đúng
+?|Anh ấy cao bằng tôi.|他比我一样高。|*他跟我一样高。|他跟我高一样。
+?|Hai quyển sách này không giống nhau.|这两本书一样不。|*这两本书不一样。|这两本书没一样了。
+?|Cô ấy không những đẹp mà còn thông minh.|*她不但漂亮，而且聪明。|不但她漂亮，她聪明。|她而且漂亮，不但聪明。
+?|Hôm qua mưa to.|昨天雨下大。|*昨天下大雨了。|昨天大下雨了。
+X write|Điền từ
+_这件毛衣___那件一样贵。|跟;和
+_他不但会说英语，___会说法语。|而且;还;而且还
+_今天天气很不好，刮___下雨。|风
+E Tả thời tiết bốn mùa ở quê bạn, so với Bắc Kinh (6–7 câu).|我的家乡在越南北方，一年也有四个季节，跟北京一样。春天很暖和，常常下小雨。夏天不但热，而且常下大雨。秋天是最好的季节，天气不冷不热。冬天跟北京不一样，不下雪，气温也没有北京那么低。我最喜欢秋天。|Quê tôi ở miền Bắc Việt Nam, một năm cũng có bốn mùa như Bắc Kinh. Mùa xuân ấm áp, hay mưa nhỏ. Mùa hè không những nóng mà còn hay mưa to. Mùa thu là mùa đẹp nhất, trời không lạnh không nóng. Mùa đông không giống Bắc Kinh, không có tuyết, nhiệt độ cũng không thấp như Bắc Kinh. Tôi thích nhất mùa thu.

@@ -1,0 +1,72 @@
+# 22|母亲的心|Lòng mẹ
+s: 逐渐 / 渐渐, 决心 / 决定, 不论…都…, 即使…也…, 一干二净, 了不起
+g: Đọc truyện về tình mẹ và nghị lực
+g: Dùng 不论…都…; phân biệt 决心 và 决定
+V
+医疗|d|y tế (y liệu)
+仅|p|chỉ (cận)
+无声|t|không tiếng động (vô thanh)
+丧失|đ|mất đi (táng thất)|sàng shī
+严重|t|nghiêm trọng (nghiêm trọng)
+破坏|đ|phá hỏng (phá hoại)
+口形|d|khẩu hình (khẩu hình)
+逐渐|p|dần dần (trục tiệm)
+领悟|đ|lĩnh hội, hiểu ra (lĩnh ngộ)
+不幸|t|bất hạnh (bất hạnh)
+决心|dđ|quyết tâm (quyết tâm)
+耐力|d|sức chịu đựng (nại lực)
+点燃|đ|thắp lên (điểm nhiên)
+落榜|lh|thi trượt (lạc bảng)|luò bǎng
+培养|đ|bồi dưỡng (bồi dưỡng)
+扑|đ|lao vào (phốc)
+怀|d|lòng (ngực) (hoài)
+函授|đ|dạy từ xa (hàm thụ)
+不论|n|bất luận (bất luận)
+笔记|d|ghi chép (bút ký)
+补充|đ|bổ sung (bổ sung)
+教材|d|giáo trình (giáo tài)
+占用|đ|chiếm dụng (chiếm dụng)|zhàn yòng
+一干二净|tn|sạch trơn|yì gān èr jìng
+考场|d|phòng thi (khảo trường)
+监考|đ|coi thi (giám khảo)|jiān kǎo
+准考证|d|thẻ dự thi (chuẩn khảo chứng)
+相貌|d|tướng mạo (tướng mạo)|xiàng mào
+了不起|t|giỏi, đáng nể|liǎo bu qǐ
+自学|đ|tự học (tự học)
+绘画|đ|hội họa (hội họa)
+有用|t|có ích (hữu dụng)
+G 不论…都…|不论 + từ nghi vấn / lựa chọn + 都 / 也
+> Như 不管 nhưng trang trọng hơn.
+不论遇到什么困难，她都不放弃。|Bất luận gặp khó khăn gì cô ấy đều không bỏ cuộc.
+G 决心 và 决定|决心: ý chí kiên quyết (下决心) · 决定: chọn lựa đã đưa ra
+> 他下了决心 (đã hạ quyết tâm); 他决定明天走.
+他下决心要学好汉语。|Anh ấy hạ quyết tâm phải học tốt tiếng Hán.
+G 逐渐 và 渐渐|逐渐: biến đổi từng bước, văn viết · 渐渐: từ từ, cả khẩu ngữ, có thể đứng đầu câu (渐渐地)
+> 渐渐地，天黑了. Không nói 逐渐地，…
+他的身体逐渐恢复了健康。|Sức khỏe anh ấy dần dần hồi phục.
+G 一干二净|động từ + 得 + 一干二净
+> "Sạch trơn, không còn gì": 忘得一干二净, 吃得一干二净.
+我把这件事忘得一干二净。|Tôi quên sạch chuyện này.
+R Lòng mẹ
+她本来是一个普通工人，儿子的一场病改变了她的生活。|Bà vốn là một công nhân bình thường, một trận ốm của con trai đã thay đổi cuộc đời bà.
+儿子两岁的时候发高烧，由于当时的医疗条件不好，听力受到了严重的破坏，从此进入了无声的世界。|Con trai hai tuổi bị sốt cao, do điều kiện y tế hồi đó kém, thính lực bị tổn hại nghiêm trọng, từ đó bước vào thế giới không âm thanh.
+不幸没有使她失去希望。她下决心要把儿子培养成一个有用的人。|Bất hạnh không làm bà mất hy vọng. Bà hạ quyết tâm nuôi dạy con thành người có ích.
+她让儿子看自己的口形，用手摸自己的喉咙，一个音一个音地教他说话。|Bà cho con nhìn khẩu hình, lấy tay sờ cổ họng mình, dạy con nói từng âm một.
+儿子逐渐领悟了，五岁那年，他清楚地叫了一声“妈妈”，扑到她的怀里。|Con dần dần hiểu ra, năm năm tuổi, cậu gọi rõ một tiếng "Mẹ", lao vào lòng bà.
+儿子上学以后，不论刮风下雨，她都陪他去听课，替他记笔记。|Con đi học rồi, bất luận gió mưa, bà đều đi học cùng, ghi chép thay con.
+为了看懂儿子的教材，她把所有的休息时间都占用了，即使生病也不休息。|Để đọc hiểu giáo trình của con, bà dùng hết thời gian nghỉ, dù ốm cũng không nghỉ.
+后来，儿子高考落榜了，她鼓励他一起参加自学考试，母子俩成了同学。|Về sau con thi đại học trượt, bà khuyến khích con cùng thi tự học, hai mẹ con thành bạn học.
+考试那天，监考老师核对准考证，看了看照片，又看了看这个头发已经白了的考生，非常吃惊。|Hôm thi, giám thị đối chiếu thẻ dự thi, nhìn ảnh rồi lại nhìn thí sinh tóc đã bạc này, vô cùng kinh ngạc.
+有人问她：“您不累吗？”她笑着说：“看到儿子的进步，什么累都忘得一干二净了。”|Có người hỏi: "Bà không mệt à?" Bà cười nói: "Thấy con tiến bộ thì mệt gì cũng quên sạch."
+几年以后，母子俩都拿到了大学毕业证书，儿子还学会了绘画，成了一名设计师。|Mấy năm sau, cả hai mẹ con đều lấy được bằng đại học, con trai còn học hội họa, trở thành nhà thiết kế.
+大家都说，这是一位了不起的母亲。|Ai cũng nói đó là một người mẹ đáng nể.
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Vì sao con trai mất thính lực?|bẩm sinh|*sốt cao lúc hai tuổi|tai nạn
+?@R1|Mẹ dạy con nói bằng cách nào?|nghe đài|*nhìn khẩu hình, sờ cổ họng|viết chữ
+?@R1|Kết quả cuối cùng thế nào?|chỉ con tốt nghiệp|chỉ mẹ tốt nghiệp|*cả hai mẹ con đều có bằng đại học
+X read|Chọn từ thích hợp
+?|___天气怎么样，他都坚持跑步。|即使|*不论|逐渐
+?|她下了很大的___，一定要考上大学。|决定|*决心|逐渐
+?|我们___明天早上出发。|决心|*决定|不论
+?|___大家都反对，我也要试一试。|不论|逐渐|*即使
+E Viết về mẹ hoặc một người thân đã hy sinh vì bạn (12 câu).|我的母亲是一个普通的农村妇女，只上过三年小学。为了让我和哥哥读书，她每天早上四点就起床，去市场卖菜，不论刮风下雨，从来没有休息过。有一年冬天，她的手冻伤了，父亲劝她在家休息，她却说：“即使少睡几个小时，也不能让孩子没有学费。”小时候我不懂事，常常埋怨她没有时间陪我。逐渐长大以后，我才领悟到母亲的爱。高考那年，我第一次落榜了，不敢回家。母亲找到我，把我抱在怀里，说：“没关系，再试一次。”我下决心努力学习，第二年终于考上了大学。拿到通知书那天，母亲哭了，这是我第一次看见她流泪。在我心里，她是最了不起的人。|Mẹ tôi là một phụ nữ nông thôn bình thường, chỉ học ba năm tiểu học. Để tôi và anh trai được đi học, mỗi ngày mẹ dậy từ 4 giờ sáng, ra chợ bán rau, bất luận gió mưa, chưa từng nghỉ. Có một mùa đông, tay mẹ bị cước, bố khuyên mẹ ở nhà nghỉ, mẹ lại nói: "Dù ngủ ít đi mấy tiếng cũng không thể để con không có học phí." Hồi nhỏ tôi không hiểu chuyện, hay trách mẹ không có thời gian cho tôi. Dần lớn lên, tôi mới hiểu tình yêu của mẹ. Năm thi đại học, lần đầu tôi trượt, không dám về nhà. Mẹ tìm thấy tôi, ôm tôi vào lòng, nói: "Không sao, thử lại một lần nữa." Tôi quyết tâm học, năm sau cuối cùng cũng đỗ. Hôm nhận giấy báo, mẹ khóc, đó là lần đầu tôi thấy mẹ rơi nước mắt. Trong lòng tôi, mẹ là người đáng nể nhất.

@@ -1,0 +1,73 @@
+# 12|好人难当|Làm người tốt thật khó
+s: 尽管…但是…, 难免, 恐怕, 免得, 以为
+g: Kể chuyện hiểu lầm có tính hài hước
+g: Phân biệt 以为 và 认为; dùng 尽管, 免得
+V
+尽管|n|mặc dù (tận quản)|jǐn guǎn
+诚心诚意|tn|thành tâm thành ý
+难免|t|khó tránh khỏi (nan miễn)
+吃力|t|vất vả, tốn sức (ngật lực)
+讨好|đ|lấy lòng (thảo hảo)|tǎo hǎo
+心疼|đ|xót, thương (tâm đông)
+安慰|đ|an ủi (an úy)
+瞪|đ|trừng mắt (trừng)
+吼|đ|quát, gầm (hống)
+赔|đ|đền (bồi)
+晴|t|trời nắng (tình)
+阴|t|trời râm (âm)
+被子|d|chăn (bị tử)
+双职工|d|gia đình cả hai vợ chồng đi làm|shuāng zhí gōng
+单身|d|độc thân (đơn thân)
+免得|n|để khỏi (miễn đắc)|miǎn de
+以为|đ|cứ tưởng (dĩ vi)|yǐ wéi
+道歉|lh|xin lỗi (đạo khiểm)
+逛|đ|dạo (cuống)
+推|đ|đẩy (thôi)
+连声|p|liên tiếp (nói) (liên thanh)
+道谢|lh|cảm ơn (đạo tạ)
+气筒|d|cái bơm (khí đồng)
+压|đ|đè, ép (áp)
+更加|p|càng thêm (cánh gia)
+起劲|t|hăng hái (khởi kình)
+车胎|d|lốp xe (xa thai)
+爆|đ|nổ (bạo)
+抱怨|đ|than phiền (bão oán)
+G 尽管…但是…|尽管 + sự thật，(但是 / 可是 / 还是) …
+> "Mặc dù …", nhấn mạnh hơn 虽然. Lưu ý 尽管 còn là phó từ "cứ việc": 有问题尽管问.
+尽管很累，但是他还是坚持把工作做完了。|Mặc dù rất mệt, anh ấy vẫn kiên trì làm xong việc.
+G 难免|难免 + (会 / 要) + động từ
+> "Khó tránh khỏi".
+刚学外语，难免会说错。|Mới học ngoại ngữ khó tránh nói sai.
+G 免得|Việc nên làm，免得 + điều không hay
+> "Để khỏi, kẻo", đứng đầu vế sau.
+多穿点儿衣服，免得感冒。|Mặc thêm áo vào kẻo cảm.
+G 以为 và 认为|以为: tưởng (thường sai) · 认为: cho rằng (ý kiến)
+> 以为 nêu suy nghĩ không đúng sự thật.
+我以为今天是星期天呢。|Tôi cứ tưởng hôm nay là chủ nhật.
+R Làm người tốt thật khó
+朋友们都说我是个热心人，可是我觉得，好人难当。|Bạn bè đều nói tôi là người nhiệt tình, nhưng tôi thấy làm người tốt thật khó.
+上个星期天，天气晴得很好，邻居家把被子晒在院子里，就出去逛街了。|Chủ nhật tuần trước trời nắng đẹp, nhà hàng xóm phơi chăn ngoài sân rồi đi dạo phố.
+他们是双职工，平时很忙，难得休息一天。|Họ là gia đình cả hai cùng đi làm, ngày thường rất bận, hiếm khi được nghỉ.
+下午，天突然阴了，恐怕要下雨。|Buổi chiều trời bỗng âm u, e là sắp mưa.
+我想，应该帮他们把被子收进来，免得淋湿了。|Tôi nghĩ nên thu chăn vào giúp họ kẻo bị ướt.
+我刚抱起被子，后边就有人吼了一声：“你干什么？”|Tôi vừa ôm chăn lên thì sau lưng có người quát: "Anh làm gì đấy?"
+原来那位太太回来了，她瞪着我，以为我是小偷！|Hóa ra bà vợ đã về, bà trừng mắt nhìn tôi, tưởng tôi là kẻ trộm!
+尽管我解释了半天，她还是不太相信。|Mặc dù tôi giải thích mãi, bà vẫn không tin lắm.
+还有一次，我看见一个姑娘推着自行车走路，车胎没气了。|Lần khác, tôi thấy một cô gái dắt xe đạp đi bộ, lốp hết hơi.
+我诚心诚意地拿出气筒帮她打气，她连声道谢，我打得更加起劲了。|Tôi thành tâm lấy bơm ra bơm giúp, cô liên tiếp cảm ơn, tôi bơm càng hăng.
+不料“砰”的一声，车胎爆了！我只好道歉，还赔了她五十块钱。|Không ngờ "bùm" một tiếng, lốp nổ! Tôi đành xin lỗi, còn đền cô năm mươi tệ.
+妻子安慰我说：“做好事难免会遇到误会，别往心里去。”|Vợ tôi an ủi: "Làm việc tốt khó tránh gặp hiểu lầm, đừng để bụng."
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Vì sao tác giả ôm chăn của hàng xóm?|muốn mượn|*sợ mưa làm ướt|dọn sân
+?@R1|Bà hàng xóm tưởng tác giả là ai?|*kẻ trộm|người giao hàng|thợ giặt
+?@R1|Vì sao tác giả phải đền tiền?|làm mất xe|*làm nổ lốp xe|làm ướt chăn
+X read|Chọn từ thích hợp
+?|___他不同意，我还是要去。|*尽管|免得|难免
+?|你带上地图吧，___迷路。|难免|*免得|恐怕
+?|人___会犯错误，改了就好。|免得|尽管|*难免
+?|我___他是老师，原来他是学生。|认为|*以为|恐怕
+X write|Điền từ
+_天阴了，___要下雨了。(e là)|恐怕
+_尽___天气不好，他们还是去爬山了。|管
+_早点儿出发，免___迟到。|得
+E Kể một lần bạn có ý tốt nhưng bị hiểu lầm (10 câu).|去年冬天，我遇到了一件哭笑不得的事。那天我坐公共汽车回家，看见一位阿姨的钱包快要从包里掉出来了。我想帮她把钱包放回去，免得丢了。没想到，我的手刚碰到她的包，她就回过头来瞪着我，大声吼道：“你干什么？”车上的人都看着我，以为我是小偷。尽管我解释了很多遍，她还是不相信。后来，坐在旁边的一个小朋友说：“阿姨，这位哥哥是想帮您。”阿姨听了，连声向我道歉。我说：“没关系，难免会有误会。”好人虽然难当，可是我还是愿意当一个好人。|Mùa đông năm ngoái, tôi gặp một chuyện dở khóc dở cười. Hôm đó tôi đi xe buýt về nhà, thấy ví của một cô sắp rơi khỏi túi. Tôi muốn giúp cô đẩy ví vào kẻo mất. Không ngờ tay vừa chạm vào túi, cô quay lại trừng mắt, quát to: "Cậu làm gì đấy?" Mọi người trên xe nhìn tôi, tưởng tôi là kẻ trộm. Mặc dù tôi giải thích nhiều lần, cô vẫn không tin. Sau đó một em nhỏ ngồi bên nói: "Cô ơi, anh này muốn giúp cô mà." Cô nghe xong, liên tiếp xin lỗi tôi. Tôi nói: "Không sao ạ, khó tránh có hiểu lầm." Làm người tốt tuy khó nhưng tôi vẫn muốn làm người tốt.

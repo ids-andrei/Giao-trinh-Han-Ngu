@@ -1,0 +1,70 @@
+# 6|吃葡萄|Ăn nho
+s: 不料, 竟然, 一 + V, 只是, 并 + 不 / 没
+g: Kể chuyện bất ngờ với 不料, 竟然
+g: Bác bỏ suy nghĩ sai với 并不, 并没有
+V
+葡萄|d|nho (bồ đào)
+有趣|t|thú vị (hữu thú)
+不料|n|không ngờ (bất liệu)
+竟然|p|lại, không ngờ lại (cánh nhiên)
+许多|s|rất nhiều (hứa đa)
+叶子|d|lá (diệp tử)
+串|l|chùm, chuỗi (xuyến)
+紫|t|tím (tử)
+分享|đ|chia sẻ (phân hưởng)
+收获|dđ|thu hoạch (thu hoạch)
+喜悦|t|vui sướng (hỉ duyệt)
+生意|d|việc buôn bán (sinh ý)|shēng yi
+手指|d|ngón tay (thủ chỉ)
+捏|đ|nhón, bóp (niết)
+嘴|d|miệng (chủy)
+注视|đ|nhìn chăm chú (chú thị)
+并|p|(không) hề (tịnh)
+意外|t|bất ngờ (ý ngoại)
+丈夫|d|chồng (trượng phu)|zhàng fu
+警惕|đ|cảnh giác (cảnh tích)
+尴尬|t|lúng túng, ngượng (giam giới)
+颗|l|hạt, quả (khỏa)
+吵架|lh|cãi nhau (sao giá)
+隔壁|d|bên cạnh, nhà bên (cách bích)
+现象|d|hiện tượng (hiện tượng)
+埋怨|đ|oán trách (mai oán)|mán yuàn
+闹|đ|làm ồn, gây (náo)
+摘|đ|hái (trích)
+G 不料|Vế 1，不料 + kết quả bất ngờ
+> "Không ngờ …", đứng đầu vế sau, hay đi với 竟然, 却.
+我去看他，不料他不在家。|Tôi đến thăm anh ấy, không ngờ anh ấy không có nhà.
+G 竟然|Chủ ngữ + 竟然 + động từ / tính từ
+> Kết quả ngoài dự đoán, "vậy mà lại".
+这么重要的事，他竟然忘了。|Việc quan trọng thế mà anh ấy lại quên.
+G 并 + 不 / 没|并 + phủ định
+> Bác bỏ điều người khác nghĩ: "có … đâu", "không hề".
+你说他生气了，其实他并没有生气。|Bạn nói anh ấy giận, thực ra anh ấy có giận đâu.
+G 一 + động từ|一 + 看 / 听 / 想 …，(就) …
+> Hành động ngắn, rồi thấy ngay kết quả.
+我打开门一看，外边下雪了。|Tôi mở cửa ra nhìn thì ngoài trời đang tuyết rơi.
+R Ăn nho
+我丈夫喜欢种东西。三年前，他在院子里种了一棵葡萄。|Chồng tôi thích trồng trọt. Ba năm trước, anh trồng một giàn nho trong sân.
+开始的时候，它半死不活的，叶子也很少，邻居们都说活不了。|Lúc đầu nó dở sống dở chết, lá cũng ít, hàng xóm đều bảo không sống được.
+不料今年夏天，它竟然结{jiē}了许多葡萄，一串一串的，又大又紫。|Không ngờ mùa hè năm nay nó lại kết rất nhiều quả, từng chùm một, vừa to vừa tím.
+丈夫高兴极了，要把收获的喜悦跟大家分享。|Chồng tôi vui lắm, muốn chia sẻ niềm vui thu hoạch với mọi người.
+他摘了几串，送给楼上一位做生意的先生。|Anh hái mấy chùm, đem biếu một ông làm ăn buôn bán ở tầng trên.
+那位先生很意外，警惕地看着他说：“我并没有要买葡萄，你有什么事要我帮忙吗？”|Ông ấy rất bất ngờ, cảnh giác nhìn anh nói: "Tôi có định mua nho đâu, anh có việc gì cần tôi giúp à?"
+丈夫尴尬地说：“没有，只是想请您尝一尝。”|Chồng tôi ngượng ngùng nói: "Không, chỉ là muốn mời ông nếm thử."
+他又去敲隔壁的门，一位年轻太太用手指捏起一颗葡萄，注视了半天，却不敢吃。|Anh lại sang gõ cửa nhà bên, một cô vợ trẻ nhón một quả nho, ngắm mãi mà không dám ăn.
+只有对面的老大爷，接过葡萄就放进嘴里，笑着说：“真甜！”|Chỉ có ông cụ nhà đối diện nhận nho là bỏ ngay vào miệng, cười nói: "Ngọt thật!"
+丈夫回来以后说：“原来，把快乐分给别人，也不是一件简单的事。”|Về nhà, chồng tôi nói: "Hóa ra chia niềm vui cho người khác cũng không phải việc đơn giản."
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Giàn nho được trồng khi nào?|năm ngoái|*ba năm trước|mùa hè năm nay
+?@R1|Ông làm ăn buôn bán nghĩ gì khi được biếu nho?|*anh ấy có việc nhờ|nho có độc|nho chua
+?@R1|Ai ăn nho ngay?|cô vợ trẻ|ông tầng trên|*ông cụ đối diện
+X read|Chọn từ thích hợp
+?|他学习那么努力，___没考上，真让人意外。|*竟然|只是|并
+?|你误会了，我___没有这个意思。|竟然|*并|不料
+?|我以为今天天气很好，___下起雨来了。|*不料|并不|只是
+?|没什么事，我___想来看看你。|竟然|不料|*只是
+X write|Điền từ
+_我推开门___看，屋里一个人也没有。|一
+_大家都说汉语难，我觉得___不难。(không hề)|并
+_他带了伞出门，___没下雨。(không ngờ)|不料
+E Kể một chuyện bất ngờ trong cuộc sống của bạn (8–10 câu, dùng 不料, 竟然, 并不, 只是).|上个星期天，隔壁搬来了一家新邻居。我做了一些点心，想送给他们尝尝。我敲了敲门，一位老奶奶打开门，警惕地看着我。我说：“我是您的邻居，只是想请您吃点心。”不料她听了以后竟然哭了。我觉得很尴尬，以为自己说错了话。其实她并没有生气，她说：“在城市里住了十年，这是第一次有邻居来看我。”她请我进去喝茶，我们聊了很久。从那以后，我们成了好朋友，常常一起分享好吃的东西。|Chủ nhật tuần trước, bên cạnh có một gia đình mới dọn đến. Tôi làm ít bánh, muốn mang biếu họ. Tôi gõ cửa, một bà cụ mở cửa, cảnh giác nhìn tôi. Tôi nói: "Cháu là hàng xóm của bà, chỉ là muốn mời bà ăn bánh." Không ngờ bà nghe xong lại khóc. Tôi rất ngượng, tưởng mình nói sai. Thực ra bà không hề giận, bà nói: "Sống ở thành phố mười năm, đây là lần đầu có hàng xóm đến thăm bà." Bà mời tôi vào uống trà, chúng tôi trò chuyện rất lâu. Từ đó chúng tôi thành bạn tốt, hay chia nhau đồ ăn ngon.

@@ -1,0 +1,75 @@
+# 26|梁山伯与祝英台|Lương Sơn Bá và Chúc Anh Đài
+s: 由于 / 因为, 始终 / 一直, 表达 / 表示, 宁可…也不…; truyện dân gian
+g: Đọc và kể lại một truyền thuyết nổi tiếng
+g: Dùng 由于, 始终, 宁可…也不…
+V
+结拜|đ|kết nghĩa (kết bái)
+传说|dđ|truyền thuyết (truyền thuyết)
+家喻户晓|tn|nhà nhà đều biết
+好学|t|ham học (hiếu học)|hào xué
+哀求|đ|van nài (ai cầu)
+学问|d|học vấn (học vấn)
+出众|t|xuất chúng (xuất chúng)|chū zhòng
+人品|d|nhân phẩm (nhân phẩm)
+一见如故|tn|mới gặp đã thân
+兄弟|d|anh em (huynh đệ)|xiōng dì
+深厚|t|sâu nặng (thâm hậu)
+始终|p|từ đầu đến cuối (thủy chung)
+拜托|đ|nhờ cậy (bái thác)
+暗示|đ|ám chỉ (ám thị)
+做媒|lh|làm mối (tố môi)
+嫁|đ|lấy chồng, gả (giá)
+表明|đ|tỏ rõ (biểu minh)
+求婚|lh|cầu hôn (cầu hôn)
+逼|đ|ép buộc (bức)
+坚决|t|kiên quyết (kiên quyết)
+坟墓|d|phần mộ (phần mộ)
+告别|đ|từ biệt (cáo biệt)
+宁可|p|thà (ninh khả)|nìng kě
+跪|đ|quỳ (quỵ)
+诉说|đ|giãi bày (tố thuyết)
+心愿|d|tâm nguyện (tâm nguyện)
+乌云|d|mây đen (ô vân)
+雷|d|sấm (lôi)
+裂|đ|nứt (liệt)
+蝴蝶|d|con bướm (hồ điệp)|hú dié
+飞翔|đ|bay lượn (phi tường)
+流传|đ|lưu truyền (lưu truyền)
+由于|n|do, bởi vì (do ư)
+G 由于 và 因为|由于…，(所以 / 因此 / 因而) …: văn viết, chỉ đứng vế đầu · 因为: cả hai vế
+> <s>他没来，由于他病了</s> (sai). Dùng 因为 khi nguyên nhân nói sau.
+由于天气不好，飞机晚点了。|Do thời tiết xấu, máy bay bị trễ.
+G 始终 và 一直|始终: từ đầu đến cuối, không có thời gian theo sau · 一直: có thể có thời gian, dùng cả cho tương lai
+> 我一直等到十点 (không dùng 始终).
+他始终没有告诉我真相。|Từ đầu đến cuối anh ấy không nói cho tôi sự thật.
+G 表达 và 表示|表达: diễn đạt tư tưởng, tình cảm (bằng lời, chữ) · 表示: bày tỏ thái độ, biểu thị ý nghĩa
+> 表达感情; 表示同意, 表示感谢.
+他点点头，表示同意。|Anh ấy gật đầu tỏ ý đồng ý.
+G 宁可…也不 / 也要…|宁可 + A，也不 + B
+> "Thà A chứ không B".
+我宁可走路去，也不坐他的车。|Tôi thà đi bộ chứ không đi xe của anh ta.
+R Lương Sơn Bá và Chúc Anh Đài
+这是一个在中国家喻户晓的传说，已经流传了一千多年。|Đây là truyền thuyết nhà nhà ở Trung Quốc đều biết, đã lưu truyền hơn một nghìn năm.
+从前有个姑娘叫祝英台，聪明好学。由于那时候女子不能上学，她哀求父亲让她女扮男装，去杭州读书。|Ngày xưa có cô gái tên Chúc Anh Đài, thông minh ham học. Do thời đó con gái không được đi học, cô van nài cha cho mình cải trang nam đến Hàng Châu học.
+路上，她遇到了去杭州上学的梁山伯。两个人一见如故，结拜成了兄弟。|Trên đường, cô gặp Lương Sơn Bá cũng đến Hàng Châu học. Hai người mới gặp đã thân, kết nghĩa anh em.
+他们一起学习了三年，感情非常深厚，梁山伯学问好，人品出众，可是始终不知道英台是个姑娘。|Họ học cùng nhau ba năm, tình cảm sâu nặng, Lương Sơn Bá học giỏi, nhân phẩm xuất chúng, nhưng từ đầu đến cuối không biết Anh Đài là con gái.
+后来，祝英台的父亲叫她回家。分别的时候，她一路上暗示自己的心意，老实的梁山伯却听不懂。|Về sau, cha gọi Chúc Anh Đài về nhà. Lúc chia tay, suốt đường cô ám chỉ lòng mình, nhưng Lương Sơn Bá thật thà nghe không hiểu.
+她只好说：“我家有个妹妹，跟我长得一样，我愿意为你们做媒。”|Cô đành nói: "Nhà tôi có cô em gái giống hệt tôi, tôi muốn làm mối cho hai người."
+等梁山伯知道了真相，赶到祝家求婚的时候，祝英台的父亲已经把她许给了一个当官的儿子。|Khi Lương Sơn Bá biết sự thật, vội đến nhà họ Chúc cầu hôn, cha Chúc Anh Đài đã hứa gả cô cho con trai một viên quan.
+梁山伯伤心极了，回家以后就病倒了，不久离开了人世。|Lương Sơn Bá đau lòng vô cùng, về nhà thì ngã bệnh, không lâu sau qua đời.
+祝英台宁可死，也不愿意嫁给别人。父亲逼她，她说：“要我嫁，必须让我先去山伯的坟墓前告别。”|Chúc Anh Đài thà chết chứ không muốn lấy người khác. Cha ép, cô nói: "Muốn con lấy chồng thì phải để con đến mộ Sơn Bá từ biệt trước."
+迎亲那天，她跪在墓前，哭着诉说自己的心愿。|Hôm rước dâu, cô quỳ trước mộ, khóc giãi bày tâm nguyện của mình.
+忽然，天上乌云翻滚，雷声隆隆，坟墓裂开了，祝英台跳了进去。|Bỗng trên trời mây đen cuồn cuộn, sấm rền vang, ngôi mộ nứt ra, Chúc Anh Đài nhảy vào.
+过了一会儿，雨过天晴，从坟墓里飞出一对美丽的蝴蝶，在花丛中自由地飞翔，再也没有分开。|Một lát sau, mưa tạnh trời quang, từ trong mộ bay ra một đôi bướm xinh đẹp, tự do bay lượn giữa khóm hoa, không bao giờ chia lìa nữa.
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Vì sao Chúc Anh Đài phải cải trang nam?|để đi chơi|*vì con gái thời đó không được đi học|vì sợ bị cướp
+?@R1|Hai người học cùng nhau bao lâu?|một năm|*ba năm|mười năm
+?@R1|Khi chia tay, Chúc Anh Đài đề nghị gì?|cùng bỏ trốn|*làm mối cho "em gái" mình|viết thư cho nhau
+?@R1|Cuối cùng hai người biến thành gì?|đôi chim|ngôi sao|*đôi bướm
+X read|Chọn từ thích hợp
+?|___下大雪，学校放了一天假。|*由于|始终|宁可
+?|我等了一个小时，他___没有来。|由于|*始终|宁可
+?|我___少睡一会儿，也要把工作做完。|始终|由于|*宁可
+?|这首歌___了作者对家乡的感情。|表示同意|*表达|表明白
+E Kể lại một truyền thuyết của Việt Nam bằng tiếng Trung (12–15 câu).|在越南，“槟榔的故事”家喻户晓，已经流传了几千年。从前，有两个兄弟，哥哥和弟弟长得一样，感情非常深厚。父母去世以后，他们跟着一位老师学习。老师看到哥哥人品出众，就把女儿嫁给了他。结婚以后，哥哥始终很爱弟弟，可是由于工作太忙，跟弟弟谈话越来越少。弟弟感到很孤独，默默地离开了家。他走到一条河边，过不去，坐在那儿哭，最后死了，变成了一块白色的石头。哥哥去找弟弟，走到石头旁边，伤心地死去，变成了一棵槟榔树。妻子去找丈夫，也死在那儿，变成了一棵蒌叶，绕着槟榔树生长。后来，人们把槟榔、蒌叶和石灰放在一起吃，颜色变得红红的，象征永远不分开的感情。直到今天，越南人结婚的时候还离不开它们。|Ở Việt Nam, "Sự tích trầu cau" nhà nhà đều biết, đã lưu truyền mấy nghìn năm. Ngày xưa có hai anh em giống hệt nhau, tình cảm sâu nặng. Cha mẹ mất, họ theo một thầy học. Thầy thấy người anh nhân phẩm xuất chúng, bèn gả con gái cho. Cưới rồi, người anh vẫn luôn thương em, nhưng do quá bận nên nói chuyện với em ngày càng ít. Người em thấy cô đơn, lặng lẽ bỏ nhà đi. Đến một bờ sông không qua được, ngồi khóc rồi chết, hóa thành tảng đá trắng. Người anh đi tìm em, đến bên tảng đá, đau lòng mà chết, hóa thành cây cau. Người vợ đi tìm chồng cũng chết ở đó, hóa thành dây trầu quấn quanh cây cau. Về sau, người ta ăn cau, trầu và vôi cùng nhau, màu trở nên đỏ thắm, tượng trưng cho tình cảm không bao giờ chia lìa. Đến nay, đám cưới người Việt vẫn không thể thiếu chúng.
+C <p>Bản concerto vĩ cầm <b>《梁祝》</b> (1959) dựa trên truyền thuyết này. Bạn đã gặp 小提琴协奏曲 ở Quyển 3 bài 5. Đây cũng là bài cuối của cả bộ giáo trình.</p>

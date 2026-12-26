@@ -1,0 +1,71 @@
+# 29|我都做对了|Tôi làm đúng hết rồi
+s: Bổ ngữ kết quả 完, 懂, 见, 开, 上, 到, 成
+g: Nói kết quả hành động
+g: Phủ định bổ ngữ kết quả với 没
+V
+看见|đ|nhìn thấy (khán kiến)
+听见|đ|nghe thấy (thính kiến)
+完|đ|xong, hết (hoàn)
+题|d|câu hỏi, đề (đề)
+道|l|câu (đề, câu hỏi) (đạo)
+成绩|d|thành tích, điểm (thành tích)
+句子|d|câu (cú tử)
+干什么|c|làm gì
+词|d|từ (từ)
+糟糕|t|hỏng rồi, tệ (tao cao)
+成|đ|thành (thành)
+回信|lh|hồi âm, trả lời thư (hồi tín)
+故事|d|câu chuyện (cố sự)
+页|l|trang (hiệt)
+笑|đ|cười (tiếu)
+会话|d|hội thoại (hội thoại)
+念|đ|đọc to (niệm)
+答|đ|trả lời (đáp)|dá
+办法|d|cách, biện pháp (biện pháp)
+打开|đ|mở ra (đả khai)
+合上|đ|gấp lại (hợp thượng)
+作业|d|bài tập về nhà (tác nghiệp)
+熟|t|thuộc, quen; chín (thục)|shú
+于是|n|thế là (vu thị)
+最好|p|tốt nhất là (tối hảo)
+G Bổ ngữ kết quả|Động từ + động từ / tính từ (+ 了)
+> Bổ ngữ đứng <b>ngay sau</b> động từ, không chèn gì vào giữa: 做完, 听懂, 写对, 看见, 学好. Tân ngữ đứng sau cả cụm.
+我做完作业了。|Tôi làm xong bài tập rồi.
+这道题我做错了。|Câu này tôi làm sai rồi.
+你听懂老师的话了吗？|Bạn nghe hiểu lời thầy chưa?
+G Phủ định: 没 + động từ + bổ ngữ|没(有) + 做完 / 听懂 / 看见
+> Dùng 没, bỏ 了. Chỉ dùng 不 trong câu điều kiện.
+我没看见你的词典。|Tôi không nhìn thấy từ điển của bạn.
+这本书我还没看完呢。|Quyển sách này tôi vẫn chưa đọc xong.
+G Bổ ngữ 上, 开, 到, 成|关上 · 打开 · 学到 · 写成
+> 上: khép lại, tiếp xúc; 开: tách ra; 到: đạt tới; 成: biến thành, thường là nhầm thành.
+请打开书，今天学到第十页。|Hãy mở sách, hôm nay học đến trang 10.
+我把“大”字写成“太”字了。|Tôi viết chữ 大 thành chữ 太 mất rồi.
+请关上门。|Xin đóng cửa lại.
+D Thi thế nào
+小雨|你今天考得怎么样？|Hôm nay bạn thi thế nào?
+阿明|不太好。题太多，我没做完。你呢？|Không tốt lắm. Nhiều câu quá, mình chưa làm xong. Còn bạn?
+小雨|我都做完了，也都做对了。|Mình làm xong hết rồi, cũng đúng hết.
+阿明|这个句子你听懂了吗？|Câu này bạn nghe hiểu không?
+小雨|听懂了，这个词是“糟糕”。|Hiểu, từ này là "糟糕".
+阿明|糟糕！我写成“蛋糕”了。|Hỏng rồi! Mình viết thành "蛋糕" (bánh ngọt) mất rồi.
+R Đọc truyện
+昨天老师让我们看一个故事，看完以后回答问题。|Hôm qua thầy bảo chúng tôi đọc một câu chuyện, đọc xong trả lời câu hỏi.
+我看到第五页，还有很多生词没看懂。|Tôi đọc đến trang 5, vẫn còn nhiều từ mới chưa hiểu.
+于是我打开词典，一个一个地查。|Thế là tôi mở từ điển, tra từng từ một.
+查完生词，我又念了两遍，最后都看懂了。|Tra xong từ mới, tôi lại đọc hai lần nữa, cuối cùng hiểu hết.
+老师说，要学好汉语，最好每天都念课文，念得越熟越好。|Thầy nói, muốn học tốt tiếng Hán, tốt nhất là ngày nào cũng đọc bài khóa, đọc càng thuộc càng tốt.
+我觉得这是一个好办法。|Tôi thấy đây là một cách hay.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Vì sao A Minh thi không tốt?|đến muộn|*chưa làm xong bài|quên bút
+?@D1|A Minh viết nhầm từ gì?|*糟糕 thành 蛋糕|蛋糕 thành 糟糕|鸡蛋 thành 蛋糕
+?@R1|Thầy khuyên làm gì mỗi ngày?|tra từ điển|*đọc to bài khóa|xem phim
+X read|Chọn bổ ngữ đúng
+?|你说得太快，我没听___。|*懂|开|上
+?|请打___窗户，太热了。|上|*开|完
+?|作业我都做___了，可以休息了。|见|*完|懂
+?|我在图书馆看___王老师了。|懂|*见|成
+X read|Chọn câu đúng
+?|Tôi chưa nghe hiểu.|我听没懂。|*我没听懂。|我没听懂了。
+?|Tôi làm xong bài tập rồi.|我做作业完了。|*我做完作业了。|我完做作业了。
+E Kể về một bài thi hoặc một cuốn sách bạn vừa đọc (5 câu, dùng ít nhất 4 bổ ngữ kết quả).|今天上午我们考试了。题很多，但是我都做完了。听力题我都听懂了，写汉字的时候写错了两个字。考完试以后，我看见阿明不太高兴，因为他没做完。我说：别难过，下次一定能考好。|Sáng nay chúng tôi thi. Đề rất nhiều câu nhưng tôi làm xong hết. Phần nghe tôi hiểu hết, lúc viết chữ Hán viết sai hai chữ. Thi xong, tôi thấy A Minh không vui lắm vì bạn ấy chưa làm xong. Tôi nói: Đừng buồn, lần sau nhất định sẽ thi tốt.

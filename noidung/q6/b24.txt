@@ -1,0 +1,69 @@
+# 24|情商|Trí tuệ cảm xúc
+s: 以…为…, 算, 不妨, 往往 / 常常, 是否; văn nghị luận
+g: Đọc văn nghị luận ngắn
+g: Dùng 往往, 不妨, 以…为…
+V
+情商|d|trí tuệ cảm xúc, EQ (tình thương)
+智商|d|chỉ số thông minh, IQ (trí thương)
+情绪|d|cảm xúc (tình tự)
+情感|d|tình cảm (tình cảm)
+体谅|đ|thông cảm (thể lượng)
+设身处地|tn|đặt mình vào hoàn cảnh người khác|shè shēn chǔ dì
+着想|đ|nghĩ cho (trước tưởng)|zhuó xiǎng
+动力|d|động lực (động lực)
+建立|đ|xây dựng (quan hệ) (kiến lập)
+人际|t|giữa người với người (nhân tế)
+因素|d|nhân tố (nhân tố)
+唯一|t|duy nhất (duy nhất)
+自觉|t|tự giác (tự giác)|zì jué
+竞争|đ|cạnh tranh (cạnh tranh)
+目标|d|mục tiêu (mục tiêu)|mù biāo
+发挥|đ|phát huy (phát huy)
+达到|đ|đạt đến (đạt đáo)
+讨厌|đ|ghét (thảo yếm)
+发脾气|lh|nổi cáu
+往往|p|thường thường (vãng vãng)
+是否|p|có … hay không (thị phủ)
+骂|đ|mắng, chửi (mạ)
+不良|t|không tốt (bất lương)
+不妨|p|cứ thử, chẳng ngại gì (bất phương)
+温和|t|ôn hòa (ôn hòa)
+一笑了之|tn|cười xòa cho qua|yí xiào liǎo zhī
+耐心|td|kiên nhẫn (nại tâm)
+距离|d|khoảng cách (cự ly)
+交际|đ|giao tiếp (giao tế)
+G 以…为…|以 + A + 为 + B
+> "Lấy A làm B, coi A là B", văn viết. 为 đọc wéi.
+他总是以帮助别人为{wéi}快乐。|Anh ấy luôn lấy việc giúp người làm niềm vui.
+G 往往 và 常常|往往: quy luật thường thấy, chỉ quá khứ đến nay, cần có điều kiện · 常常: chỉ tần suất, dùng cả tương lai và ý muốn
+> <s>请你往往来</s> (sai). Đúng: 请你常常来.
+紧张的时候，人往往会说错话。|Khi căng thẳng, người ta thường hay nói sai.
+G 不妨|不妨 + động từ (lặp lại / 一下)
+> Gợi ý nhẹ nhàng: "cứ thử … xem".
+你不妨跟他谈一谈。|Bạn cứ thử nói chuyện với anh ấy xem.
+G 是否|Chủ ngữ + 是否 + động từ
+> = 是不是, dùng trong văn viết.
+我不知道他是否同意。|Tôi không biết anh ấy có đồng ý hay không.
+R Trí tuệ cảm xúc
+有的人非常聪明，上学时成绩总是第一，可是工作以后却不太成功。|Có người rất thông minh, đi học luôn đứng đầu, nhưng đi làm lại không mấy thành công.
+有的人成绩普通，却跟谁都合得来，做什么都很顺利。这是为什么呢？|Có người thành tích bình thường mà với ai cũng hợp, làm gì cũng thuận lợi. Vì sao vậy?
+专家认为，智商不是成功的唯一因素，情商往往更重要。|Chuyên gia cho rằng chỉ số thông minh không phải nhân tố duy nhất của thành công, trí tuệ cảm xúc thường quan trọng hơn.
+那么，什么是情商呢？简单地说，包括下面几个方面。|Vậy trí tuệ cảm xúc là gì? Nói đơn giản, nó gồm mấy mặt sau.
+第一，了解自己的情绪，并且能管理它。生气的时候，不随便骂人、发脾气。|Thứ nhất, hiểu cảm xúc của mình và biết quản lý nó. Khi tức giận không tùy tiện mắng người, nổi cáu.
+第二，能自觉地为自己找到动力，不论竞争多么激烈，都向着目标努力。|Thứ hai, có thể tự giác tìm động lực cho mình, bất luận cạnh tranh gay gắt đến đâu vẫn nỗ lực hướng tới mục tiêu.
+第三，能体谅别人，设身处地地为别人着想，建立良好的人际关系。|Thứ ba, biết thông cảm, đặt mình vào hoàn cảnh người khác mà nghĩ cho họ, xây dựng quan hệ tốt với mọi người.
+你的情商高不高？不妨想一想下面这个情况。|EQ của bạn có cao không? Cứ thử nghĩ tình huống sau.
+在公共汽车上，有人踩了你的脚，还不道歉，你会怎么办？|Trên xe buýt, có người giẫm lên chân bạn mà không xin lỗi, bạn sẽ làm gì?
+有的人跟他大吵一架，结果一天都不高兴；有的人温和地看看他，一笑了之。|Có người cãi nhau to với anh ta, kết quả cả ngày không vui; có người ôn hòa nhìn anh ta, cười xòa cho qua.
+后一种人并不傻，他们知道，为一点儿小事破坏自己的心情，不值得。|Loại người thứ hai không hề ngốc, họ biết vì chuyện nhỏ mà làm hỏng tâm trạng mình thì không đáng.
+情商不是天生的，只要有耐心，每个人都可以慢慢提高。|Trí tuệ cảm xúc không phải bẩm sinh, chỉ cần kiên nhẫn, ai cũng có thể dần nâng cao.
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Theo chuyên gia, điều gì thường quan trọng hơn chỉ số thông minh?|tiền bạc|*trí tuệ cảm xúc|bằng cấp
+?@R1|Bài nêu mấy mặt của trí tuệ cảm xúc?|hai|*ba|năm
+?@R1|Người có EQ cao xử lý thế nào khi bị giẫm chân?|cãi nhau|xuống xe|*cười xòa cho qua
+X read|Chọn từ thích hợp
+?|太累的时候，人___容易生病。|不妨|*往往|是否
+?|你要是有空儿，___来我们这儿看看。|往往|是否|*不妨
+?|请告诉我你___参加明天的会议。|*是否|不妨|往往
+?|我们应该___他为榜样。|让|*以|从
+E Kể một tình huống bạn (hoặc người khác) xử lý bằng trí tuệ cảm xúc và rút ra bài học (12 câu).|我有一位同事，大家都很喜欢她，因为她的情商很高。有一次，一位顾客在我们店里大发脾气，说衣服的颜色不对，还骂了几句很难听的话。我听了很生气，正想跟他吵，她却温和地说：“先生，您先坐下喝杯水，我马上帮您解决。”顾客的情绪慢慢平静下来。她设身处地地为顾客着想，换了一件新的，还再三道歉。最后，那位顾客反而不好意思了，说自己不应该发脾气。我问她：“难道你不生气吗？”她笑着说：“生气往往不能解决问题。遇到这样的事，不妨先想想对方为什么着急。”她的话让我懂得了，管理好自己的情绪，才能建立良好的人际关系。|Tôi có một đồng nghiệp ai cũng quý vì EQ của cô rất cao. Có lần, một khách nổi cáu trong cửa hàng, bảo màu áo không đúng, còn mắng mấy câu khó nghe. Tôi nghe rất giận, đang định cãi thì cô ôn hòa nói: "Thưa anh, anh ngồi uống cốc nước đã, tôi giải quyết ngay cho anh." Cảm xúc của khách dần dịu lại. Cô đặt mình vào hoàn cảnh của khách, đổi cho chiếc mới, còn nhiều lần xin lỗi. Cuối cùng, vị khách ngược lại thấy ngại, nói mình không nên nổi cáu. Tôi hỏi: "Lẽ nào chị không giận?" Cô cười: "Giận dữ thường không giải quyết được vấn đề. Gặp chuyện thế này, cứ thử nghĩ xem vì sao đối phương sốt ruột." Lời cô khiến tôi hiểu: quản lý tốt cảm xúc của mình mới xây dựng được quan hệ tốt.

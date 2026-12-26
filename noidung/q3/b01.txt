@@ -1,0 +1,78 @@
+# 1|我比你更喜欢音乐|Tôi thích âm nhạc hơn bạn
+s: Câu so sánh với 比; bổ ngữ số lượng
+g: So sánh hơn kém giữa hai người, hai vật
+g: Nói mức chênh lệch: một chút, nhiều, số cụ thể
+g: Nói về thành phố, thời tiết, âm nhạc
+V
+世界|d|thế giới (thế giới)
+比|g|so với, hơn (tỉ)
+最|p|nhất (tối)
+更|p|càng, còn … hơn (cánh)|gèng
+变化|dđ|thay đổi (biến hóa)
+变|đ|biến đổi (biến)
+暑假|d|nghỉ hè (thử giả)
+人口|d|dân số (nhân khẩu)
+城市|d|thành phố (thành thị)
+增加|đ|tăng thêm (tăng gia)
+建筑|dđ|kiến trúc; xây dựng (kiến trúc)
+过去|d|quá khứ, trước kia (quá khứ)|guò qù
+漂亮|t|đẹp (phiêu lượng)
+暖和|t|ấm áp (noãn hòa)
+可是|n|nhưng (khả thị)
+暖气|d|lò sưởi (noãn khí)
+天气|d|thời tiết (thiên khí)
+预报|dđ|dự báo (dự báo)
+气温|d|nhiệt độ không khí (khí ôn)
+度|l|độ (độ)
+屋子|d|căn phòng (ốc tử)
+家庭|d|gia đình (gia đình)
+旅馆|d|nhà trọ, khách sạn nhỏ (lữ quán)
+迷|dđ|người hâm mộ; mê (mê)
+也许|p|có lẽ (dã hứa)
+古典|t|cổ điển (cổ điển)
+现代|t|hiện đại (hiện đại)
+流行|đ|thịnh hành, phổ biến (lưu hành)
+歌曲|d|ca khúc (ca khúc)
+年轻|t|trẻ (niên khinh)
+歌词|d|lời bài hát (ca từ)
+G Câu so sánh với 比|A + 比 + B + tính từ / động từ tâm lý
+> "A … hơn B". Trước tính từ <b>không dùng</b> 很, 非常, 太. Có thể dùng 更 hoặc 还: "còn … hơn".
+今天比昨天冷。|Hôm nay lạnh hơn hôm qua.
+我比你更喜欢音乐。|Tôi còn thích âm nhạc hơn bạn.
+! Sai: <s>今天比昨天很冷</s>.
+G Phủ định so sánh|A + 没有 + B + (这么 / 那么) + tính từ
+> "A không … bằng B". 不比 chỉ có nghĩa "không hơn (có thể bằng)".
+上海的冬天没有北京那么冷。|Mùa đông Thượng Hải không lạnh bằng Bắc Kinh.
+G Bổ ngữ số lượng trong câu 比|A 比 B + tính từ + 一点儿 / 得多 / 多了 / số lượng
+> Mức chênh lệch đứng <b>sau</b> tính từ: 大两岁, 高五度, 贵得多.
+哥哥比我大三岁。|Anh trai hơn tôi ba tuổi.
+这个城市比过去漂亮多了。|Thành phố này đẹp hơn trước nhiều.
+今天比昨天高两度。|Hôm nay cao hơn hôm qua hai độ.
+D Thành phố thay đổi|Tiểu Vũ gặp lại A Minh sau kỳ nghỉ hè.
+小雨|暑假你回老家了吗？|Nghỉ hè bạn có về quê không?
+阿明|回去了。我们那个城市变化很大，比以前漂亮多了。|Có về. Thành phố mình thay đổi rất lớn, đẹp hơn trước nhiều.
+小雨|人口也增加了吧？|Dân số chắc cũng tăng nhỉ?
+阿明|对，增加了很多。新建筑也比过去多得多。|Đúng, tăng rất nhiều. Nhà cửa mới cũng nhiều hơn trước rất nhiều.
+小雨|你们那儿冬天比北京暖和吗？|Mùa đông chỗ các bạn ấm hơn Bắc Kinh không?
+阿明|气温比北京高，可是屋子里没有暖气，我觉得比北京还冷。|Nhiệt độ cao hơn Bắc Kinh, nhưng trong phòng không có lò sưởi, mình thấy còn lạnh hơn Bắc Kinh.
+小雨|天气预报说，明天比今天低五度，多穿点儿衣服吧。|Dự báo thời tiết nói ngày mai thấp hơn hôm nay 5 độ, mặc thêm áo nhé.
+R Hai người mê nhạc
+阿兰和安娜都是音乐迷，不过她们喜欢的音乐不一样。|A Lan và Anna đều mê nhạc, nhưng loại nhạc họ thích không giống nhau.
+阿兰更喜欢古典音乐，她觉得古典音乐比流行歌曲好听。|A Lan thích nhạc cổ điển hơn, cô ấy thấy nhạc cổ điển hay hơn ca khúc thịnh hành.
+安娜比阿兰小一岁，她最喜欢现代流行歌曲。|Anna kém A Lan một tuổi, cô ấy thích nhất ca khúc hiện đại đang thịnh hành.
+她说，流行歌曲的歌词很有意思，年轻人都爱听。|Cô ấy nói lời của ca khúc thịnh hành rất thú vị, giới trẻ đều thích nghe.
+也许以后她们会喜欢对方的音乐。|Có lẽ sau này họ sẽ thích nhạc của nhau.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Vì sao A Minh thấy quê mình lạnh hơn Bắc Kinh?|nhiệt độ thấp hơn|*trong phòng không có lò sưởi|hay có tuyết
+?@D1|Ngày mai so với hôm nay thế nào?|cao hơn 5 độ|*thấp hơn 5 độ|bằng nhau
+?@R1|Ai lớn tuổi hơn?|*A Lan|Anna|bằng tuổi
+X read|Chọn câu đúng
+?|Anh ấy cao hơn tôi nhiều.|他比我很高。|*他比我高得多。|他高比我得多。
+?|Táo rẻ hơn cam hai tệ.|苹果比橘子两块便宜。|*苹果比橘子便宜两块。|苹果便宜比橘子两块。
+?|Tôi không cao bằng anh ấy.|我不高比他。|*我没有他高。|我比他没有高。
+?|Hôm nay còn nóng hơn hôm qua.|*今天比昨天更热。|今天比昨天很热。|今天更比昨天热了很。
+X write|Dùng 比 viết câu
+_我二十岁，他二十三岁。→ 他___我大三岁。|比
+_毛衣两百块，衬衣一百块。→ 毛衣比衬衣贵___。|一百块;得多;多了;一百块钱
+_北京零下五度，上海五度。→ 上海___北京那么冷。|没有
+E So sánh hai thành phố bạn biết (6–7 câu, dùng 比, 没有, 得多).|河内是一个古老的城市，胡志明市比河内年轻。胡志明市的人口比河内多，高楼也比河内多得多。河内的冬天比胡志明市冷，胡志明市没有冬天，天天都很暖和。河内的东西没有胡志明市那么贵。我更喜欢河内，因为那儿很安静。|Hà Nội là một thành phố cổ, Thành phố Hồ Chí Minh trẻ hơn Hà Nội. Dân số TP.HCM đông hơn Hà Nội, nhà cao tầng cũng nhiều hơn hẳn. Mùa đông Hà Nội lạnh hơn, TP.HCM không có mùa đông, ngày nào cũng ấm. Đồ ở Hà Nội không đắt bằng TP.HCM. Tôi thích Hà Nội hơn vì ở đó yên tĩnh.

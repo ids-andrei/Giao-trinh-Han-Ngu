@@ -1,0 +1,70 @@
+# 19|无声的泪|Giọt nước mắt lặng thầm
+s: 不得不 / 只好, 使得, 趁, 感激 / 感谢 / 感动, 一次又一次
+g: Đọc truyện về người khiếm thính đi tìm việc
+g: Dùng 不得不, 趁, 使得
+V
+残疾|t|khuyết tật (tàn tật)|cán jí
+歧视|đ|kỳ thị (kỳ thị)
+求职|đ|xin việc (cầu chức)
+勇气|d|can đảm (dũng khí)
+不得不|p|buộc phải (bất đắc bất)|bù dé bù
+拒绝|đ|từ chối (cự tuyệt)
+报社|d|tòa soạn báo (báo xã)
+适合|đ|phù hợp (thích hợp)
+胜任|đ|đảm đương được (thắng nhiệm)|shèng rèn
+重大|t|trọng đại (trọng đại)
+事件|d|sự kiện (sự kiện)
+新闻|d|tin tức (tân văn)
+聋哑|t|câm điếc (lung á)
+延误|đ|làm chậm trễ (diên ngộ)
+宝贵|t|quý báu (bảo quý)
+差错|d|sai sót (sai thác)|chā cuò
+使得|đ|khiến cho (sử đắc)
+单位|d|cơ quan (đơn vị)
+重新|p|lại, làm lại (trùng tân)|chóng xīn
+眼神|d|ánh mắt (nhãn thần)
+以往|d|trước kia (dĩ vãng)
+趁|g|nhân lúc (sấn)
+手语|d|ngôn ngữ ký hiệu (thủ ngữ)
+沟通|đ|giao tiếp (câu thông)
+放弃|đ|từ bỏ (phóng khí)
+配合|đ|phối hợp (phối hợp)
+崇高|t|cao cả (sùng cao)
+泪水|d|nước mắt (lệ thủy)
+G 不得不 và 只好|不得不 + động từ: buộc phải, hoàn cảnh ép · 只好 + động từ: đành, không còn cách khác
+> 只好 có thể đi với phủ định (只好不去); 不得不 thì không.
+下大雨了，比赛不得不停下来。|Mưa to, trận đấu buộc phải dừng lại.
+G 趁|趁 + thời cơ / tính từ + (着) + động từ
+> "Nhân lúc", "tranh thủ khi".
+饺子要趁热吃。|Sủi cảo phải ăn khi còn nóng.
+趁大家都在，我说一件事。|Nhân lúc mọi người đông đủ, tôi nói một việc.
+G 使得|Nguyên nhân + 使得 + ai / cái gì + kết quả
+> "Khiến cho", dùng trong văn viết.
+这场大雪使得交通更加困难。|Trận tuyết lớn này khiến giao thông càng khó khăn.
+G 感激, 感谢, 感动|感谢: cảm ơn (hành động nói ra) · 感激: biết ơn sâu (trong lòng) · 感动: cảm động
+> 他感动得哭了. 我感谢你. 我心里很感激他.
+我心里非常感激他。|Trong lòng tôi vô cùng biết ơn anh ấy.
+R Giọt nước mắt lặng thầm
+小林是个聋哑姑娘，听不见声音，也不会说话。|Tiểu Lâm là một cô gái câm điếc, không nghe được âm thanh, cũng không nói được.
+大学毕业以后，她一次又一次地去求职，又一次又一次地被拒绝。|Tốt nghiệp đại học, cô hết lần này đến lần khác đi xin việc, rồi hết lần này đến lần khác bị từ chối.
+有的单位虽然不说，但是从他们的眼神里，她看得出歧视和怀疑。|Có cơ quan tuy không nói, nhưng qua ánh mắt họ cô nhận ra sự kỳ thị và nghi ngờ.
+她差一点儿放弃了，可是母亲用手语对她说：“别怕，总有适合你的地方。”|Cô suýt bỏ cuộc, nhưng mẹ dùng ngôn ngữ ký hiệu nói: "Đừng sợ, rồi sẽ có nơi phù hợp với con."
+她鼓起勇气，走进了一家报社。总编看了她画的版面，决定让她试一试。|Cô lấy hết can đảm bước vào một tòa soạn. Tổng biên tập xem trang báo cô vẽ, quyết định cho cô thử việc.
+同事们很担心：她能胜任这么紧张的工作吗？|Đồng nghiệp rất lo: cô có đảm đương được công việc căng thẳng thế không?
+一天夜里，发生了一起重大事件，报社不得不重新安排第一版。|Một đêm nọ, xảy ra một sự kiện lớn, tòa soạn buộc phải sắp xếp lại trang nhất.
+时间非常宝贵，出一点儿差错都会延误出报。|Thời gian vô cùng quý, sai một chút thôi cũng làm chậm giờ ra báo.
+办公室里电话声、喊声响成一片，使得大家的心都很乱，只有小林安静地工作着。|Trong văn phòng tiếng chuông điện thoại, tiếng gọi nhau vang lên hỗn loạn khiến ai cũng rối trí, chỉ có Tiểu Lâm lặng lẽ làm việc.
+因为听不见，她的注意力比谁都集中，不到一个小时，新的版面就完成了，比以往都快。|Vì không nghe thấy, cô tập trung hơn bất cứ ai, chưa đến một tiếng, trang báo mới đã hoàn thành, nhanh hơn mọi khi.
+总编趁休息的时候，学了一句手语，走到她面前，慢慢地打出来：“谢谢你，你是最棒的！”|Nhân lúc nghỉ, tổng biên tập học một câu ký hiệu, đến trước mặt cô, chậm rãi ra dấu: "Cảm ơn em, em là người giỏi nhất!"
+小林愣住了，泪水无声地流了下来。|Tiểu Lâm sững người, nước mắt lặng lẽ tuôn rơi.
+从那天起，报社的每一个人都开始学手语，好跟她沟通，配合得也越来越好。|Từ hôm đó, mọi người trong tòa soạn đều bắt đầu học ngôn ngữ ký hiệu để giao tiếp với cô, phối hợp cũng ngày càng ăn ý.
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Tiểu Lâm làm công việc gì?|viết tin|*trình bày trang báo|trực điện thoại
+?@R1|Vì sao cô làm nhanh hơn mọi người?|*tập trung vì không bị tiếng ồn làm phiền|có nhiều người giúp|đã làm từ trước
+?@R1|Tổng biên tập cảm ơn cô bằng cách nào?|tăng lương|viết thư|*học một câu ngôn ngữ ký hiệu
+X read|Chọn từ thích hợp
+?|没有公共汽车了，我们___走路回家。|趁|*不得不|使得
+?|___天气好，把衣服洗了吧。|*趁|使得|不得不
+?|他的话___大家都笑了。|趁|*使得|不得不
+?|这部电影让我非常___。|感谢|感激地|*感动
+E Viết về một người vượt lên hoàn cảnh khiến bạn khâm phục (12 câu).|我认识一位残疾人，大家都叫他老陈。他小时候因为一场大病，右手不能动了。为了生活，他不得不学习用左手写字、做饭、修理东西。年轻的时候，他一次又一次地去求职，可是很多单位都拒绝了他。他从来没有放弃，后来，他自己开了一家小小的修表店。修表是一个需要细心的工作，刚开始出过不少差错，使得有些顾客不满意。可是他不怕失败，每天练习十几个小时。如今，他的店在我们这条街上最有名。去年，他还趁周末免费教几个残疾青年修表。他说：“别人帮助过我，我心里很感激，所以我也要帮助别人。”他的精神让我非常感动。|Tôi quen một người khuyết tật, mọi người gọi là bác Trần. Hồi nhỏ do một trận ốm nặng, tay phải của bác không cử động được. Để sống, bác buộc phải học viết, nấu cơm, sửa đồ bằng tay trái. Thời trẻ, bác hết lần này đến lần khác đi xin việc nhưng nhiều nơi từ chối. Bác không bao giờ bỏ cuộc, sau tự mở một tiệm sửa đồng hồ nhỏ. Sửa đồng hồ cần tỉ mỉ, lúc đầu xảy ra không ít sai sót khiến một số khách không hài lòng. Nhưng bác không sợ thất bại, mỗi ngày luyện hơn chục tiếng. Nay tiệm của bác nổi tiếng nhất phố tôi. Năm ngoái, bác còn tranh thủ cuối tuần dạy miễn phí cho mấy thanh niên khuyết tật. Bác nói: "Người khác từng giúp bác, trong lòng bác rất biết ơn, nên bác cũng phải giúp người khác." Tinh thần ấy khiến tôi vô cùng cảm động.

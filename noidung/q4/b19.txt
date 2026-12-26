@@ -1,0 +1,70 @@
+# 19|有困难找警察|Gặp khó khăn thì tìm cảnh sát
+s: Câu phức rút gọn không dùng liên từ; bổ ngữ trạng thái (2)
+g: Hiểu câu rút gọn trong khẩu ngữ
+g: Tả mức độ: …得 + cả câu
+V
+困难|d|khó khăn (khốn nan)
+警察|d|cảnh sát (cảnh sát)
+到处|p|khắp nơi (đáo xứ)
+感动|đ|cảm động (cảm động)
+十字路口|d|ngã tư (thập tự lộ khẩu)
+夫妻|d|vợ chồng (phu thê)
+看样子|c|xem ra, trông có vẻ
+样子|d|dáng vẻ (dạng tử)
+农村|d|nông thôn (nông thôn)
+来往|đ|đi lại, qua lại (lai vãng)
+敢|nn|dám (cảm)
+立即|p|lập tức (lập tức)
+扶|đ|đỡ, dìu (phù)
+情景|d|cảnh tượng (tình cảnh)
+发生|đ|xảy ra (phát sinh)
+抱|đ|ôm, bế (bão)
+脚|d|bàn chân (cước)
+面前|d|trước mặt (diện tiền)
+叔叔|d|chú (thúc thúc)
+弯|đ|cong, cúi (loan)
+腰|d|eo, lưng (yêu)
+画家|d|họa sĩ (họa gia)
+松|d|cây tùng (tùng)
+竹|d|cây trúc (trúc)
+梅|d|hoa mai (mai)
+字画|d|tranh chữ (tự họa)
+过奖|đ|quá khen (quá tưởng)
+G Câu phức rút gọn|有困难找警察 = (如果) 有困难，(就) 找警察
+> Khẩu ngữ thường bỏ liên từ 因为, 如果, 虽然…; quan hệ ý nghĩa hiểu qua ngữ cảnh.
+有困难找警察。|Gặp khó khăn thì tìm cảnh sát.
+东西太贵，我没买。|Đồ đắt quá nên tôi không mua.
+下雨我也去。|Mưa tôi cũng đi.
+G Bổ ngữ trạng thái là cụm động từ hoặc câu|Động từ / tính từ + 得 + cụm động từ / câu
+> "Đến mức …".
+她感动得哭了。|Cô ấy cảm động đến phát khóc.
+他高兴得跳起来了。|Anh ấy vui đến nhảy cẫng lên.
+我累得一句话也不想说。|Tôi mệt đến không muốn nói câu nào.
+G 看样子|看样子，+ nhận định
+> "Xem ra …": đoán qua những gì nhìn thấy.
+看样子，他们是从农村来的。|Xem ra họ từ nông thôn lên.
+D Mua tranh
+阿明|这幅画儿画的是什么？|Bức tranh này vẽ gì vậy?
+画家|松、竹、梅。冬天别的花都没有了，只有它们不怕冷，人们把它们叫做“岁寒三友”。|Tùng, trúc, mai. Mùa đông các loài hoa khác đều tàn, chỉ có chúng không sợ rét, người ta gọi chúng là "ba người bạn mùa đông".
+阿明|您画得真好，好得我都不想走了。|Ông vẽ đẹp quá, đẹp đến mức cháu không muốn đi nữa.
+画家|过奖了。你喜欢，我便宜一点儿卖给你。|Quá khen rồi. Cháu thích thì tôi bán rẻ cho.
+阿明|太好了！有时间我还来看您的字画。|Hay quá! Có thời gian cháu lại đến xem tranh chữ của ông.
+R Người cảnh sát ở ngã tư
+那是一个冬天的下午，刚下过大雪，路上很滑。|Đó là một buổi chiều mùa đông, tuyết to vừa rơi, đường rất trơn.
+一对老年夫妻站在十字路口，看样子是从农村来的，路上来往的车很多，他们不敢过马路。|Một đôi vợ chồng già đứng ở ngã tư, xem ra từ nông thôn lên, xe cộ qua lại rất nhiều, họ không dám qua đường.
+一位年轻的警察看见了，立即走过去，一手扶着老大爷，一手扶着老大娘，慢慢地走到马路对面。|Một cảnh sát trẻ nhìn thấy, lập tức đi tới, một tay đỡ ông, một tay đỡ bà, từ từ đi sang bên kia đường.
+这时他发现大娘的鞋带开了，就弯下腰，给她系上。|Lúc đó anh phát hiện dây giày của bà bị tuột, bèn cúi xuống buộc lại cho bà.
+大娘感动得说不出话来，大爷拉着他的手说：“孩子，谢谢你！”|Bà cảm động đến nói không nên lời, ông nắm tay anh nói: "Cháu ơi, cảm ơn cháu!"
+警察笑着说：“别客气，有困难找警察。”|Người cảnh sát cười nói: "Đừng khách sáo ạ, gặp khó khăn cứ tìm cảnh sát."
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|"Ba người bạn mùa đông" là gì?|*tùng, trúc, mai|hoa, cỏ, cây|tuyết, băng, gió
+?@R1|Vì sao đôi vợ chồng già không dám qua đường?|trời tối|*xe qua lại nhiều|đường đang sửa
+?@R1|Người cảnh sát buộc cái gì cho bà?|khăn|túi|*dây giày
+X read|Chọn cách hiểu đúng
+?|有事给我打电话。|*Nếu có việc thì gọi cho tôi.|Có người gọi cho tôi.|Vì có việc nên tôi gọi.
+?|便宜我就买。|Rẻ nên tôi đã mua.|*Nếu rẻ thì tôi mua.|Tuy rẻ nhưng tôi mua.
+?|他病了，没来。|*Vì ốm nên anh ấy không đến.|Tuy ốm anh ấy vẫn đến.|Nếu ốm anh ấy sẽ không đến.
+X read|Chọn câu đúng
+?|Cô ấy vui đến phát khóc.|*她高兴得哭了。|她哭得高兴了。|她高兴哭得了。
+?|Anh ấy bận đến mức không có thời gian ăn cơm.|他忙没有时间吃饭得。|*他忙得没有时间吃饭。|他忙得很没有时间吃饭了。
+E Kể một lần bạn được người lạ giúp đỡ (8 câu, dùng …得 + câu).|去年冬天，我第一次一个人去北京旅行。那天下着大雪，天已经黑了，我找不到宾馆，急得都要哭了。我站在十字路口，不知道该往哪儿走。这时候，一位警察叔叔走到我面前，问我有什么困难。我把地址给他看，他说离这儿不远，就带我走过去。路上他还帮我提行李。到了宾馆，我感动得不知道说什么好，他笑着说：“有困难找警察。”|Mùa đông năm ngoái, lần đầu tôi đi du lịch Bắc Kinh một mình. Hôm đó tuyết rơi to, trời đã tối, tôi không tìm được khách sạn, sốt ruột sắp khóc. Tôi đứng ở ngã tư, không biết đi hướng nào. Lúc đó một chú cảnh sát đến trước mặt, hỏi tôi có khó khăn gì. Tôi đưa địa chỉ cho chú xem, chú nói không xa, liền dẫn tôi đi. Trên đường chú còn xách hành lý giúp tôi. Đến khách sạn, tôi cảm động không biết nói gì, chú cười nói: "Gặp khó khăn thì tìm cảnh sát."

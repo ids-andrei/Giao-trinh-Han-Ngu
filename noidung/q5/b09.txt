@@ -1,0 +1,69 @@
+# 9|幸福的感觉|Cảm giác hạnh phúc
+s: 曾经, 到底, 对…来说, 只要…就…, 算, 原来
+g: Bàn về khái niệm hạnh phúc
+g: Nêu ý kiến cá nhân với 对…来说, 到底
+V
+富翁|d|người giàu (phú ông)
+到底|p|rốt cuộc (đáo để)
+拥有|đ|sở hữu (ủng hữu)
+权力|d|quyền lực (quyền lực)
+完全|p|hoàn toàn (hoàn toàn)
+个人|d|cá nhân (cá nhân)
+永远|p|mãi mãi (vĩnh viễn)
+统一|t|thống nhất (thống nhất)
+标准|d|tiêu chuẩn (tiêu chuẩn)
+得到|đ|có được (đắc đáo)
+穷|t|nghèo (cùng)
+好心|d|lòng tốt (hảo tâm)
+回忆|dđ|hồi ức; nhớ lại (hồi ức)
+当初|d|lúc đầu (đương sơ)
+回报|dđ|báo đáp (hồi báo)
+美好|t|tốt đẹp (mỹ hảo)
+条件|d|điều kiện (điều kiện)
+收入|d|thu nhập (thu nhập)
+笑容|d|nụ cười (tiếu dung)
+抚养|đ|nuôi nấng (phủ dưỡng)
+话题|d|chủ đề (thoại đề)
+捐|đ|quyên góp (quyên)
+工程|d|công trình, dự án (công trình)
+贫穷|t|nghèo khó (bần cùng)
+算|đ|coi là (toán)
+原来|p|hóa ra; vốn là (nguyên lai)
+G 到底|到底 + câu hỏi (không dùng với 吗)
+> "Rốt cuộc". Chủ ngữ là đại từ nghi vấn thì 到底 đứng trước: 到底谁去？
+你到底去不去？|Rốt cuộc bạn có đi không?
+幸福到底是什么？|Rốt cuộc hạnh phúc là gì?
+G 对…来说|对 + người + 来说，…
+> "Đối với … mà nói", nêu góc nhìn của ai. Khác 拿…来说 (nêu ví dụ).
+对孩子来说，玩儿也是学习。|Đối với trẻ con, chơi cũng là học.
+G 算|算(是) + danh từ / tính từ
+> "Coi như, tính là". Phủ định: 不算.
+这个房间不算大，但是很舒服。|Căn phòng này không tính là rộng nhưng rất thoải mái.
+G 原来|原来 + điều mới phát hiện / tình trạng ban đầu
+> ① hóa ra; ② lúc đầu, vốn.
+我说怎么这么冷，原来窗户没关。|Tôi bảo sao lạnh thế, hóa ra cửa sổ chưa đóng.
+R Cảm giác hạnh phúc
+什么是幸福？这是一个古老的话题。|Hạnh phúc là gì? Đây là một chủ đề xưa cũ.
+有人说，幸福就是有钱；有人说，幸福就是拥有权力。|Có người nói hạnh phúc là có tiền; có người nói hạnh phúc là có quyền lực.
+其实，幸福没有统一的标准，它完全是个人的感觉。|Thực ra hạnh phúc không có tiêu chuẩn thống nhất, nó hoàn toàn là cảm nhận của mỗi người.
+我认识一对普通的夫妻，他们的收入不算高，房子也不大。|Tôi quen một đôi vợ chồng bình thường, thu nhập của họ không tính là cao, nhà cũng không rộng.
+可是每次见到他们，他们的脸上总是带着笑容。|Nhưng lần nào gặp, trên mặt họ cũng nở nụ cười.
+丈夫曾经是一个穷孩子，靠一位好心人的帮助才上完大学。|Người chồng từng là đứa trẻ nghèo, nhờ một người tốt bụng giúp đỡ mới học xong đại học.
+他常常回忆起当初的生活，想用自己的力量回报社会。|Anh thường nhớ lại cuộc sống hồi đó, muốn dùng sức mình báo đáp xã hội.
+现在，他们每年都捐一些钱给“希望工程”，帮助农村的孩子上学。|Bây giờ mỗi năm họ đều quyên một ít tiền cho "Dự án Hy vọng", giúp trẻ em nông thôn đến trường.
+去年，他们收到一封信，信里说：“叔叔、阿姨，我考上大学了！”|Năm ngoái họ nhận được một bức thư: "Chú ơi, cô ơi, cháu đỗ đại học rồi!"
+妻子说：“对我们来说，那一天是最幸福的一天。原来，让别人幸福，自己才会得到真正的幸福。”|Người vợ nói: "Đối với chúng tôi, hôm ấy là ngày hạnh phúc nhất. Hóa ra, làm cho người khác hạnh phúc thì mình mới có được hạnh phúc thật sự."
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Theo tác giả, hạnh phúc là gì?|có nhiều tiền|có quyền lực|*cảm nhận của mỗi người
+?@R1|Hai vợ chồng quyên tiền để làm gì?|xây bệnh viện|*giúp trẻ em nông thôn đi học|giúp người già
+?@R1|Bức thư báo tin gì?|*một em nhỏ đỗ đại học|một em nhỏ bị ốm|cảm ơn vì món quà
+X read|Chọn từ thích hợp
+?|你___喜欢不喜欢他？快说吧！|原来|*到底|曾经
+?|他___当过医生，现在是老师。|*曾经|到底|算是有
+?|___我来说，健康最重要。|拿|*对|从
+?|我以为他是中国人，___他是越南人。|*原来|到底|曾经
+X write|Điền từ
+_这件衣服两百块，不___贵。|算
+_只要跟家人在一起，我___觉得很幸福。|就
+_对老人来___，身体健康最重要。|说
+E Theo bạn hạnh phúc là gì? Viết 10 câu, có một ví dụ cụ thể.|幸福到底是什么？每个人的回答都不一样。对富翁来说，幸福也许是平安；对病人来说，幸福就是健康；对学生来说，考上大学就算幸福了。我认为，幸福没有统一的标准，它就在我们的生活里。拿我来说，每天下班回家，妈妈已经做好了饭，全家人坐在一起边吃边聊，我就觉得很幸福。以前我曾经以为有钱才会幸福，后来我去外地工作，收入高了，却常常感到孤独。原来，最珍贵的不是钱，是家人的笑容。只要懂得珍惜，人人都能得到幸福。|Hạnh phúc rốt cuộc là gì? Câu trả lời của mỗi người mỗi khác. Với người giàu, hạnh phúc có lẽ là bình an; với người bệnh, hạnh phúc là sức khỏe; với học sinh, đỗ đại học đã là hạnh phúc. Tôi cho rằng hạnh phúc không có tiêu chuẩn thống nhất, nó ở ngay trong cuộc sống. Lấy tôi mà nói, mỗi ngày đi làm về, mẹ đã nấu cơm xong, cả nhà vừa ăn vừa trò chuyện, tôi thấy rất hạnh phúc. Trước đây tôi từng nghĩ có tiền mới hạnh phúc, sau đi làm xa, thu nhập cao hơn mà lại hay cô đơn. Hóa ra quý nhất không phải tiền mà là nụ cười của gia đình. Chỉ cần biết trân trọng thì ai cũng có thể hạnh phúc.

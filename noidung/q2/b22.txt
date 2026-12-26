@@ -1,0 +1,72 @@
+# 22|我打算请老师教我京剧|Tôi định nhờ thầy dạy tôi Kinh kịch
+s: Câu kiêm ngữ với 请, 让, 叫; nói về sở thích
+g: Nói sở thích với 喜欢, 对…感兴趣
+g: Dùng câu kiêm ngữ nhờ, bảo ai làm gì
+V
+叫|đ|bảo, gọi (khiếu)
+让|đ|để, bảo, khiến (nhượng)
+大家|đt|mọi người (đại gia)
+谈|đ|nói về, bàn (đàm)
+自己|đt|bản thân, tự mình (tự kỷ)
+爱好|dđ|sở thích (ái hiếu)
+京剧|d|Kinh kịch (kinh kịch)
+喜欢|đ|thích (hỉ hoan)
+非常|p|vô cùng, rất (phi thường)
+唱|đ|hát (xướng)
+玩|đ|chơi (ngoạn)
+电脑|d|máy tính (điện não)
+下课|lh|tan học (hạ khóa)
+感到|đ|cảm thấy (cảm đáo)
+心情|d|tâm trạng (tâm tình)
+愉快|t|vui vẻ (du khoái)
+业余|t|nghiệp dư, ngoài giờ (nghiệp dư)
+以前|d|trước đây (dĩ tiền)
+书法|d|thư pháp (thư pháp)
+特别|p|đặc biệt (đặc biệt)
+感兴趣|c|có hứng thú
+兴趣|d|hứng thú (hứng thú)
+派|đ|cử, phái (phái)
+画|đ|vẽ (họa)
+画儿|d|bức tranh
+歌|d|bài hát (ca)
+比赛|dđ|thi đấu; trận đấu (bỉ tái)
+武术|d|võ thuật (vũ thuật)
+希望|dđ|hy vọng (hy vọng)
+演出|dđ|biểu diễn; buổi diễn (diễn xuất)
+G Câu kiêm ngữ|A + 请 / 让 / 叫 / 派 + B + động từ
+> B vừa là tân ngữ của động từ trước, vừa là chủ ngữ của động từ sau: "mời/bảo B làm gì". 请 lịch sự, 让 trung tính, 叫 thân mật, 派 = cử đi. Phủ định đặt trước động từ thứ nhất: 不让.
+老师让大家谈自己的爱好。|Thầy giáo bảo mọi người nói về sở thích của mình.
+我想请林老师教我书法。|Tôi muốn nhờ cô Lâm dạy tôi thư pháp.
+妈妈不让弟弟玩电脑。|Mẹ không cho em trai chơi máy tính.
+G 对…感兴趣|Chủ ngữ + 对 + sự vật + (很) 感兴趣
+> Phủ định: 对…不感兴趣. Cụm 对… đứng trước động từ.
+我对中国文化很感兴趣。|Tôi rất hứng thú với văn hóa Trung Quốc.
+他对足球比赛不感兴趣。|Anh ấy không hứng thú với thi đấu bóng đá.
+G 喜欢 + động từ|喜欢 / 打算 / 希望 + động từ
+> Đi trực tiếp với cụm động từ, giống tiếng Việt.
+我非常喜欢唱歌。|Tôi rất thích hát.
+我希望明年去中国旅行。|Tôi hy vọng năm sau đi du lịch Trung Quốc.
+D Nói về sở thích|Trong giờ nói.
+老师|今天我想请大家谈谈自己的爱好。谁先说？|Hôm nay tôi muốn mời mọi người nói về sở thích của mình. Ai nói trước?
+大卫|老师，让我先说吧。我的爱好是看京剧。|Thầy ơi, để em nói trước. Sở thích của em là xem Kinh kịch.
+老师|你喜欢看京剧？|Em thích xem Kinh kịch à?
+大卫|是啊，非常喜欢。我还打算请一位老师教我唱京剧。|Vâng, rất thích ạ. Em còn định nhờ một thầy dạy em hát Kinh kịch.
+老师|阿兰，你有什么爱好？|A Lan, em có sở thích gì?
+阿兰|我喜欢玩电脑，下课以后常听音乐，听音乐的时候心情特别愉快。|Em thích chơi máy tính, tan học hay nghe nhạc, lúc nghe nhạc tâm trạng đặc biệt vui.
+R Sở thích của Anna
+安娜以前对书法不感兴趣。|Trước đây Anna không hứng thú với thư pháp.
+来中国以后，她常去看画儿，也常去看书法。|Sau khi đến Trung Quốc, cô ấy hay đi xem tranh, cũng hay đi xem thư pháp.
+现在她特别喜欢中国书法。|Bây giờ cô ấy đặc biệt thích thư pháp Trung Quốc.
+她请王老师教她写毛笔字。|Cô ấy nhờ thầy Vương dạy viết chữ bút lông.
+王老师让她每天都练习。|Thầy Vương bảo cô ấy ngày nào cũng luyện.
+她说，写字的时候感到很安静，很愉快。|Cô ấy nói, lúc viết chữ cảm thấy rất tĩnh lặng, rất vui.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Sở thích của David là gì?|chơi máy tính|*xem Kinh kịch|nghe nhạc
+?@D1|A Lan thường làm gì sau khi tan học?|*nghe nhạc|vẽ tranh|chơi bóng
+?@R1|Ai dạy Anna viết chữ?|cô Lâm|*thầy Vương|David
+?@R1|Trước khi đến Trung Quốc, Anna thế nào?|rất thích thư pháp|*không hứng thú với thư pháp|đã học thư pháp
+X read|Chọn câu đúng
+?|Thầy bảo chúng tôi đọc bài khóa.|老师我们让读课文。|*老师让我们读课文。|让老师我们读课文。
+?|Tôi hứng thú với võ thuật.|我感兴趣武术。|*我对武术感兴趣。|我感兴趣对武术。
+?|Mẹ không cho tôi đi.|妈妈让我不去吧。|*妈妈不让我去。|妈妈让我去不。
+E Viết 5–6 câu về sở thích của bạn (dùng 喜欢, 对…感兴趣, 请…教).|我的爱好是听音乐和看书。以前我对京剧不感兴趣，现在我特别喜欢。我打算请一位老师教我唱京剧。下课以后我也常跟朋友一起打篮球，心情非常愉快。|Sở thích của tôi là nghe nhạc và đọc sách. Trước đây tôi không hứng thú với Kinh kịch, bây giờ tôi đặc biệt thích. Tôi định nhờ một thầy dạy tôi hát Kinh kịch. Tan học tôi cũng hay chơi bóng rổ với bạn bè, tâm trạng rất vui vẻ.

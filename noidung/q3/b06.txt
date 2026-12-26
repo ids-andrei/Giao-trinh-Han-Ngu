@@ -1,0 +1,73 @@
+# 6|我是跟旅游团一起来的|Tôi đến cùng đoàn du lịch
+s: Cấu trúc 是…的; 一…就…; tính từ lặp lại
+g: Hỏi và nhấn mạnh thời gian, nơi chốn, cách thức của việc đã xảy ra
+g: Tả người, tả vật bằng tính từ lặp lại
+V
+前天|d|hôm kia (tiền thiên)
+后天|d|ngày kia (hậu thiên)
+导游|d|hướng dẫn viên (đạo du)
+研究生|d|học viên cao học (nghiên cứu sinh)
+打工|lh|làm thuê, làm thêm (đả công)
+利用|đ|tận dụng, lợi dụng (lợi dụng)
+假期|d|kỳ nghỉ (giả kỳ)
+旅行社|d|công ty du lịch (lữ hành xã)
+组织|dđ|tổ chức (tổ chức)
+老板|d|ông chủ (lão bản)
+需要|dđ|cần; nhu cầu (nhu yếu)
+经常|p|thường xuyên (kinh thường)
+收集|đ|thu thập (thu tập)
+安排|đ|sắp xếp (an bài)
+帮助|dđ|giúp đỡ (bang trợ)
+铁路|d|đường sắt (thiết lộ)
+风光|d|phong cảnh (phong quang)
+商量|đ|bàn bạc (thương lượng)
+故乡|d|quê hương (cố hương)
+自由|td|tự do (tự do)
+活动|dđ|hoạt động (hoạt động)
+鼻子|d|mũi (tị tử)
+头发|d|tóc (đầu phát)|tóu fa
+眼睛|d|mắt (nhãn tình)
+声调|d|thanh điệu (thanh điệu)
+课题|d|đề tài (khóa đề)
+G 是…的 nhấn mạnh|是 + thời gian / nơi chốn / cách thức / người + động từ + 的
+> Việc <b>đã xảy ra rồi</b>, người nói muốn nhấn mạnh khi nào, ở đâu, bằng cách nào, với ai. 是 có thể bỏ trong câu khẳng định. Phủ định: <b>不是</b>…的.
+你是什么时候来的？|Bạn đến khi nào?
+我是跟旅游团一起来的。|Tôi đến cùng đoàn du lịch.
+他不是坐飞机来的，是坐火车来的。|Anh ấy không đến bằng máy bay mà đến bằng tàu hỏa.
+! Tân ngữ là danh từ có thể đứng sau 的: 你是在哪儿学的汉语？
+G 一…就…|一 + động từ 1 + 就 + động từ 2
+> "Hễ … là …", "vừa … liền …".
+我一放假就回家。|Tôi cứ được nghỉ là về nhà.
+她一听就懂。|Cô ấy vừa nghe là hiểu.
+G Tính từ lặp lại|AA(的/地) · AABB
+> Tả sinh động, bản thân đã mang nghĩa "rất" nên <b>không dùng</b> 很. Làm vị ngữ, định ngữ thêm 的; làm trạng ngữ thêm 地.
+她的眼睛大大的，头发长长的。|Mắt cô ấy to tròn, tóc dài dài.
+她高高兴兴地回家了。|Cô ấy vui vẻ đi về nhà.
+D Bạn đến khi nào
+阿明|小龙！你怎么也在这儿？你是什么时候到西安的？|Tiểu Long! Sao bạn cũng ở đây? Bạn đến Tây An khi nào?
+小龙|前天到的。你呢？|Đến hôm kia. Còn bạn?
+阿明|我是昨天晚上到的。你是怎么来的？坐飞机吗？|Mình đến tối qua. Bạn đến bằng gì? Máy bay à?
+小龙|不是，是坐火车来的，路上的风光美极了。你是一个人来的吗？|Không, đến bằng tàu hỏa, phong cảnh trên đường đẹp cực kỳ. Bạn đến một mình à?
+阿明|不是，我是跟旅游团一起来的。|Không, mình đến cùng đoàn du lịch.
+小龙|后天自由活动，咱们一起去参观博物馆，好吗？|Ngày kia hoạt động tự do, chúng mình cùng đi tham quan bảo tàng nhé?
+阿明|好，我跟导游商量一下儿。|Được, để mình bàn với hướng dẫn viên một chút.
+R Cô hướng dẫn viên
+我们的导游姓马，大家都叫她小马。|Hướng dẫn viên của chúng tôi họ Mã, mọi người đều gọi là Tiểu Mã.
+她个子不高，眼睛大大的，头发长长的，总是高高兴兴的。|Cô ấy người không cao, mắt to tròn, tóc dài, lúc nào cũng vui vẻ.
+她是历史系的研究生，利用假期在旅行社打工。|Cô ấy là học viên cao học khoa Lịch sử, tận dụng kỳ nghỉ làm thêm ở công ty du lịch.
+她说，她打工不只是为了钱，也是为了收集资料，研究自己的课题。|Cô ấy nói làm thêm không chỉ vì tiền mà còn để thu thập tư liệu, nghiên cứu đề tài của mình.
+她安排得很好，我们一有问题就去找她，她都认真地帮助我们。|Cô ấy sắp xếp rất tốt, chúng tôi cứ có vấn đề là tìm cô ấy, cô ấy đều tận tình giúp đỡ.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Tiểu Long đến Tây An khi nào?|*hôm kia|hôm qua|ngày kia
+?@D1|Tiểu Long đến bằng gì?|máy bay|*tàu hỏa|ô tô
+?@R1|Tiểu Mã là ai?|sinh viên năm nhất|chủ công ty du lịch|*học viên cao học làm thêm
+X read|Chọn câu đúng
+?|Bạn học tiếng Hán ở đâu? (đã học rồi)|你在哪儿学了汉语的？|*你是在哪儿学的汉语？|你是在哪儿学汉语了？
+?|Tôi không đến bằng xe buýt.|我是不坐车来的。|*我不是坐公共汽车来的。|我没是坐公共汽车来的。
+?|Mặt cô ấy tròn tròn.|她的脸很圆圆的。|*她的脸圆圆的。|她的脸圆圆很。
+?|Hễ tan học là anh ấy đi đá bóng.|*他一下课就去踢足球。|他就下课一去踢足球。|他下课一就去踢足球。
+X write|Dùng 是…的 đặt câu
+_我昨天来了。(nhấn mạnh thời gian) → 我___来的。|是昨天
+_他跟朋友一起去了。(nhấn mạnh với ai) → 他___一起去的。|是跟朋友
+_我一到家___给你打电话。|就
+E Viết hội thoại hỏi một người bạn về chuyến đi vừa rồi (dùng 是…的 ít nhất 3 lần).|A：你去旅行了吗？B：对，我去西安了。A：你是什么时候去的？B：我是上个星期去的。A：怎么去的？B：坐火车去的。A：你是一个人去的吗？B：不是，是跟同学一起去的。A：好玩儿吗？B：非常好玩儿，那儿的风光美极了。|A: Bạn đi du lịch à? B: Ừ, mình đi Tây An. A: Bạn đi khi nào? B: Mình đi tuần trước. A: Đi bằng gì? B: Đi bằng tàu hỏa. A: Bạn đi một mình à? B: Không, đi cùng bạn học. A: Vui không? B: Rất vui, phong cảnh ở đó đẹp cực kỳ.

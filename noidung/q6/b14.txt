@@ -1,0 +1,66 @@
+# 14|谁当家|Ai làm chủ gia đình
+s: 由…做主, 按照 / 根据, 顿时 / 立刻 / 马上; chuyện gia đình hài hước
+g: Kể chuyện gia đình bằng giọng hài hước
+g: Phân biệt 按照 và 根据; 顿时, 立刻, 马上
+V
+当家|lh|làm chủ gia đình (đương gia)|dāng jiā
+骄傲|t|tự hào; kiêu ngạo (kiêu ngạo)
+规定|dđ|quy định (quy định)
+由|g|do (do)
+做主|lh|quyết định, làm chủ (tố chủ)
+届|l|khóa, nhiệm kỳ (giới)
+总统|d|tổng thống (tổng thống)
+月球|d|mặt trăng (nguyệt cầu)
+人类|d|nhân loại (nhân loại)
+讲究|đ|chú trọng (giảng cứu)|jiǎng jiu
+卫生|td|vệ sinh (vệ sinh)
+乱七八糟|tn|lung tung bừa bãi
+标语|d|khẩu hiệu (tiêu ngữ)
+提醒|đ|nhắc nhở (đề tỉnh)
+按照|g|theo (án chiếu)
+误会|dđ|hiểu lầm (ngộ hội)
+迎接|đ|đón tiếp (nghênh tiếp)
+女生|d|nữ sinh (nữ sinh)
+不知所措|tn|lúng túng không biết làm sao
+勉强|t|miễn cưỡng (miễn cưỡng)|miǎn qiǎng
+顿时|p|ngay tức khắc (đốn thời)
+通红|t|đỏ bừng (thông hồng)|tōng hóng
+兴致勃勃|tn|đầy hào hứng|xìng zhì bó bó
+比如|đ|ví dụ như (tỉ như)
+解释|đ|giải thích (giải thích)
+形象|d|hình ảnh, hình tượng (hình tượng)
+发火|lh|nổi nóng (phát hỏa)
+气呼呼|t|hầm hầm giận dữ
+G 由 + người + động từ|Việc + 由 + ai + động từ
+> "Do ai làm / quyết định": nhấn mạnh người chịu trách nhiệm.
+大事由我决定，小事由她做主。|Việc lớn do tôi quyết, việc nhỏ do cô ấy làm chủ.
+G 按照 và 根据|按照: làm đúng theo (quy định, yêu cầu) · 根据: dựa vào (căn cứ để kết luận)
+> 按照学校的规定… (làm theo); 根据天气预报… (suy ra).
+请按照老师的要求写作业。|Hãy làm bài theo yêu cầu của thầy.
+根据天气预报，明天有雨。|Theo dự báo thời tiết, mai có mưa.
+G 顿时, 立刻, 马上|顿时: việc đã xảy ra, thay đổi tức thì · 立刻, 马上: cả đã và chưa xảy ra
+> 顿时 không dùng trong câu cầu khiến: <s>你顿时来</s>. 马上 khoảng thời gian có thể dài hơn.
+听了这句话，他的脸顿时红了。|Nghe câu ấy, mặt anh ấy tức khắc đỏ bừng.
+你马上到我办公室来。|Bạn đến văn phòng tôi ngay nhé.
+R Ai làm chủ gia đình
+有人问我：“你们家谁当家？”我总是骄傲地回答：“当然是我！”|Có người hỏi tôi: "Nhà anh ai làm chủ?" Tôi luôn tự hào đáp: "Tất nhiên là tôi!"
+我们家有个规定：大事由我决定，小事由我爱人做主。|Nhà tôi có quy định: việc lớn do tôi quyết, việc nhỏ do vợ tôi làm chủ.
+什么是大事呢？比如，下一届美国总统应该选谁，人类什么时候能住到月球上去。|Thế nào là việc lớn? Ví dụ nên bầu ai làm tổng thống Mỹ khóa tới, bao giờ loài người lên mặt trăng ở được.
+什么是小事呢？比如，钱怎么花，房子买在哪儿，儿子上哪个学校。|Thế nào là việc nhỏ? Ví dụ tiêu tiền thế nào, mua nhà ở đâu, con trai học trường nào.
+我爱人特别讲究卫生，看见家里乱七八糟的就要发火。|Vợ tôi đặc biệt chú trọng vệ sinh, thấy nhà cửa bừa bãi là nổi nóng.
+她在墙上贴了不少标语，提醒我和儿子：“饭前洗手！”“进门换鞋！”|Cô ấy dán không ít khẩu hiệu lên tường nhắc tôi và con trai: "Rửa tay trước khi ăn!" "Vào nhà thay giày!"
+有一天，儿子的几个同学来玩儿，其中还有一个女生。|Một hôm, mấy bạn học của con trai đến chơi, trong đó có một nữ sinh.
+他们兴致勃勃地念起了墙上的标语，儿子站在旁边不知所措，脸顿时通红。|Chúng hào hứng đọc khẩu hiệu trên tường, con trai đứng bên lúng túng, mặt đỏ bừng.
+同学走了以后，他气呼呼地说：“妈妈，您太影响我的形象了！”|Các bạn về rồi, nó hầm hầm nói: "Mẹ ơi, mẹ làm hỏng hết hình ảnh của con!"
+我刚要批评他，我爱人却笑着把标语都摘下来了。|Tôi vừa định mắng nó thì vợ tôi lại cười, gỡ hết khẩu hiệu xuống.
+你看，这么重要的事，她也没跟我商量。你说，我们家到底谁当家？|Bạn xem, việc quan trọng thế mà cô ấy cũng chẳng bàn với tôi. Bạn nói xem, nhà tôi rốt cuộc ai làm chủ?
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|"Việc nhỏ" trong nhà là việc gì?|bầu tổng thống|*tiêu tiền, mua nhà, chọn trường|lên mặt trăng
+?@R1|Vì sao con trai xấu hổ?|bị mẹ mắng|*các bạn đọc khẩu hiệu trên tường|nhà quá nhỏ
+?@R1|Thực ra ai làm chủ gia đình?|người chồng|*người vợ|con trai
+X read|Chọn từ thích hợp
+?|___学校的规定，考试的时候不能用手机。|由|*按照|顿时
+?|这件事___王经理负责。|*由|按照|根据
+?|灯一关，屋里___黑了下来。|马上来|*顿时|根据
+?|请你___给他打个电话。|顿时|*马上|由于
+E Kể về cách phân công việc trong gia đình bạn, giọng hài hước (10 câu).|我们家一共五口人，每个人都觉得自己最重要。爸爸常常骄傲地说：“我是一家之主！”可是按照家里的规定，花钱的事都由妈妈做主。比如，上个月爸爸想买一个新手机，兴致勃勃地看了好几天，妈妈只说了一句“不行”，他就不说话了。我和弟弟负责打扫房间，妈妈特别讲究卫生，看见我们的房间乱七八糟的，就会气呼呼地提醒我们。奶奶什么都不管，但是她一说话，全家人立刻都听她的。你说，我们家到底谁当家？|Nhà tôi có năm người, ai cũng thấy mình quan trọng nhất. Bố hay tự hào nói: "Tôi là chủ gia đình!" Nhưng theo quy định trong nhà, chuyện tiêu tiền đều do mẹ quyết. Ví dụ tháng trước bố muốn mua điện thoại mới, hào hứng xem mấy ngày, mẹ chỉ nói một câu "không được" là bố im luôn. Tôi và em trai phụ trách dọn phòng, mẹ đặc biệt chú trọng vệ sinh, thấy phòng chúng tôi bừa bãi là hầm hầm nhắc nhở. Bà nội chẳng quản việc gì, nhưng bà vừa lên tiếng là cả nhà lập tức nghe theo. Bạn nói xem, nhà tôi rốt cuộc ai làm chủ?

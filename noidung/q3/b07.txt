@@ -1,0 +1,78 @@
+# 7|我的护照你找到了没有|Hộ chiếu của tôi bạn tìm thấy chưa
+s: Câu có vị ngữ là cụm chủ vị; bổ ngữ kết quả 到, 着, 在, 好, 住
+g: Đưa vật cần nói lên đầu câu làm chủ đề
+g: Dùng thêm các bổ ngữ kết quả
+V
+放|đ|đặt, để (phóng)
+着|đ|(bổ ngữ: đạt được)|zháo
+签证|d|thị thực (thiêm chứng)
+手提包|d|túi xách tay (thủ đề bao)
+交|đ|nộp, giao (giao)
+好好儿|p|cẩn thận, tử tế|hǎo hāo r
+大衣|d|áo khoác (đại y)
+口袋|d|túi áo, túi quần (khẩu đại)
+丢三落四|tn|hay quên trước quên sau|diū sān là sì
+丢|đ|mất, đánh rơi (đâu)
+发现|đ|phát hiện (phát hiện)
+球迷|d|người mê bóng (cầu mê)
+程度|d|mức độ (trình độ)
+为了|g|để, vì
+正常|t|bình thường (chính thường)
+像|đ|giống (tượng)
+白天|d|ban ngày (bạch thiên)
+精神|d|tinh thần (tinh thần)
+贴|đ|dán (thiếp)
+通知|dđ|thông báo (thông tri)
+暂停|đ|tạm dừng (tạm đình)
+营业|đ|mở cửa kinh doanh (doanh nghiệp)
+够|t|đủ (cú)
+算|đ|tính, coi là (toán)
+亲眼|p|tận mắt (thân nhãn)
+世界杯|d|World Cup (thế giới bôi)
+佩服|đ|khâm phục (bội phục)
+斧子|d|cái rìu (phủ tử)
+邻居|d|hàng xóm (lân cư)
+偷|đ|ăn trộm (thâu)
+小偷|d|kẻ trộm (tiểu thâu)
+表情|d|nét mặt (biểu tình)
+G Câu chủ đề|Vật (chủ đề) + chủ ngữ + động từ + …
+> Đưa vật đã biết lên đầu câu để nói về nó. Vị ngữ là cả cụm chủ vị phía sau.
+我的护照你找到了没有？|Hộ chiếu của tôi bạn tìm thấy chưa?
+这本书我看完了。|Quyển sách này tôi đọc xong rồi.
+G Bổ ngữ kết quả 到, 着, 在, 好, 住|找到 / 找着 · 放在 · 准备好 · 记住
+> 到, 着 (zháo): đạt được; 在: dừng ở chỗ nào (bắt buộc có nơi chốn theo sau); 好: xong và ổn; 住: giữ lại.
+我找着手机了。|Tôi tìm thấy điện thoại rồi.
+护照放在手提包里了。|Hộ chiếu để trong túi xách rồi.
+饭做好了，快来吃吧。|Cơm nấu xong rồi, mau đến ăn đi.
+他的名字我没记住。|Tên của anh ấy tôi không nhớ được.
+G 连…都… rút gọn: …都…|Mức độ cực đoan
+> Trong bài gặp 球迷们饭都不吃: "đến cơm cũng không ăn". Sẽ học kỹ ở bài 20.
+为了看球，他饭都不吃。|Để xem bóng, đến cơm anh ấy cũng không ăn.
+D Tìm hộ chiếu|Sáng ngày đi làm thị thực.
+安娜|阿兰，我的护照你看见了没有？|A Lan, bạn có thấy hộ chiếu của mình không?
+阿兰|没看见。你不是昨天去办签证了吗？是不是放在手提包里了？|Không thấy. Chẳng phải hôm qua bạn đi làm thị thực sao? Có phải để trong túi xách không?
+安娜|手提包里没有，我找了半天也没找着。|Trong túi xách không có, mình tìm mãi mà không thấy.
+阿兰|别着急，好好儿想想，昨天你穿的是哪件衣服？|Đừng sốt ruột, nghĩ kỹ xem, hôm qua bạn mặc áo nào?
+安娜|对了，我穿的是那件红大衣。……找到了，在大衣口袋里呢！|À phải rồi, mình mặc cái áo khoác đỏ. … Tìm thấy rồi, ở trong túi áo khoác!
+阿兰|你呀，总是丢三落四的。|Bạn đấy, lúc nào cũng quên trước quên sau.
+R Người mất rìu
+从前有一个人，他的斧子丢了，找了很久也没找到。|Ngày xưa có một người bị mất rìu, tìm rất lâu cũng không thấy.
+他想，一定是邻居的儿子偷的。|Ông ta nghĩ, nhất định là con trai nhà hàng xóm lấy trộm.
+第二天，他看见那个孩子，觉得他走路的样子像小偷，说话的表情也像小偷。|Hôm sau, ông ta thấy đứa trẻ ấy, cảm thấy dáng đi giống kẻ trộm, nét mặt khi nói cũng giống kẻ trộm.
+几天以后，他上山的时候发现斧子就在一棵树下边。|Mấy ngày sau, lúc lên núi ông ta phát hiện cái rìu ở ngay dưới một gốc cây.
+原来是他自己放在那儿，忘了拿回来。|Hóa ra chính ông ta để ở đó, quên mang về.
+回家以后，他又看见邻居的儿子，觉得他一点儿也不像小偷了。|Về nhà, ông ta lại thấy con trai hàng xóm, thấy cậu chẳng giống kẻ trộm chút nào nữa.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Hộ chiếu của Anna ở đâu?|trong túi xách|*trong túi áo khoác|ở đại sứ quán
+?@R1|Cuối cùng cái rìu ở đâu?|nhà hàng xóm|trong nhà|*dưới gốc cây
+?@R1|Câu chuyện muốn nói điều gì?|*đừng nghi ngờ người khác khi chưa có căn cứ|phải khóa cửa cẩn thận|trẻ con hay lấy trộm
+X read|Chọn bổ ngữ đúng
+?|我的钱包找___了！|*到|在|完成
+?|车停___学校门口了。|好|*在|住
+?|这些生词你都记___了吗？|在|*住|开
+?|晚饭准备___了，来吃吧。|*好|在|见
+X read|Chọn câu đúng
+?|Bài tập hôm nay tôi làm xong rồi.|*今天的作业我做完了。|今天的作业我完做了。|我今天的作业了做完。
+?|Để sách ở trên bàn.|放在书桌子上。|*书放在桌子上。|书放桌子上在。
+E Viết đoạn văn kể một lần bạn làm mất đồ và tìm lại được (6 câu).|上个星期我的钱包丢了，我找了半天也没找着，非常着急。同屋让我好好儿想想昨天去过哪儿。我想了想，昨天下午我去过图书馆。我马上跑到图书馆，钱包就放在桌子上呢。我以后不能再丢三落四了。|Tuần trước tôi mất ví, tìm mãi không thấy, vô cùng sốt ruột. Bạn cùng phòng bảo tôi nghĩ kỹ xem hôm qua đã đi đâu. Tôi nghĩ một lúc, chiều qua tôi có đến thư viện. Tôi lập tức chạy đến thư viện, ví vẫn để trên bàn. Từ nay tôi không được quên trước quên sau nữa.
+C <p>Truyện mất rìu là ngụ ngôn cổ <b>疑邻盗斧</b> (nghi hàng xóm trộm rìu) trong sách Liệt Tử, ở đây được kể lại bằng từ vựng của bài.</p>

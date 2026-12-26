@@ -1,0 +1,392 @@
+# câu ví dụ cho những từ không xuất hiện trong bài khóa: từ|câu|dịch
+女|她是女老师。|Cô ấy là cô giáo.
+男|他是男学生。|Cậu ấy là học sinh nam.
+妹妹|我妹妹很忙。|Em gái tôi rất bận.
+日语|日语难吗？|Tiếng Nhật khó không?
+韩国语|韩国语不太难。|Tiếng Hàn không khó lắm.
+九|今天九号。|Hôm nay mùng 9.
+天安门|他去天安门。|Anh ấy đi Thiên An Môn.
+日|今天是十月一日。|Hôm nay là ngày 1 tháng 10.
+国|你是哪国人？|Bạn là người nước nào?
+美国|他是美国人。|Anh ấy là người Mỹ.
+英国|她是英国人。|Cô ấy là người Anh.
+日本|田中是日本人。|Tanaka là người Nhật.
+鸡|我要一只鸡。|Tôi muốn một con gà.
+酒|他不喝酒。|Anh ấy không uống rượu.
+水果|我去买水果。|Tôi đi mua hoa quả.
+公斤|我买两公斤苹果。|Tôi mua hai cân táo.
+元|一共二十元。|Tổng cộng 20 tệ.
+毛|苹果三块五毛一斤。|Táo 3 tệ 5 hào nửa cân.
+营业员|营业员很热情。|Nhân viên giao dịch rất nhiệt tình.
+百|我换五百美元。|Tôi đổi 500 đô la.
+千|这个手机两千块钱。|Chiếc điện thoại này 2000 tệ.
+万|他有一万块钱。|Anh ấy có 10.000 tệ.
+港币|我想换港币。|Tôi muốn đổi đô la Hồng Kông.
+欧元|他有三百欧元。|Anh ấy có 300 euro.
+零|我的房间是五零三号。|Phòng tôi là số 503.
+手|他的手很大。|Tay anh ấy rất to.
+秘书|她是公司的秘书。|Cô ấy là thư ký công ty.
+没什么|没什么，不客气。|Không có gì, đừng khách sáo.
+护士|我姐姐是护士。|Chị tôi là y tá.
+经理|王经理很忙。|Giám đốc Vương rất bận.
+律师|他爸爸是律师。|Bố anh ấy là luật sư.
+记者|她想当记者。|Cô ấy muốn làm phóng viên.
+语法|汉语语法不太难。|Ngữ pháp tiếng Hán không khó lắm.
+读|请你读课文。|Mời bạn đọc bài khóa.
+文学|我学习中国文学。|Tôi học văn học Trung Quốc.
+法律|他在大学学习法律。|Anh ấy học luật ở đại học.
+经济|她学习经济。|Cô ấy học kinh tế.
+西药|你吃中药还是西药？|Bạn uống thuốc Bắc hay thuốc Tây?
+光盘|这些是汉语光盘。|Những cái này là đĩa CD tiếng Hán.
+地图|这是一张中国地图。|Đây là một tấm bản đồ Trung Quốc.
+椅子|教室里有二十把椅子。|Trong lớp có 20 cái ghế.
+马马虎虎|我的汉语马马虎虎。|Tiếng Trung của tôi tàm tạm.
+摩托车|他的摩托车很新。|Xe máy của anh ấy rất mới.
+出租车|我们坐出租车去吧。|Chúng ta đi taxi đi.
+蓝|我喜欢蓝颜色。|Tôi thích màu xanh lam.
+饿|你饿不饿？|Bạn có đói không?
+渴|我很渴，想喝水。|Tôi rất khát, muốn uống nước.
+黄|她的车是黄的。|Xe của cô ấy màu vàng.
+全|这是我们全班的照片。|Đây là ảnh cả lớp chúng tôi.
+画报|我想买一本画报。|Tôi muốn mua một quyển họa báo.
+世界|我想去看世界。|Tôi muốn đi ngắm thế giới.
+家务|妈妈在家做家务。|Mẹ làm việc nhà ở nhà.
+借|我去图书馆借书。|Tôi đến thư viện mượn sách.
+收发|我在网吧收发邮件。|Tôi nhận và gửi thư điện tử ở quán net.
+录音|他正在听录音呢。|Anh ấy đang nghe ghi âm.
+打电话|我正在给妈妈打电话。|Tôi đang gọi điện cho mẹ.
+飞|飞机飞得很高。|Máy bay bay rất cao.
+试|我可以试试这件吗？|Tôi thử chiếc này được không?
+胖|他比较胖。|Anh ấy khá béo.
+打折|这家商店正在打折。|Cửa hàng này đang giảm giá.
+属|你属什么？|Bạn tuổi con gì?
+狗|他家有一只小狗。|Nhà anh ấy có một con chó nhỏ.
+床|我每天六点起床。|Hằng ngày tôi dậy lúc 6 giờ.
+课间|课间我们休息十分钟。|Giữa giờ chúng tôi nghỉ 10 phút.
+上班|爸爸八点上班。|Bố đi làm lúc 8 giờ.
+业余|你业余时间做什么？|Thời gian rảnh bạn làm gì?
+派|公司派他去北京。|Công ty cử anh ấy đi Bắc Kinh.
+歌|她唱的歌很好听。|Bài hát cô ấy hát rất hay.
+武术|我想学中国武术。|Tôi muốn học võ thuật Trung Quốc.
+南边|学校南边有一个公园。|Phía nam trường có một công viên.
+后边|图书馆在教学楼后边。|Thư viện ở phía sau tòa nhà giảng dạy.
+左边|银行在邮局左边。|Ngân hàng ở bên trái bưu điện.
+中间|他坐在我们中间。|Anh ấy ngồi giữa chúng tôi.
+头|我今天头有点儿疼。|Hôm nay tôi hơi đau đầu.
+提高|我想提高听力水平。|Tôi muốn nâng cao trình độ nghe.
+刚才|刚才谁来了？|Vừa nãy ai đến vậy?
+开机|对不起，我忘了开机。|Xin lỗi, tôi quên mở máy.
+考试|明天我们有考试。|Ngày mai chúng tôi có bài thi.
+陪|我陪妈妈去买东西。|Tôi đi mua đồ cùng mẹ.
+满分|他考试得了满分。|Anh ấy thi được điểm tối đa.
+奖学金|她得到了奖学金。|Cô ấy được học bổng.
+送行|我去机场给朋友送行。|Tôi ra sân bay tiễn bạn.
+见面|我们明天几点见面？|Ngày mai mấy giờ chúng ta gặp nhau?
+成功|祝你成功！|Chúc bạn thành công!
+一路平安|祝你一路平安！|Chúc bạn thượng lộ bình an!
+病人|医院里有很多病人。|Trong bệnh viện có nhiều bệnh nhân.
+开药|大夫给我开药了。|Bác sĩ kê đơn thuốc cho tôi rồi.
+打针|我不想打针。|Tôi không muốn tiêm.
+后|下课后我去食堂。|Sau khi tan học tôi đến nhà ăn.
+嗓子|我嗓子疼。|Tôi đau họng.
+出汗|太热了，我一直出汗。|Nóng quá, tôi cứ đổ mồ hôi.
+乱|他的房间很乱。|Phòng anh ấy rất bừa bộn.
+面积|这套房子面积很大。|Căn nhà này diện tích rất lớn.
+妻子|他妻子是老师。|Vợ anh ấy là giáo viên.
+情况|请介绍一下儿你家的情况。|Hãy giới thiệu tình hình gia đình bạn.
+赶|我得赶八点的火车。|Tôi phải kịp chuyến tàu 8 giờ.
+河|我家前边有一条河。|Trước nhà tôi có một con sông.
+体育馆|我们在体育馆打球。|Chúng tôi chơi bóng ở nhà thi đấu.
+听见|你听见他说什么了吗？|Bạn có nghe thấy anh ấy nói gì không?
+成绩|他的考试成绩很好。|Kết quả thi của anh ấy rất tốt.
+干什么|你在干什么呢？|Bạn đang làm gì thế?
+回信|我还没给他回信。|Tôi vẫn chưa hồi âm cho anh ấy.
+会话|我们用汉语练习会话。|Chúng tôi luyện hội thoại bằng tiếng Hán.
+答|这道题我答对了。|Câu này tôi trả lời đúng rồi.
+合上|请把书合上。|Mời gấp sách lại.
+牛奶|我每天早上喝牛奶。|Sáng nào tôi cũng uống sữa.
+点心|她做的点心很好吃。|Bánh điểm tâm cô ấy làm rất ngon.
+散步|吃完饭我们去散步吧。|Ăn xong chúng ta đi dạo nhé.
+一般|我一般十一点睡觉。|Tôi thường ngủ lúc 11 giờ.
+机会|这是一个好机会。|Đây là một cơ hội tốt.
+延长|我想延长学习时间。|Tôi muốn kéo dài thời gian học.
+坏处|睡得太晚有很多坏处。|Ngủ quá muộn có nhiều điều hại.
+变|这里变得更漂亮了。|Nơi này trở nên đẹp hơn.
+家庭|他有一个幸福的家庭。|Anh ấy có một gia đình hạnh phúc.
+风|今天风很大。|Hôm nay gió rất to.
+雪|昨天下了一场大雪。|Hôm qua có một trận tuyết lớn.
+听写|今天的听写我都写对了。|Bài chính tả hôm nay tôi viết đúng hết.
+产生|我对书法产生了兴趣。|Tôi nảy sinh hứng thú với thư pháp.
+改革|改革以后，人们的生活好多了。|Sau cải cách, đời sống người dân tốt hơn nhiều.
+开放|博物馆每天八点开放。|Bảo tàng mở cửa lúc 8 giờ hằng ngày.
+一切|一切都很顺利。|Mọi thứ đều thuận lợi.
+落|秋天，树叶都落了。|Mùa thu, lá cây đều rụng.
+坏|我的手机坏了。|Điện thoại của tôi hỏng rồi.
+好事|帮助别人是好事。|Giúp người khác là việc tốt.
+离婚|他们两年前离婚了。|Họ ly hôn hai năm trước.
+未婚妻|这位是我的未婚妻。|Đây là vợ chưa cưới của tôi.
+经过|我每天都经过这家书店。|Ngày nào tôi cũng đi qua hiệu sách này.
+趟|上个月我去了一趟上海。|Tháng trước tôi đi Thượng Hải một chuyến.
+办事|他去银行办事了。|Anh ấy ra ngân hàng làm việc rồi.
+大约|从这儿到车站大约两公里。|Từ đây đến ga khoảng 2 cây số.
+要求|老师要求我们每天听录音。|Thầy yêu cầu chúng tôi nghe ghi âm mỗi ngày.
+声|他大声地叫我的名字。|Anh ấy gọi to tên tôi.
+大使馆|我要去大使馆办签证。|Tôi phải đến đại sứ quán làm visa.
+住院|他生病住院了。|Anh ấy bị ốm phải nằm viện.
+药方|这是大夫开的药方。|Đây là đơn thuốc bác sĩ kê.
+烤|我吃过北京的烤肉。|Tôi từng ăn thịt nướng Bắc Kinh.
+第|这是我第一次来中国。|Đây là lần đầu tôi đến Trung Quốc.
+故宫|你去过故宫没有？|Bạn đã đến Cố Cung chưa?
+泰山|我们爬过一次泰山。|Chúng tôi từng leo núi Thái Sơn một lần.
+老实|他是一个很老实的人。|Anh ấy là người rất thật thà.
+组织|学校组织我们去参观。|Trường tổ chức cho chúng tôi đi tham quan.
+需要|我需要你的帮助。|Tôi cần sự giúp đỡ của bạn.
+经常|他经常去国外旅行。|Anh ấy thường đi du lịch nước ngoài.
+铁路|这条铁路是去年修的。|Tuyến đường sắt này xây năm ngoái.
+故乡|我很想念我的故乡。|Tôi rất nhớ quê hương.
+鼻子|他的鼻子很高。|Mũi anh ấy rất cao.
+声调|汉语有四个声调。|Tiếng Hán có bốn thanh điệu.
+交|请把作业交给老师。|Hãy nộp bài tập cho thầy.
+球迷|我爸爸是个球迷。|Bố tôi là người mê bóng đá.
+程度|你的汉语到了什么程度？|Tiếng Trung của bạn đến mức nào rồi?
+正常|他的身体一切正常。|Sức khỏe anh ấy hoàn toàn bình thường.
+白天|他白天上班，晚上学习。|Ban ngày anh ấy đi làm, buổi tối học.
+精神|休息以后，他精神好多了。|Nghỉ ngơi xong, tinh thần anh ấy khá hơn nhiều.
+通知|老师通知我们明天考试。|Thầy thông báo ngày mai thi.
+暂停|今天商店暂停营业。|Hôm nay cửa hàng tạm ngừng kinh doanh.
+营业|银行几点开始营业？|Mấy giờ ngân hàng bắt đầu làm việc?
+亲眼|这是我亲眼看见的。|Đây là điều tôi tận mắt thấy.
+世界杯|他每天晚上看世界杯。|Tối nào anh ấy cũng xem World Cup.
+佩服|我很佩服他的精神。|Tôi rất khâm phục tinh thần của anh ấy.
+摔跤|我骑车的时候摔跤了。|Tôi bị ngã khi đi xe đạp.
+照|这张照片照得很好。|Tấm ảnh này chụp rất đẹp.
+油画|墙上挂着一张油画。|Trên tường treo một bức tranh sơn dầu.
+碰|车把他的腿碰伤了。|Xe đụng làm chân anh ấy bị thương.
+整|现在是八点整。|Bây giờ là 8 giờ đúng.
+保证|我保证明天做完。|Tôi đảm bảo ngày mai làm xong.
+引起|这件事引起了大家的注意。|Việc này gây sự chú ý của mọi người.
+进去|外边很冷，我们进去吧。|Bên ngoài lạnh lắm, chúng ta vào đi.
+兴奋|他兴奋得睡不着觉。|Anh ấy phấn khích đến mức không ngủ được.
+盒|我买了一盒点心。|Tôi mua một hộp bánh.
+学期|这个学期有四门课。|Học kỳ này có bốn môn.
+中心|他住在市中心。|Anh ấy sống ở trung tâm thành phố.
+服务员|服务员，请给我一杯水。|Phục vụ ơi, cho tôi cốc nước.
+墙|墙上贴着一张地图。|Trên tường dán một tấm bản đồ.
+喜|门上贴着红双喜字。|Trên cửa dán chữ song hỷ đỏ.
+热情|这里的人对我们很热情。|Người ở đây rất nhiệt tình với chúng tôi.
+空|房间里是空的，没有人。|Trong phòng trống không, không có ai.
+意见|你有什么意见？|Bạn có ý kiến gì?
+丰富|他的生活很丰富。|Cuộc sống của anh ấy rất phong phú.
+装饰|他们把教室装饰得很漂亮。|Họ trang trí lớp học rất đẹp.
+欢乐|节日里到处是欢乐的歌声。|Ngày lễ đâu đâu cũng vang tiếng hát vui.
+节日|春节是中国最重要的节日。|Tết là ngày lễ quan trọng nhất của Trung Quốc.
+会场|请大家安静地走进会场。|Mời mọi người yên lặng vào hội trường.
+可不是|可不是，今天真冷！|Đúng thế còn gì, hôm nay lạnh thật!
+仔细|请仔细检查一遍。|Hãy kiểm tra kỹ một lượt.
+声音|他说话的声音很小。|Tiếng anh ấy nói rất nhỏ.
+沙发|他们把沙发搬进来了。|Họ khiêng ghế sofa vào rồi.
+冰箱|把水果放在冰箱里吧。|Để hoa quả vào tủ lạnh đi.
+洗衣机|洗衣机又坏了。|Máy giặt lại hỏng rồi.
+空调|把空调打开吧，太热了。|Bật điều hòa lên đi, nóng quá.
+悄悄|他悄悄地走出了教室。|Anh ấy lặng lẽ ra khỏi lớp.
+办理|请在这儿办理登机。|Mời làm thủ tục lên máy bay ở đây.
+手续|出国手续都办好了。|Thủ tục đi nước ngoài làm xong cả rồi.
+开关|灯的开关在门旁边。|Công tắc đèn ở cạnh cửa.
+系|请系好安全带。|Xin thắt chặt dây an toàn.
+插头|把插头拔下来吧。|Rút phích cắm ra đi.
+零钱|我没有零钱。|Tôi không có tiền lẻ.
+塞|他把衣服塞进箱子里。|Anh ấy nhét quần áo vào va li.
+受骗|买东西要小心，别受骗。|Mua đồ phải cẩn thận, đừng để bị lừa.
+抽烟|这里不能抽烟。|Ở đây không được hút thuốc.
+罚|他开车太快，被罚了两百块钱。|Anh ấy lái xe quá nhanh, bị phạt 200 tệ.
+戒烟|医生让他马上戒烟。|Bác sĩ bảo anh ấy cai thuốc ngay.
+浪费|别浪费时间。|Đừng lãng phí thời gian.
+解雇|他被老板解雇了。|Anh ấy bị ông chủ sa thải.
+地位|妇女的地位提高了。|Địa vị của phụ nữ được nâng cao.
+技术|他的开车技术很好。|Kỹ thuật lái xe của anh ấy rất tốt.
+道理|你说的话很有道理。|Lời bạn nói rất có lý.
+喘气|他累得直喘气。|Anh ấy mệt đến mức thở hổn hển.
+危险|在河边玩儿很危险。|Chơi bên bờ sông rất nguy hiểm.
+积极|他上课很积极。|Trong giờ học cậu ấy rất tích cực.
+相声|你听得懂中国的相声吗？|Bạn nghe hiểu tấu hài Trung Quốc không?
+台词|这么多台词，我记不住。|Lời thoại nhiều thế này, tôi không nhớ nổi.
+话剧|我们用汉语演话剧。|Chúng tôi diễn kịch nói bằng tiếng Hán.
+排练|他们每天下午排练节目。|Chiều nào họ cũng tập tiết mục.
+纠正|请帮我纠正发音。|Xin giúp tôi sửa phát âm.
+无|这件事与你无关。|Việc này không liên quan đến bạn.
+争取|我争取明年考上大学。|Tôi cố gắng sang năm thi đỗ đại học.
+画蛇添足|这句话是画蛇添足。|Câu này là vẽ rắn thêm chân.
+搞|他是搞电脑的。|Anh ấy làm nghề máy tính.
+交流|我们常常交流学习经验。|Chúng tôi thường trao đổi kinh nghiệm học tập.
+放假|学校什么时候放假？|Khi nào trường nghỉ?
+外地|他到外地工作去了。|Anh ấy đi tỉnh khác làm việc rồi.
+考察|他们去南方考察了一个星期。|Họ đi khảo sát miền Nam một tuần.
+腰|我腰疼，坐不了太久。|Tôi đau lưng, không ngồi lâu được.
+画家|他是一位有名的画家。|Ông ấy là một họa sĩ nổi tiếng.
+伟大|母爱是伟大的。|Tình mẹ thật vĩ đại.
+申请|我想申请去中国留学。|Tôi muốn xin đi du học Trung Quốc.
+笨|他不笨，只是不努力。|Cậu ấy không dốt, chỉ là không cố gắng.
+胡说|别听他胡说。|Đừng nghe anh ta nói bậy.
+友谊|为我们的友谊干杯！|Cạn chén vì tình bạn của chúng ta!
+干杯|来，大家一起干杯！|Nào, mọi người cùng cạn chén!
+污染|这条河被污染了。|Con sông này bị ô nhiễm rồi.
+联系|回国以后我们常联系。|Sau khi về nước chúng ta liên lạc thường xuyên nhé.
+自在|在自己家里最自在。|Ở nhà mình là thoải mái nhất.
+今后|今后我一定更加努力。|Từ nay về sau tôi nhất định cố gắng hơn.
+临|临睡以前别喝咖啡。|Trước lúc đi ngủ đừng uống cà phê.
+离别|离别的时候，她哭了。|Lúc chia tay, cô ấy khóc.
+挥|他向我们挥了挥手。|Anh ấy vẫy tay với chúng tôi.
+表达|我不知道怎么表达我的感谢。|Tôi không biết diễn đạt lòng biết ơn thế nào.
+诗|这首诗是李白写的。|Bài thơ này do Lý Bạch viết.
+好玩儿|这个地方真好玩儿。|Chỗ này chơi vui thật.
+部分|这部分内容比较难。|Phần nội dung này khá khó.
+湖|湖边有很多人在散步。|Bên hồ có nhiều người đi dạo.
+友好|两国人民非常友好。|Nhân dân hai nước rất hữu nghị.
+平安|祝你全家平安！|Chúc cả nhà bạn bình an!
+专业|你学的是什么专业？|Bạn học chuyên ngành gì?
+意义|这份工作很有意义。|Công việc này rất có ý nghĩa.
+梦|昨晚我做了一个奇怪的梦。|Tối qua tôi mơ một giấc mơ lạ.
+梦见|我梦见自己回到了家乡。|Tôi mơ thấy mình về quê.
+坚强|她是一个坚强的女孩子。|Cô ấy là một cô gái kiên cường.
+名片|这是我的名片。|Đây là danh thiếp của tôi.
+价钱|这家店的价钱很便宜。|Giá của cửa hàng này rất rẻ.
+等待|他耐心地等待机会。|Anh ấy kiên nhẫn chờ đợi cơ hội.
+理|他生气了，不理我。|Anh ấy giận, không thèm để ý đến tôi.
+珍惜|我们要珍惜时间。|Chúng ta phải trân trọng thời gian.
+有趣|他讲的故事很有趣。|Câu chuyện anh ấy kể rất thú vị.
+捏|孩子用泥捏了一只小狗。|Đứa trẻ nặn một con chó nhỏ bằng đất.
+嘴|他张开嘴想说什么。|Anh ấy mở miệng định nói gì đó.
+吵架|他们俩又吵架了。|Hai người họ lại cãi nhau.
+现象|这是一种正常的现象。|Đây là một hiện tượng bình thường.
+埋怨|别总是埋怨别人。|Đừng lúc nào cũng oán trách người khác.
+闹|孩子闹着要买玩具。|Đứa bé làm ầm lên đòi mua đồ chơi.
+成语|这个成语是什么意思？|Thành ngữ này nghĩa là gì?
+滥竽充数|我不会唱歌，在合唱队里是滥竽充数。|Tôi không biết hát, vào đội hợp xướng chỉ để cho đủ số.
+吹牛|他就喜欢吹牛。|Anh ta chỉ thích khoác lác.
+吓|你吓了我一跳！|Bạn làm tôi giật cả mình!
+溜|他从后门溜走了。|Anh ta chuồn ra cửa sau.
+自相矛盾|他的话前后自相矛盾。|Lời anh ta trước sau tự mâu thuẫn.
+举|有问题请举手。|Có câu hỏi xin giơ tay.
+刻舟求剑|情况变了，不能刻舟求剑。|Tình hình thay đổi rồi, không thể khắc thuyền tìm gươm.
+岸|小船慢慢靠了岸。|Con thuyền nhỏ từ từ cập bờ.
+自然|他说得很自然。|Anh ấy nói rất tự nhiên.
+无聊|一个人在家很无聊。|Ở nhà một mình rất buồn chán.
+敲|有人在敲门。|Có người đang gõ cửa.
+问候|请代我问候你的父母。|Cho tôi gửi lời hỏi thăm bố mẹ bạn.
+默默|他默默地离开了。|Anh ấy lặng lẽ rời đi.
+随和|她性格随和，朋友很多。|Cô ấy tính dễ gần, nhiều bạn.
+富翁|他从一个工人变成了富翁。|Anh ấy từ một công nhân trở thành phú ông.
+美好|祝你有一个美好的未来。|Chúc bạn có một tương lai tốt đẹp.
+抚养|是奶奶把他抚养大的。|Chính bà nội nuôi anh ấy khôn lớn.
+贫穷|他小时候家里很贫穷。|Hồi nhỏ nhà anh ấy rất nghèo.
+报仇|他一心想为父亲报仇。|Anh ta một lòng muốn báo thù cho cha.
+文件|请把这份文件复印一下。|Hãy photo tập tài liệu này.
+熟练|她能熟练地使用电脑。|Cô ấy sử dụng máy tính thành thạo.
+操作|这台机器操作很简单。|Cái máy này thao tác rất đơn giản.
+程序|请按照程序办理。|Hãy làm theo trình tự.
+复印机|办公室的复印机坏了。|Máy photo của văn phòng hỏng rồi.
+毛病|这辆车有点儿毛病。|Chiếc xe này hơi có trục trặc.
+刮目相看|他进步很大，让人刮目相看。|Anh ấy tiến bộ lớn, khiến người ta phải nhìn bằng con mắt khác.
+重任|公司把重任交给了他。|Công ty giao trọng trách cho anh ấy.
+态度|他的工作态度很认真。|Thái độ làm việc của anh ấy rất nghiêm túc.
+抱歉|很抱歉，我来晚了。|Rất xin lỗi, tôi đến muộn.
+飞碟|你相信有飞碟吗？|Bạn có tin là có đĩa bay không?
+直|孩子冷得直哭。|Đứa bé lạnh quá cứ khóc mãi.
+吃力|他说汉语还很吃力。|Anh ấy nói tiếng Hán vẫn còn vất vả.
+讨好|他总是讨好老板。|Anh ta lúc nào cũng lấy lòng ông chủ.
+心疼|妈妈心疼孩子。|Mẹ xót con.
+单身|他三十岁了，还是单身。|Anh ấy ba mươi tuổi rồi vẫn độc thân.
+逛|周末我喜欢逛商店。|Cuối tuần tôi thích dạo cửa hàng.
+压|别把书压在上面。|Đừng đè sách lên trên.
+抱怨|他从来不抱怨。|Anh ấy không bao giờ than phiền.
+讲述|老人讲述了自己的经历。|Ông cụ kể lại trải nghiệm của mình.
+反映|这本小说反映了农村生活。|Cuốn tiểu thuyết này phản ánh đời sống nông thôn.
+自立|孩子长大了就应该自立。|Con lớn rồi thì nên tự lập.
+误会|你误会我的意思了。|Bạn hiểu lầm ý tôi rồi.
+迎接|大家准备迎接新年。|Mọi người chuẩn bị đón năm mới.
+勉强|他不想去，你别勉强他。|Anh ấy không muốn đi, đừng ép.
+记忆|那是我童年最美的记忆。|Đó là ký ức đẹp nhất thời thơ ấu của tôi.
+接触|我跟他接触不多。|Tôi không tiếp xúc nhiều với anh ấy.
+亲身|这是我的亲身经历。|Đây là trải nghiệm của chính tôi.
+提心吊胆|孩子没回家，妈妈提心吊胆。|Con chưa về nhà, mẹ thấp thỏm lo âu.
+夹|他把照片夹在书里。|Anh ấy kẹp tấm ảnh vào sách.
+意识|他意识到自己错了。|Anh ấy nhận ra mình sai rồi.
+话说|话说从前有一座山。|Chuyện kể rằng ngày xưa có một ngọn núi.
+懒|他太懒了，什么都不想做。|Anh ta lười quá, chẳng muốn làm gì.
+看法|你对这件事有什么看法？|Bạn có quan điểm gì về việc này?
+手表|我的手表快了五分钟。|Đồng hồ của tôi chạy nhanh 5 phút.
+一口气|他一口气喝了三杯水。|Anh ấy uống một mạch ba cốc nước.
+泡|我给你泡杯茶吧。|Để tôi pha cho bạn cốc trà.
+叹气|他一边摇头一边叹气。|Ông ấy vừa lắc đầu vừa thở dài.
+漏|这间屋子一下雨就漏水。|Căn nhà này cứ mưa là dột.
+打发|他靠看书打发时间。|Anh ấy đọc sách để giết thời gian.
+腔调|他说话的腔调很奇怪。|Giọng điệu anh ta nói rất lạ.
+明明|明明是你错了，还不承认。|Rõ ràng là bạn sai mà còn không nhận.
+转变|他的态度转变得很快。|Thái độ anh ấy thay đổi rất nhanh.
+打退堂鼓|遇到困难别打退堂鼓。|Gặp khó khăn đừng bỏ cuộc giữa chừng.
+逃|小偷从窗户逃走了。|Tên trộm trốn qua cửa sổ.
+锁|出门别忘了锁门。|Ra ngoài đừng quên khóa cửa.
+出差|他下星期去上海出差。|Tuần sau anh ấy đi công tác Thượng Hải.
+可惜|你没来，真可惜。|Bạn không đến, thật đáng tiếc.
+扫兴|突然下雨，真扫兴。|Bỗng dưng mưa, thật mất hứng.
+欢呼|球迷们高兴得欢呼起来。|Các cổ động viên vui mừng reo hò.
+醒|我每天六点就醒了。|Ngày nào tôi cũng tỉnh lúc 6 giờ.
+叹息|听到这个消息，大家都叹息。|Nghe tin này, mọi người đều than thở.
+软|这张床太软了。|Cái giường này mềm quá.
+责怪|别责怪孩子了。|Đừng trách mắng con nữa.
+残疾|他身有残疾，但非常乐观。|Anh ấy bị khuyết tật nhưng rất lạc quan.
+新闻|我每天晚上看新闻。|Tối nào tôi cũng xem thời sự.
+崇高|医生是崇高的职业。|Bác sĩ là nghề cao cả.
+接受|我接受你的建议。|Tôi tiếp nhận góp ý của bạn.
+成熟|他比以前成熟多了。|Anh ấy chín chắn hơn trước nhiều.
+目的|你学汉语的目的是什么？|Mục đích bạn học tiếng Hán là gì?
+权利|每个孩子都有上学的权利。|Mọi trẻ em đều có quyền đi học.
+批评|老师批评了他。|Thầy phê bình cậu ấy.
+违心|他不愿意说违心的话。|Anh ấy không muốn nói lời trái lòng.
+轻柔|远处传来轻柔的音乐。|Xa xa vọng lại tiếng nhạc dịu dàng.
+滴|一滴水也不能浪费。|Một giọt nước cũng không được lãng phí.
+布|这条裙子是用棉布做的。|Chiếc váy này may bằng vải bông.
+手帕|她用手帕擦眼泪。|Cô ấy lau nước mắt bằng khăn tay.
+的确|他的确是个好人。|Anh ấy quả thật là người tốt.
+稿子|这篇稿子明天要交。|Bản thảo này ngày mai phải nộp.
+十全十美|世界上没有十全十美的人。|Trên đời không có ai thập toàn thập mỹ.
+总编|总编同意发表这篇文章。|Tổng biên tập đồng ý đăng bài này.
+错别字|这篇作文有几个错别字。|Bài văn này có mấy chữ viết sai.
+手艺|这位师傅的手艺真好。|Tay nghề của bác thợ này giỏi thật.
+推荐|请给我推荐一本好书。|Hãy giới thiệu cho tôi một cuốn sách hay.
+排队|请大家排队上车。|Mời mọi người xếp hàng lên xe.
+仅|他仅用一年就学会了汉语。|Anh ấy chỉ dùng một năm đã học được tiếng Hán.
+丧失|不要丧失信心。|Đừng mất niềm tin.
+耐力|长跑需要耐力。|Chạy đường dài cần sức bền.
+点燃|他点燃了生日蜡烛。|Anh ấy thắp nến sinh nhật.
+怀|孩子在妈妈怀里睡着了。|Đứa bé ngủ thiếp trong lòng mẹ.
+函授|她参加了函授大学的学习。|Cô ấy theo học đại học hàm thụ.
+补充|我来补充两句。|Để tôi bổ sung vài câu.
+考场|手机不能带进考场。|Không được mang điện thoại vào phòng thi.
+相貌|他的相貌很普通。|Tướng mạo anh ấy rất bình thường.
+信息|网上的信息不一定都是真的。|Thông tin trên mạng chưa chắc đều thật.
+制作|这部动画片是他们制作的。|Bộ phim hoạt hình này do họ làm.
+软件|这个学习软件很好用。|Phần mềm học tập này rất dễ dùng.
+经验|他的工作经验很丰富。|Kinh nghiệm làm việc của anh ấy rất phong phú.
+方式|每个人的生活方式都不同。|Cách sống của mỗi người đều khác nhau.
+情感|音乐能表达人的情感。|Âm nhạc có thể diễn đạt tình cảm con người.
+发挥|这次考试他发挥得很好。|Lần thi này anh ấy phát huy rất tốt.
+达到|我终于达到了目的。|Cuối cùng tôi đã đạt được mục đích.
+讨厌|我讨厌下雨天。|Tôi ghét ngày mưa.
+骂|别骂孩子，好好儿跟他说。|Đừng mắng con, nói nhẹ nhàng với nó.
+不良|吸烟是一种不良习惯。|Hút thuốc là thói quen không tốt.
+距离|两个城市距离三百公里。|Hai thành phố cách nhau 300 cây số.
+交际|语言是交际的工具。|Ngôn ngữ là công cụ giao tiếp.
+淡|这个菜味道有点儿淡。|Món này vị hơi nhạt.
+具有|这件事具有重要的意义。|Việc này có ý nghĩa quan trọng.
+心甘情愿|为了孩子，她心甘情愿吃苦。|Vì con, chị ấy cam lòng chịu khổ.
+压抑|这里的气氛让人感到压抑。|Bầu không khí ở đây khiến người ta thấy ngột ngạt.
+和谐|他们的家庭很和谐。|Gia đình họ rất hòa thuận.
+绿化|我们要绿化城市。|Chúng ta phải phủ xanh thành phố.
+好学|他是个好学的学生。|Cậu ấy là học sinh ham học.
+哀求|孩子哀求妈妈别走。|Đứa bé van nài mẹ đừng đi.
+拜托|这件事就拜托你了。|Việc này nhờ cả vào bạn.
+表明|他表明了自己的态度。|Anh ấy bày tỏ rõ thái độ của mình.
+坚决|他坚决不同意。|Anh ấy kiên quyết không đồng ý.
+雷|昨晚又打雷又下雨。|Tối qua vừa sấm vừa mưa.
+裂|杯子裂了，别用了。|Cốc nứt rồi, đừng dùng nữa.

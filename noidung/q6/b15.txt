@@ -1,0 +1,68 @@
+# 15|受伤以后|Sau khi bị thương
+s: 从…来看, 每当…都…, 非…不可, 向来 / 从来, 千万 / 一定
+g: Kể một tai nạn và lòng tốt nhận được
+g: Dùng 每当…都…, 非…不可, 千万
+V
+印象|d|ấn tượng (ấn tượng)
+深刻|t|sâu sắc (thâm khắc)
+记忆|dđ|ký ức (ký ức)
+接触|đ|tiếp xúc (tiếp xúc)
+亲身|p|tự mình (trải qua) (thân thân)
+从中|p|từ trong đó (tòng trung)
+向来|p|xưa nay vẫn (hướng lai)
+提心吊胆|tn|nơm nớp lo sợ
+车轮|d|bánh xe (xa luân)
+夹|đ|kẹp (giáp)|jiā
+铁道|d|đường ray (thiết đạo)
+意识|dđ|ý thức (ý thức)|yì shí
+拦|đ|chặn (lan)
+热心|t|nhiệt tình (nhiệt tâm)
+不时|p|chốc chốc (bất thời)
+小心翼翼|tn|hết sức cẩn thận
+急诊|d|cấp cứu (cấp chẩn)
+治疗|đ|điều trị (trị liệu)
+骨折|đ|gãy xương (cốt chiết)|gǔ zhé
+痛苦|t|đau khổ (thống khổ)
+躺|đ|nằm (thảng)
+千万|p|nhất thiết, tuyệt đối (thiên vạn)
+再三|p|nhiều lần (tái tam)
+劝说|đ|khuyên nhủ (khuyến thuyết)
+精心|t|tận tình, chu đáo (tinh tâm)
+往事|d|chuyện cũ (vãng sự)
+由衷|t|tự đáy lòng (do trung)
+G 每当…都…|每当 + tình huống，(chủ ngữ) + 都 / 就 + …
+> "Mỗi khi …".
+每当想起那件事，我都很感动。|Mỗi khi nhớ lại chuyện ấy, tôi đều rất cảm động.
+G 非…不可|非 + động từ / danh từ + 不可 (不行)
+> "Nhất định phải …, không … không được".
+医生说，你的腿非住院不可。|Bác sĩ nói chân bạn nhất định phải nằm viện.
+G 向来 và 从来|向来: thường khẳng định · 从来: thường đi với 不 / 没
+> 他向来很热心. 他从来不迟到.
+他向来很热心，大家都喜欢他。|Anh ấy xưa nay vẫn nhiệt tình, ai cũng quý.
+我从来没去过那个地方。|Tôi chưa từng đến nơi đó.
+G 千万 và 一定|千万 + 别 / 不要 / 要: chỉ dùng để dặn dò người khác
+> 一定 dùng rộng hơn: hứa, đoán, dặn.
+路上千万要小心！|Đi đường nhất thiết phải cẩn thận!
+R Sau khi bị thương
+来中国以后，给我印象最深刻的，是那次受伤的经历。|Từ khi đến Trung Quốc, điều để lại ấn tượng sâu sắc nhất với tôi là lần bị thương ấy.
+我向来喜欢骑车，虽然朋友们再三劝说我路上要小心，我却从来没放在心上。|Xưa nay tôi thích đạp xe, dù bạn bè nhiều lần khuyên đi đường phải cẩn thận, tôi chưa bao giờ để tâm.
+一天傍晚，我骑车过铁道，车轮忽然被夹住了，我一下子摔倒在地上。|Một buổi chiều tối, tôi đạp xe qua đường ray, bánh xe bỗng bị kẹt, tôi ngã nhào xuống đất.
+我疼得动不了，心里却很清楚：非马上离开这里不可！|Tôi đau không cử động được, nhưng trong lòng rất rõ: phải rời khỏi đây ngay!
+就在这时，几位过路的人跑过来，小心翼翼地把我抬到路边。|Đúng lúc đó, mấy người qua đường chạy tới, hết sức cẩn thận khiêng tôi ra lề đường.
+一位热心的大姐拦了一辆出租车，把我送到医院的急诊室，一路上不时地安慰我。|Một chị nhiệt tình chặn một chiếc taxi, đưa tôi đến phòng cấp cứu, suốt đường chốc chốc lại an ủi tôi.
+检查结果出来了：骨折，得{děi}住院治疗。|Có kết quả kiểm tra: gãy xương, phải nằm viện điều trị.
+刚开始，我躺在床上，心里很痛苦，每当想起亲人，都会流眼泪。|Lúc đầu, tôi nằm trên giường, trong lòng rất khổ sở, mỗi khi nhớ người thân đều rơi nước mắt.
+可是，在医生和护士的精心照顾下，我慢慢好起来了。|Nhưng nhờ bác sĩ và y tá chăm sóc chu đáo, tôi dần dần khá lên.
+那位大姐也常来看我，还给我带来自己做的汤。|Chị ấy cũng hay đến thăm tôi, còn mang canh tự nấu.
+从她的话里，我知道她只是一个普通工人，但是从中我看到了一颗金子一样的心。|Qua lời chị, tôi biết chị chỉ là một công nhân bình thường, nhưng từ đó tôi thấy một tấm lòng quý như vàng.
+现在回忆起这段往事，我仍然由衷地感谢那些帮助过我的人。|Bây giờ nhớ lại chuyện cũ ấy, tôi vẫn cảm ơn từ đáy lòng những người đã giúp tôi.
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Tác giả ngã vì sao?|đường trơn|*bánh xe bị kẹt ở đường ray|va phải taxi
+?@R1|Ai đưa tác giả đến bệnh viện?|cảnh sát|*một chị qua đường|bạn cùng lớp
+?@R1|Kết quả kiểm tra thế nào?|không sao|viêm ruột|*gãy xương
+X read|Chọn từ thích hợp
+?|___下雨，我的腿都会疼。|千万|*每当|非得
+?|明天有考试，今天___复习不可。|*非|千万|向来
+?|他___不抽烟。|千万|*从来|每当
+?|开车的时候___不要打电话。|向来|非|*千万
+E Kể lại một lần bạn được người khác chăm sóc hoặc giúp đỡ lúc khó khăn (10–12 câu).|前年冬天，我一个人在外地工作，突然生了一场大病。那天晚上我发高烧，头疼得厉害，连床都下不来。我向来身体很好，从来没住过院，所以心里非常害怕。住在隔壁的阿姨听见我咳嗽，敲门进来一看，说：“你这样非去医院不可！”她立刻叫了一辆车，把我送到急诊室，还陪了我一个晚上。以后的一个星期，她天天给我送饭，再三嘱咐我：“千万要按时吃药！”在她的精心照顾下，我很快就好了。每当想起这件往事，我都由衷地感谢她。从她身上，我学会了怎样关心别人。|Mùa đông năm kia, tôi một mình đi làm xa, bỗng ốm nặng. Tối đó tôi sốt cao, đầu đau dữ dội, đến giường cũng không xuống nổi. Xưa nay tôi khỏe, chưa từng nằm viện, nên rất sợ. Cô ở phòng bên nghe tôi ho, gõ cửa vào nhìn rồi nói: "Cháu thế này nhất định phải đi viện!" Cô lập tức gọi xe đưa tôi đến phòng cấp cứu, còn ở lại với tôi cả đêm. Một tuần sau đó, ngày nào cô cũng mang cơm cho tôi, nhiều lần dặn: "Nhất thiết phải uống thuốc đúng giờ!" Nhờ cô chăm sóc chu đáo, tôi khỏi rất nhanh. Mỗi khi nhớ lại chuyện cũ này, tôi đều cảm ơn cô từ đáy lòng. Từ cô, tôi học được cách quan tâm người khác.

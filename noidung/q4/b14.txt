@@ -1,0 +1,74 @@
+# 14|我的腿被自行车撞伤了|Chân tôi bị xe đạp đâm bị thương
+s: Câu bị động với 被, 叫, 让
+g: Kể việc không may xảy ra với mình
+g: Phân biệt 被 (văn viết, nói) và 叫 / 让 (khẩu ngữ)
+V
+被|g|bị, được (bị)
+腿|d|chân (thoái)
+撞|đ|đâm, va (chàng)
+伤|đ|bị thương; vết thương (thương)
+流|đ|chảy (lưu)
+血|d|máu (huyết)|xiě
+要紧|t|nghiêm trọng (yếu khẩn)
+骨头|d|xương (cốt đầu)|gǔ tou
+不好意思|c|ngại, xin lỗi
+故意|p|cố ý (cố ý)
+钱包|d|ví tiền (tiền bao)
+遇到|đ|gặp phải (ngộ đáo)
+淋|đ|dính mưa, xối (lâm)|lín
+落汤鸡|c|ướt như chuột lột (gà rơi vào nước)|luò tāng jī
+湿|t|ướt (thấp)
+透|t|thấm, hết mức (thấu)
+首都|d|thủ đô (thủ đô)|shǒu dū
+剧场|d|nhà hát (kịch trường)
+拉|đ|kéo (lạp)
+算命|lh|bói toán (toán mệnh)
+运气|d|vận may (vận khí)
+傻|t|ngốc (sỏa)
+受骗|lh|bị lừa (thụ phiến)
+骗|đ|lừa (phiến)
+抽烟|lh|hút thuốc (trừu yên)
+罚|đ|phạt (phạt)
+戒烟|lh|bỏ thuốc lá (giới yên)
+浪费|đ|lãng phí (lãng phí)
+解雇|đ|sa thải (giải cố)
+G Câu bị động với 被|Vật / người chịu tác động + 被 + (ai) + động từ + thành phần khác
+> Phần lớn là việc không mong muốn. Người gây ra có thể bỏ sau 被. Động từ phải kèm 了, bổ ngữ…
+我的腿被自行车撞伤了。|Chân tôi bị xe đạp đâm bị thương.
+他的钱包被偷走了。|Ví của anh ấy bị lấy trộm rồi.
+G 叫 / 让 trong khẩu ngữ|Chủ ngữ + 叫 / 让 + ai (bắt buộc) + động từ + …
+> Dùng trong văn nói, sau 叫, 让 <b>phải có</b> người gây ra.
+自行车叫弟弟骑走了。|Xe đạp bị em trai lấy đi rồi.
+我的书让雨淋湿了。|Sách của tôi bị mưa làm ướt rồi.
+G Phủ định và phó từ|没 / 别 / 又 + 被…
+> 没, 别, 又, 已经 đứng <b>trước 被</b>.
+幸好没被大雨淋着{zháo}。|May mà không bị mưa to xối.
+他又被老师批评了。|Anh ấy lại bị thầy phê bình.
+D Chân sao thế
+小雨|小龙，你的腿怎么了？|Tiểu Long, chân bạn làm sao thế?
+小龙|唉，别提了，被自行车撞伤了，还流了一点儿血。|Ôi, đừng nhắc nữa, bị xe đạp đâm, còn chảy ít máu.
+小雨|要紧吗？去医院检查了没有？|Có nặng không? Đi bệnh viện khám chưa?
+小龙|不要紧，检查过了，骨头没伤着{zháo}。|Không sao, khám rồi, xương không việc gì.
+小雨|撞你的人呢？没跑吧？|Người đâm bạn đâu? Không bỏ chạy chứ?
+小龙|没有，他不是故意的，还送我去了医院，我都不好意思了。|Không, anh ấy không cố ý, còn đưa mình đi viện, mình còn thấy ngại nữa.
+R Một ngày kém may
+上个周末，大卫和安娜去首都剧场看京剧。|Cuối tuần trước, David và Anna đi nhà hát Thủ đô xem Kinh kịch.
+看完出来，他们遇到了大雨，没带雨伞，两个人都被淋成了落汤鸡，衣服全湿透了。|Xem xong đi ra gặp mưa to, không mang ô, cả hai đều bị ướt như chuột lột, quần áo ướt sũng.
+在车站，一个人拉住大卫，说可以给他算命，只要五十块钱。|Ở bến xe, một người kéo David lại, nói có thể xem bói cho cậu, chỉ cần năm mươi tệ.
+那个人看了看他的手，说：“你的运气非常好，今天一定会发财！”|Người đó xem tay cậu, nói: "Vận may của cậu rất tốt, hôm nay nhất định phát tài!"
+大卫高兴地给了钱。上车以后，他发现钱包被小偷偷走了。|David vui vẻ trả tiền. Lên xe rồi, cậu phát hiện ví đã bị kẻ trộm lấy mất.
+安娜笑着说：“你真傻，又被骗了一次！”|Anna cười nói: "Bạn ngốc thật, lại bị lừa một lần nữa!"
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Chân Tiểu Long bị sao?|ngã cầu thang|*bị xe đạp đâm|bị gãy xương
+?@D1|Người đâm Tiểu Long đã làm gì?|bỏ chạy|*đưa đi bệnh viện|cãi nhau
+?@R1|Thầy bói nói gì?|hôm nay sẽ xui|*hôm nay sẽ phát tài|trời sẽ mưa
+?@R1|David phát hiện điều gì trên xe?|quên ô|*bị mất ví|đi nhầm xe
+X read|Chọn câu đúng
+?|Cái cốc bị em tôi làm vỡ rồi.|杯子弟弟被摔坏了。|*杯子被弟弟摔坏了。|弟弟杯子被摔坏了。
+?|Máy tính chưa bị lấy trộm.|电脑被没偷走。|*电脑没被偷走。|电脑被不偷走。
+?|Xe bị bạn tôi mượn đi rồi (khẩu ngữ).|*车让朋友借走了。|车让借走了朋友。|朋友让车借走了。
+X write|Đổi sang câu bị động
+_小偷偷走了我的手机。→ 我的手机___小偷偷走了。|被;叫;让
+_大雨淋湿了他的衣服。→ 他的衣服___大雨淋湿了。|被;叫;让
+_老板解雇了那个人。→ 那个人___老板解雇了。|被;叫;让
+E Kể một chuyện xui xẻo của bạn hoặc của bạn bè (7–8 câu, dùng 被 / 叫 / 让 ít nhất 4 lần).|昨天真是倒霉的一天。早上出门的时候，我的自行车被弟弟骑走了，我只好走路去学校。路上忽然下起大雨来，我没带雨伞，被淋成了落汤鸡，书包里的书也让雨淋湿了。下午我去超市买东西，发现钱包被小偷偷走了。回到宿舍，蛋糕又叫同屋吃完了。我想，我今天的运气太不好了。|Hôm qua đúng là một ngày xui xẻo. Sáng ra khỏi nhà, xe đạp của tôi bị em trai lấy đi, tôi đành đi bộ đến trường. Trên đường bỗng mưa to, tôi không mang ô, bị ướt như chuột lột, sách trong cặp cũng bị mưa ướt. Buổi chiều tôi đi siêu thị mua đồ, phát hiện ví bị kẻ trộm lấy mất. Về đến ký túc xá, bánh ngọt lại bị bạn cùng phòng ăn hết. Tôi nghĩ hôm nay vận mình tệ quá.

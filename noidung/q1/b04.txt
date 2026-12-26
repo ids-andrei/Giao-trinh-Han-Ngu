@@ -1,0 +1,79 @@
+# 4|你去哪儿|Bạn đi đâu đấy
+s: Thanh mẫu z c s; vận mẫu bắt đầu bằng u; er và vần cuốn lưỡi; thứ trong tuần
+p: 28–36
+g: Đọc đúng z, c, s, zi ci si và er
+g: Hỏi và nói thứ trong tuần
+g: Hỏi đi đâu, xin lỗi và đáp lại lời xin lỗi
+S 🔤 Ngữ âm: z c s, vận mẫu u-, er
+<table class="grid-table cmp"><tr><td>z [ts]</td><td>gần "ch" đầu lưỡi thẳng, không bật hơi: [[再 zài]] [[昨 zuó]]</td></tr><tr><td>c [tsʰ]</td><td>như z, bật hơi mạnh: [[次 cì]] [[菜 cài]]</td></tr><tr><td>s [s]</td><td>như "x" đầu lưỡi: [[三 sān]] [[四 sì]]</td></tr><tr><td>zi ci si</td><td>chữ i ở đây đọc gần "ư": [[字 zì]] [[次 cì]] [[四 sì]]</td></tr></table>
+<h3>Vận mẫu mới</h3>
+<table class="grid-table"><tr><td>ua [[花 huā]]</td><td>uo [[多 duō]]</td><td>uai [[快 kuài]]</td><td>ui [[对 duì]]</td></tr><tr><td>uan [[关 guān]]</td><td>un [[困 kùn]]</td><td>uang [[黄 huáng]]</td><td>er [[二 èr]]</td></tr></table>
+<ul><li>Vần bắt đầu bằng u khi không có thanh mẫu viết là w: ua → wa, uo → wo, uei → wei.</li><li><b>uei, uen</b> có thanh mẫu viết là <b>ui, un</b>: duì, kùn.</li><li><b>Vần cuốn lưỡi (儿化)</b>: thêm r: [[哪儿 nǎr]] [[那儿 nàr]] [[玩儿 wánr]]</li><li>Dấu cách âm (') dùng khi âm tiết sau bắt đầu bằng a, o, e: Tiān'ānmén.</li></ul>
+V
+今天|d|hôm nay (kim thiên)
+天|d|ngày; trời (thiên)
+昨天|d|hôm qua (tạc thiên)
+星期|d|tuần (tinh kỳ)
+星期一|d|thứ hai
+星期二|d|thứ ba
+星期天|d|chủ nhật
+几|đt|mấy (kỷ)
+二|s|hai (nhị)
+三|s|ba (tam)
+四|s|bốn (tứ)
+哪儿|đt|đâu, ở đâu
+那儿|đt|chỗ kia, ở đó
+我|đt|tôi (ngã)
+回|đ|về (hồi)
+学校|d|trường học (học hiệu)
+再见|đ|tạm biệt (tái kiến)
+对不起|c|xin lỗi
+没关系|c|không sao
+天安门|r|Thiên An Môn
+G Thứ trong tuần|今天 + 星期几？
+> Thứ hai là 星期一, đếm lệch một so với tiếng Việt: 星期一 … 星期六 = thứ hai … thứ bảy; chủ nhật là 星期天 (hoặc 星期日). Không cần 是.
+今天星期几？|Hôm nay thứ mấy?
+今天星期二。|Hôm nay thứ ba.
+明天星期六。|Ngày mai thứ bảy.
+! Mẹo: số trong tiếng Trung = thứ tiếng Việt trừ 1. Thứ năm = 星期四.
+G Hỏi nơi chốn với 哪儿|Chủ ngữ + 去 + 哪儿？
+> Từ để hỏi đứng đúng vị trí của câu trả lời, không cần 吗.
+你去哪儿？|Bạn đi đâu?
+我回学校。|Tôi về trường.
+G Câu hỏi chính phản|Động từ + 不 + động từ？
+> Ghép khẳng định và phủ định để hỏi, không dùng thêm 吗. 不 ở giữa đọc nhẹ.
+你去不去？|Bạn có đi không?
+你学不学汉语？|Bạn có học tiếng Hán không?
+D Đi đâu đấy
+A|今天星期几？|Hôm nay thứ mấy?
+B|今天星期五。|Hôm nay thứ sáu.
+A|你去哪儿？|Bạn đi đâu đấy?
+B|我去邮局，你去不去？|Mình đi bưu điện, bạn có đi không?
+A|我不去，我回学校。|Mình không đi, mình về trường.
+B|再见！|Tạm biệt!
+D Xin lỗi|Một người lỡ va vào người khác.
+A|对不起！|Xin lỗi!
+B|没关系！|Không sao!
+X listen|Nghe và chọn pinyin đúng
+?四||*sì|cì|zì
+?次||sì|*cì|zì
+?字||sì|cì|*zì
+?菜||zài|*cài|sài
+?再||*zài|cài|sài
+?二||ěr|*èr|ér
+X listen|Nghe và chọn thứ trong tiếng Việt
+?今天星期三。|Hôm nay là|thứ ba|*thứ tư|thứ năm|=星期三 = thứ tư
+?明天星期一。|Ngày mai là|*thứ hai|chủ nhật|thứ ba
+?昨天星期天。|Hôm qua là|thứ bảy|*chủ nhật|thứ hai
+X listen|Nghe hội thoại 1, chọn đáp án
+?@D1|Hôm nay là thứ mấy?|thứ năm|*thứ sáu|thứ bảy
+?@D1|A đi đâu?|bưu điện|*về trường|ngân hàng
+X read|Chọn câu đúng
+?|Bạn đi đâu?|你去哪儿吗？|*你去哪儿？|哪儿你去？|=đã có 哪儿 thì không dùng 吗
+?|Bạn có đi không?|你去不去吗？|*你去不去？|你不去去？
+?|Đáp lại 对不起|不客气|*没关系|再见
+X write|Điền chữ Hán
+_今天星期___？|几|mấy
+_我___学校。|回|về
+_你去___儿？|哪|đâu
+_对不___！|起|xin lỗi

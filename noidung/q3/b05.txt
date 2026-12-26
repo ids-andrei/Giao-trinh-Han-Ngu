@@ -1,0 +1,83 @@
+# 5|我听过钢琴协奏曲《黄河》|Tôi đã nghe bản concerto piano Hoàng Hà
+s: Trợ từ 过 chỉ kinh nghiệm; bổ ngữ động lượng
+g: Nói đã từng làm gì, chưa từng làm gì
+g: Phân biệt 过 và 了
+g: Đếm số lần với 次, 遍, 趟, 一下儿
+V
+过|tr|đã từng (quá)|guo
+住院|lh|nằm viện (trú viện)
+中医|d|Đông y; thầy thuốc Đông y (trung y)
+苦|t|đắng; khổ (khổ)
+甜|t|ngọt (điềm)
+药方|d|đơn thuốc (dược phương)
+按摩|đ|xoa bóp, mát xa (án ma)
+针灸|dđ|châm cứu (châm cứu)
+方法|d|phương pháp (phương pháp)
+治|đ|chữa trị (trị)
+曾经|p|đã từng (tằng kinh)
+烤鸭|d|vịt quay (khảo áp)
+烤|đ|nướng, quay (khảo)
+第|c|thứ (số thứ tự) (đệ)
+中餐|d|món ăn Trung Quốc (trung xan)
+糖葫芦|d|kẹo hồ lô (đường hồ lô)
+什么的|c|vân vân
+钢琴|d|đàn piano (cương cầm)
+演奏|đ|biểu diễn (nhạc cụ) (diễn tấu)
+极了|c|cực kỳ (đứng sau tính từ)
+小提琴|d|vĩ cầm (tiểu đề cầm)
+协奏曲|d|bản concerto (hiệp tấu khúc)
+好听|t|hay (nghe) (hảo thính)
+长城|r|Trường Thành
+故宫|r|Cố Cung
+泰山|r|Thái Sơn
+西安|r|Tây An
+黄河|r|Hoàng Hà
+互相|p|lẫn nhau (hỗ tương)
+恋爱|dđ|yêu đương (luyến ái)
+老实|t|thật thà (lão thực)
+G 过 chỉ kinh nghiệm|Động từ + 过 + (tân ngữ) · Phủ định: 没(有) + động từ + 过
+> "Đã từng". Phủ định <b>giữ nguyên 过</b> (khác 了). Hỏi: …过…吗？ / …过…没有？
+我听过钢琴协奏曲《黄河》。|Tôi đã nghe bản concerto piano Hoàng Hà.
+我没吃过北京烤鸭。|Tôi chưa từng ăn vịt quay Bắc Kinh.
+你去过长城没有？|Bạn đã đi Trường Thành chưa?
+! 了: việc đã xảy ra, đã xong. 过: từng trải qua, nay không còn tiếp diễn. 他去上海了 (đang ở Thượng Hải) khác 他去过上海 (đã từng đi, nay về rồi).
+G Bổ ngữ động lượng|Động từ + (过/了) + số + 次 / 遍 / 趟 / 下儿 + tân ngữ
+> 次: số lần; 遍: từ đầu đến cuối; 趟: chuyến đi về. Tân ngữ là đại từ hoặc nơi chốn có thể đứng trước số lần: 去过上海两次.
+这个电影我看过两遍。|Bộ phim này tôi xem hai lượt rồi.
+我找过他三次。|Tôi đã tìm anh ấy ba lần.
+G Số thứ tự và 极了|第 + số · tính từ + 极了
+> 第一次: lần đầu tiên. 极了 đứng sau tính từ, không dùng 很 nữa.
+这是我第一次吃糖葫芦。|Đây là lần đầu tôi ăn kẹo hồ lô.
+他演奏得好听极了。|Anh ấy chơi đàn hay cực kỳ.
+D Nghe hòa nhạc
+小雨|你听过钢琴协奏曲《黄河》吗？|Bạn đã nghe bản concerto piano Hoàng Hà chưa?
+大卫|听过一次，好听极了。你呢？|Nghe một lần rồi, hay cực kỳ. Còn bạn?
+小雨|我听过很多遍。这个星期六晚上有音乐会，你想不想去？|Mình nghe rất nhiều lần rồi. Tối thứ bảy này có buổi hòa nhạc, bạn muốn đi không?
+大卫|当然想。我还没听过中国人演奏的小提琴协奏曲呢。|Tất nhiên muốn. Mình còn chưa nghe concerto vĩ cầm do người Trung Quốc biểu diễn.
+小雨|那我们一起去。对了，你来北京以后吃过烤鸭没有？|Thế thì chúng mình cùng đi. À, từ khi đến Bắc Kinh bạn ăn vịt quay chưa?
+大卫|吃过，中餐我差不多都爱吃，饺子、烤鸭、糖葫芦什么的。|Ăn rồi, món Trung Quốc gần như món nào mình cũng thích: sủi cảo, vịt quay, kẹo hồ lô, vân vân.
+R Đi khám Đông y
+安娜的腿疼，她去过两次医院，吃了很多药，都没有治好。|Anna bị đau chân, cô ấy đã đi viện hai lần, uống nhiều thuốc mà không chữa khỏi.
+王老师对她说：“你看过中医没有？中医有很多治病的方法，针灸、按摩什么的。”|Thầy Vương nói với cô ấy: "Em khám Đông y chưa? Đông y có nhiều cách chữa bệnh, châm cứu, xoa bóp chẳng hạn."
+安娜没看过中医，也没喝过中药，她听说中药很苦。|Anna chưa khám Đông y bao giờ, cũng chưa uống thuốc Bắc, cô ấy nghe nói thuốc Bắc rất đắng.
+第一次去的时候，大夫给她按摩了半个小时，她觉得舒服极了。|Lần đầu đi, thầy thuốc xoa bóp cho cô ấy nửa tiếng, cô ấy thấy dễ chịu vô cùng.
+后来她又去了五次，腿差不多不疼了。|Về sau cô ấy đi thêm năm lần nữa, chân gần như hết đau.
+现在她常对朋友说：“我曾经不相信中医，现在相信了。”|Bây giờ cô ấy hay nói với bạn: "Tôi từng không tin Đông y, bây giờ thì tin rồi."
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|David đã nghe bản Hoàng Hà mấy lần?|chưa lần nào|*một lần|rất nhiều lần
+?@D1|Buổi hòa nhạc diễn ra khi nào?|*tối thứ bảy|tối chủ nhật|chiều thứ sáu
+?@R1|Thầy thuốc Đông y chữa cho Anna bằng cách nào?|phẫu thuật|*xoa bóp|tiêm
+X read|Chọn 了 hay 过
+?|我没去___西安，很想去看看。|了|*过
+?|小龙不在，他去上海___，后天回来。|*了|过
+?|你吃___北京烤鸭吗？|*过|着
+?|昨天我买___三本书。|*了|过
+X read|Chọn câu đúng
+?|Tôi chưa từng học tiếng Pháp.|我没学法语过。|*我没学过法语。|我不学过法语。
+?|Bài khóa này tôi đọc ba lượt rồi.|这课课文我三遍读了。|*这课课文我读了三遍。|这课课文我读三了遍。
+?|Lần đầu tiên tôi đi máy bay.|我一次第坐飞机。|*我第一次坐飞机。|我坐飞机第一。
+X write|Trả lời theo gợi ý
+_你去过长城吗？ (hai lần) → 我去___长城。|过两次
+_你看过京剧没有？ (chưa) → 我___京剧。|没看过;没有看过
+_他唱歌唱得怎么样？ (hay cực kỳ) → 好听___！|极了
+E Kể những trải nghiệm bạn đã có và chưa có (6 câu, dùng 过, 没…过, 第一次).|我去过很多地方，去过胡志明市三次，也去过顺化。我坐过火车，坐过船，可是还没坐过飞机。我吃过中国菜，没吃过北京烤鸭。我也没看过下雪。明年我打算去中国旅行，那是我第一次出国，一定很有意思。|Tôi đã đi nhiều nơi, đến TP.HCM ba lần, cũng đã đến Huế. Tôi đã đi tàu hỏa, đi thuyền, nhưng chưa từng đi máy bay. Tôi đã ăn món Trung Quốc, chưa ăn vịt quay Bắc Kinh. Tôi cũng chưa từng thấy tuyết rơi. Sang năm tôi định đi du lịch Trung Quốc, đó là lần đầu tôi ra nước ngoài, chắc chắn rất thú vị.

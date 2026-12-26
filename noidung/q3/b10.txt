@@ -1,0 +1,85 @@
+# 10|会议厅的门开着呢|Cửa phòng họp đang mở
+s: Trợ từ động thái 着; tả người, tả cảnh
+g: Tả trạng thái đang kéo dài với 着
+g: Tả trang phục, căn phòng, đám cưới
+V
+着|tr|(trợ từ chỉ trạng thái kéo dài)|zhe
+厅|d|sảnh, phòng lớn (sảnh)
+会议|d|cuộc họp, hội nghị (hội nghị)
+中心|d|trung tâm (trung tâm)
+服务员|d|nhân viên phục vụ (phục vụ viên)
+长|đ|lớn lên, mọc, trông (trưởng)|zhǎng
+个子|d|vóc dáng, chiều cao (cá tử)
+左右|d|khoảng (tả hữu)
+戴|đ|đeo, đội (đái)
+副|l|đôi, bộ (kính…) (phó)
+穿|đ|mặc, đi (giày) (xuyên)
+西服|d|âu phục, com lê (tây phục)
+裙子|d|váy (quần tử)
+主持|đ|chủ trì, dẫn chương trình (chủ trì)
+小伙子|d|chàng trai (tiểu hỏa tử)
+扛|đ|vác (giang)|káng
+摄像机|d|máy quay phim (nhiếp tượng cơ)
+讲话|lh|phát biểu (giảng thoại)
+墙|d|tường (tường)
+喜|d|song hỷ, việc vui (hỷ)
+婚礼|d|đám cưới (hôn lễ)
+热闹|t|náo nhiệt (nhiệt náo)
+挂|đ|treo (quải)
+灯笼|d|đèn lồng (đăng lung)
+摆|đ|bày (bài)
+新娘|d|cô dâu (tân nương)
+新郎|d|chú rể (tân lang)
+帅|t|đẹp trai (soái)
+领带|d|cà vạt (lĩnh đái)
+热情|t|nhiệt tình (nhiệt tình)
+客人|d|khách (khách nhân)
+倒|đ|rót (đảo)|dào
+不停|p|không ngừng (bất đình)
+气氛|d|không khí, bầu không khí (khí phân)
+G Động từ + 着|Trạng thái đang kéo dài
+> "Đang ở trạng thái …". Phủ định: 没(有) + động từ + 着. Hỏi: …着没有？ Khác 在: 他在穿衣服 (đang mặc vào) và 他穿着红衣服 (mặc trên người áo đỏ).
+会议厅的门开着呢。|Cửa phòng họp đang mở.
+她穿着一条红裙子。|Cô ấy mặc một chiếc váy đỏ.
+窗户没开着。|Cửa sổ không mở.
+G Nơi chốn + động từ + 着 + vật|墙上 + 挂着 + 一张画儿
+> Tả ở đâu có gì. Danh từ chỉ nơi đứng đầu câu, không cần 在.
+墙上挂着一个大红灯笼。|Trên tường treo một chiếc đèn lồng đỏ to.
+桌子上摆着很多糖和水果。|Trên bàn bày rất nhiều kẹo và hoa quả.
+G Động từ 1 + 着 + động từ 2|Vừa … vừa làm, cách thức
+> Động từ 1 + 着 tả tư thế khi làm động từ 2.
+她笑着说：“欢迎！”|Cô ấy cười nói: "Xin chào mừng!"
+他们坐着聊天儿。|Họ ngồi trò chuyện.
+D Tìm người ở trung tâm hội nghị
+记者|请问，会议厅在几层？|Xin hỏi, phòng họp ở tầng mấy?
+服务员|在二层。您看，门开着呢。|Ở tầng 2. Anh xem, cửa đang mở đấy.
+记者|我找张主任，他长什么样？|Tôi tìm chủ nhiệm Trương, ông ấy trông thế nào?
+服务员|他个子高高的，一米八左右，戴着一副眼镜，穿着黑色西服。|Ông ấy người cao cao, khoảng 1 mét 8, đeo kính, mặc com lê đen.
+记者|是不是那个正在讲话的人？|Có phải người đang phát biểu kia không?
+服务员|不是，那是主持人。张主任在前边坐着呢，旁边有个小伙子扛着摄像机。|Không, đó là người dẫn chương trình. Chủ nhiệm Trương ngồi phía trước, bên cạnh có một chàng trai vác máy quay.
+R Một đám cưới Trung Quốc
+昨天我和阿兰参加了一个中国朋友的婚礼。|Hôm qua tôi và A Lan dự đám cưới một người bạn Trung Quốc.
+门口挂着两个大红灯笼，墙上贴着一个很大的红双喜字。|Ở cửa treo hai chiếc đèn lồng đỏ to, trên tường dán một chữ song hỷ đỏ rất lớn.
+桌子上摆着酒、菜和喜糖。|Trên bàn bày rượu, món ăn và kẹo cưới.
+新娘长得很漂亮，穿着一件红色的裙子，头上戴着红花。|Cô dâu rất xinh, mặc chiếc váy đỏ, trên đầu cài hoa đỏ.
+新郎是一个很帅的小伙子，穿着西服，打着红领带。|Chú rể là một chàng trai rất đẹp trai, mặc com lê, thắt cà vạt đỏ.
+他们笑着给客人倒酒，客人们不停地祝贺他们，气氛非常热闹。|Họ tươi cười rót rượu cho khách, khách không ngừng chúc mừng, không khí vô cùng náo nhiệt.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Chủ nhiệm Trương trông thế nào?|thấp, mặc áo trắng|*cao, đeo kính, mặc com lê đen|cao, vác máy quay
+?@R1|Cô dâu mặc gì?|váy trắng|*váy đỏ|com lê
+?@R1|Trên tường dán gì?|tranh|ảnh cưới|*chữ song hỷ đỏ
+X read|Chọn 着 / 了 / 过
+?|门开___呢，进来吧。|*着|过
+?|我看___这个电影，很有意思。|着|*过
+?|墙上挂___一张地图。|*着|过
+?|昨天我参加___一个婚礼。|着|*了
+X read|Chọn câu đúng
+?|Cô ấy đang đeo kính (trên mặt).|她在戴眼镜着。|*她戴着一副眼镜。|她戴眼镜着一副。
+?|Trên bàn có đặt một ly nước.|在桌子上放一杯水着。|*桌子上放着一杯水。|桌子上一杯水放。
+?|Thầy đứng giảng bài.|*老师站着讲课。|老师站讲着课。|老师着站讲课。
+X write|Điền từ
+_妈妈笑___对我说：“祝你生日快乐！”|着
+_那个小伙子___着一套黑西服。(mặc)|穿
+_桌子上___着很多水果。(bày)|摆;放
+E Tả một người bạn và căn phòng của người đó (7–8 câu, dùng 着).|我的朋友小龙个子高高的，一米八左右，戴着一副眼镜。他常常穿着一件白衬衣，是一个很帅的小伙子。他的房间不大，但是很干净。墙上挂着一张中国地图，桌子上摆着电脑和书，床旁边放着一个书架。窗户总是开着，阳光很好。我常去他那儿坐着聊天儿。|Bạn tôi Tiểu Long người cao cao, khoảng 1 mét 8, đeo kính. Cậu ấy hay mặc sơ mi trắng, là một chàng trai rất đẹp trai. Phòng cậu ấy không rộng nhưng rất sạch. Trên tường treo một tấm bản đồ Trung Quốc, trên bàn bày máy tính và sách, cạnh giường đặt một giá sách. Cửa sổ luôn mở, nắng rất đẹp. Tôi hay đến chỗ cậu ấy ngồi trò chuyện.
+C <p>Màu đỏ và chữ <b>囍</b> (song hỷ) là biểu tượng đám cưới. Hỏi "bao giờ được ăn kẹo cưới của bạn" (什么时候吃你的喜糖) nghĩa là hỏi bao giờ cưới.</p>

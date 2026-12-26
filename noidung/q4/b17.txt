@@ -1,0 +1,70 @@
+# 17|我想起来了|Tôi nhớ ra rồi
+s: Nghĩa mở rộng của bổ ngữ xu hướng: 起来, 出来, 下去, 下来, 过来; 只有…才…
+g: Dùng 起来 (bắt đầu, nhớ ra), 出来 (nhận ra), 下去 (tiếp tục), 下来 (giữ lại)
+g: Phân biệt 只有…才… và 只要…就…
+V
+突然|t|đột nhiên (đột nhiên)
+一下子|p|trong chốc lát
+应|đ|nhận (lời mời) (ứng)|yìng
+国际|d|quốc tế (quốc tế)
+广播|dđ|phát thanh (quảng bá)
+电台|d|đài phát thanh (điện đài)
+邀请|dđ|mời; lời mời (yêu thỉnh)
+呆|đ|ở lại (ngai)|dāi
+签|đ|ký (thiêm)
+合同|d|hợp đồng (hợp đồng)
+中外|d|trong và ngoài nước (trung ngoại)
+合资|đ|liên doanh (hợp tư)
+空儿|d|thời gian rảnh|kòng r
+地址|d|địa chỉ (địa chỉ)
+业务|d|nghiệp vụ (nghiệp vụ)
+搞|đ|làm (cảo)
+交流|đ|giao lưu (giao lưu)
+成立|đ|thành lập (thành lập)
+不久|t|không lâu (bất cửu)
+开展|đ|triển khai (khai triển)
+基础|d|nền tảng, cơ sở (cơ sở)
+只有|n|chỉ có (chỉ hữu)
+G 起来 nghĩa mở rộng|động từ / tính từ + 起来
+> ① bắt đầu và tiếp tục: 笑起来, 热起来. ② nhớ lại: 想起来. ③ gom lại: 收起来. ④ nhận xét: 看起来, 说起来.
+我想起来了，你是小龙的哥哥！|Tôi nhớ ra rồi, bạn là anh của Tiểu Long!
+天气慢慢热起来了。|Trời dần dần nóng lên.
+G 出来 và 下去, 下来|认出来 · 学下去 · 停下来
+> 出来: nhận ra, làm ra. 下去: tiếp tục từ nay về sau. 下来: từ động sang tĩnh, giữ lại, hoặc từ xưa đến nay.
+他变化很大，我没认出来。|Anh ấy thay đổi nhiều quá, tôi không nhận ra.
+我要把汉语学下去。|Tôi sẽ học tiếp tiếng Hán.
+汽车慢慢停下来了。|Ô tô từ từ dừng lại.
+请把老师的话记下来。|Hãy ghi lại lời thầy.
+! 想起来: nhớ lại điều đã biết. 想出来: nghĩ ra điều mới (cách làm).
+G 只有…才…|只有 + điều kiện duy nhất，才 + kết quả
+> "Chỉ có … mới …": không có điều kiện đó thì không được. So với 只要…就…: chỉ cần thế là đủ.
+只有打好基础，才能学得更好。|Chỉ có nền tảng vững mới học giỏi hơn được.
+D Gặp lại người quen
+阿明|请问，您是不是……我看您很面熟，可是一下子想不起来您叫什么了。|Xin hỏi, chị có phải… Tôi thấy chị rất quen, nhưng nhất thời không nhớ ra tên chị.
+李红|我是李红啊！你没认出来吗？咱们以前是同班同学。|Mình là Lý Hồng đây! Không nhận ra à? Trước đây chúng mình học cùng lớp.
+阿明|哎呀，我想起来了！你头发剪短了，我没看出来。你现在做什么工作？|Ôi, mình nhớ ra rồi! Bạn cắt tóc ngắn nên mình không nhận ra. Bây giờ bạn làm gì?
+李红|我在国际广播电台工作。你这次来北京呆多长时间？|Mình làm ở đài phát thanh quốc tế. Lần này bạn đến Bắc Kinh ở bao lâu?
+阿明|我是应一家公司的邀请来的，来签一个合同，大概呆两个星期。|Mình đến theo lời mời của một công ty, để ký hợp đồng, ở khoảng hai tuần.
+李红|有空儿来我家坐坐吧，我把地址给你写下来。|Rảnh thì đến nhà mình chơi, mình viết địa chỉ cho bạn.
+R Học tiếp hay thôi
+安娜学了两年汉语，最近突然不想学下去了。|Anna học tiếng Hán hai năm, gần đây bỗng không muốn học tiếp nữa.
+她觉得越学越难，学过的生词也常常想不起来。|Cô ấy thấy càng học càng khó, từ mới đã học cũng hay không nhớ ra.
+林老师说：“你已经打下了很好的基础，现在停下来太可惜了。|Cô Lâm nói: "Em đã xây được nền tảng rất tốt, dừng lại bây giờ thì tiếc quá.
+只有坚持学下去，才能真正学好一门外语。”|Chỉ có kiên trì học tiếp mới thực sự học tốt một ngoại ngữ."
+老师还给她想出来一个好办法：每天用汉语写日记，把新学的词都用上。|Cô còn nghĩ ra cho cô ấy một cách hay: mỗi ngày viết nhật ký bằng tiếng Hán, dùng hết các từ mới học.
+半年以后，安娜的汉语好起来了，还在一家中外合资公司找到了工作。|Nửa năm sau, tiếng Hán của Anna khá lên, còn tìm được việc ở một công ty liên doanh.
+这家公司成立不久，正在开展跟中国的业务。|Công ty này mới thành lập, đang triển khai công việc với Trung Quốc.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Lý Hồng làm việc ở đâu?|công ty liên doanh|*đài phát thanh quốc tế|trường học
+?@D1|A Minh đến Bắc Kinh để làm gì?|du lịch|học tập|*ký hợp đồng
+?@R1|Cách học cô Lâm gợi ý là gì?|*viết nhật ký tiếng Hán|xem phim|học thuộc từ điển
+X read|Chọn bổ ngữ đúng
+?|你说得很好，请说___。(nói tiếp)|起来|*下去|出来
+?|他叫什么名字？我想不___了。|*起来|下去|下来
+?|他一说，大家都笑___了。|*起来|下来|出来
+?|我终于想___一个好办法。|起来|*出来|下去
+X read|Chọn 只要 hay 只有
+?|___努力，就能学好。|*只要|只有
+?|___你去请他，他才会来。|只要|*只有
+?|___明天不下雨，我们就去。|*只要|只有
+E Bạn gặp lại một người bạn cũ sau nhiều năm. Kể lại (7–8 câu).|昨天我在书店看书的时候，突然有人叫我的名字。我看了看他，觉得很面熟，可是一下子想不起来是谁。他笑起来，说：“你没认出我来吗？我是小龙啊！”我这才想起来，他是我的中学同学。他变化很大，长高了，也瘦了。我们坐下来，一边喝咖啡一边聊以前的事，聊了两个多小时。我们把地址和电话都写下来，决定以后经常联系下去。|Hôm qua lúc tôi đọc sách ở hiệu sách, bỗng có người gọi tên tôi. Tôi nhìn anh ấy, thấy rất quen nhưng nhất thời không nhớ ra là ai. Anh ấy bật cười nói: "Không nhận ra mình à? Mình là Tiểu Long đây!" Lúc đó tôi mới nhớ ra, đó là bạn học cấp ba. Cậu ấy thay đổi nhiều, cao lên và gầy đi. Chúng tôi ngồi xuống, vừa uống cà phê vừa nói chuyện cũ, nói hơn hai tiếng. Chúng tôi ghi lại địa chỉ và số điện thoại, quyết định từ nay giữ liên lạc.

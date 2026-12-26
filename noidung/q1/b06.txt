@@ -1,0 +1,85 @@
+# 6|我学习汉语|Tôi học tiếng Hán
+s: Hỏi họ tên, quốc tịch; 什么, 谁, 哪; trợ từ 的
+p: 46–55
+g: Tự giới thiệu tên, quốc tịch, đang học gì
+g: Hỏi "đây là gì", "của ai"
+g: Dùng 的 chỉ sở hữu
+V
+请问|đ|xin hỏi (thỉnh vấn)
+问|đ|hỏi (vấn)
+贵姓|d|quý danh, họ gì (quý tính)
+姓|dđ|họ; mang họ (tính)
+叫|đ|gọi là, tên là (khiếu)
+名字|d|tên (danh tự)
+哪|đt|nào
+国|d|nước (quốc)
+中国|d|Trung Quốc
+越南|d|Việt Nam
+美国|d|nước Mỹ
+英国|d|nước Anh
+日本|d|Nhật Bản
+韩国|d|Hàn Quốc
+人|d|người (nhân)
+学习|đ|học tập (học tập)
+汉字|d|chữ Hán (Hán tự)
+发音|dđ|phát âm (phát âm)
+什么|đt|gì, cái gì
+书|d|sách (thư)
+谁|đt|ai (thùy)
+的|tr|của (trợ từ kết cấu)
+那|đt|kia, đó (na)
+杂志|d|tạp chí (tạp chí)
+中文|d|tiếng Trung, Trung văn
+英文|d|tiếng Anh, Anh văn
+朋友|d|bạn bè (bằng hữu)
+G Hỏi họ và tên|您贵姓？ — 我姓… · 你叫什么名字？ — 我叫…
+> 贵姓 là cách hỏi họ lịch sự, chỉ dùng để hỏi người nghe; khi trả lời <b>không</b> nói 我贵姓. 叫 dùng với tên hoặc cả họ tên.
+请问，您贵姓？|Xin hỏi, ông họ gì ạ?
+我姓王。|Tôi họ Vương.
+他叫什么名字？|Anh ấy tên là gì?
+G Hỏi quốc tịch|你是哪国人？ — 我是 + tên nước + 人
+> Tên nước + 人 = người nước đó.
+你是哪国人？|Bạn là người nước nào?
+我是越南人。|Tôi là người Việt Nam.
+她不是中国人，是韩国人。|Cô ấy không phải người Trung Quốc mà là người Hàn Quốc.
+G Trợ từ 的 chỉ sở hữu|Người sở hữu + 的 + vật
+> Ngược trật tự tiếng Việt: "sách <b>của</b> thầy" → 老师<b>的</b>书. Với người thân có thể bỏ 的: 我妈妈.
+这是老师的书。|Đây là sách của thầy giáo.
+那是谁的杂志？|Kia là tạp chí của ai?
+这是我朋友的书。|Đây là sách của bạn tôi.
+G Danh từ bổ nghĩa cho danh từ|什么 / 中文 + 书
+> Khi danh từ chỉ loại, tính chất thì không cần 的: 中文书 (sách tiếng Trung).
+这是什么书？|Đây là sách gì?
+那是英文杂志。|Kia là tạp chí tiếng Anh.
+D Làm quen|Buổi đầu ở ký túc xá, A Minh gặp Tiểu Vũ.
+阿明|请问，你叫什么名字？|Xin hỏi, bạn tên là gì?
+小雨|我叫李小雨。你呢？|Mình tên là Lý Tiểu Vũ. Còn bạn?
+阿明|我叫阿明，是越南人。你是哪国人？|Mình tên A Minh, là người Việt Nam. Bạn là người nước nào?
+小雨|我是中国人。你学习什么？|Mình là người Trung Quốc. Bạn học gì?
+阿明|我学习汉语。|Mình học tiếng Hán.
+小雨|汉语难吗？|Tiếng Hán có khó không?
+阿明|发音不太难，汉字很难。|Phát âm không khó lắm, chữ Hán rất khó.
+D Sách của ai|Trên bàn có một quyển sách và một quyển tạp chí.
+小雨|这是什么？|Đây là cái gì?
+阿明|这是书。|Đây là sách.
+小雨|这是什么书？|Đây là sách gì?
+阿明|这是中文书。|Đây là sách tiếng Trung.
+小雨|那是谁的杂志？|Kia là tạp chí của ai?
+阿明|那是我朋友的杂志，是英文杂志。|Đó là tạp chí của bạn mình, tạp chí tiếng Anh.
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|A Minh là người nước nào?|Trung Quốc|*Việt Nam|Hàn Quốc
+?@D1|A Minh thấy điều gì rất khó?|phát âm|*chữ Hán|tiếng Anh
+?@D2|Quyển sách là sách gì?|*sách tiếng Trung|sách tiếng Anh|tạp chí
+?@D2|Tạp chí của ai?|A Minh|Tiểu Vũ|*bạn của A Minh
+X read|Chọn câu đúng
+?|Sách của thầy giáo|书的老师|*老师的书|老师书的
+?|Bạn là người nước nào?|*你是哪国人？|你是哪国人吗？|你是什么国？
+?|Trả lời 您贵姓？|我贵姓王。|*我姓王。|我叫姓王。
+?|Tạp chí tiếng Anh|英文的人|杂志英文|*英文杂志
+X read|Đặt từ để hỏi: 什么 / 谁 / 哪 / 哪儿
+_这是___的书？ — 这是我的书。|谁|ai
+_你是___国人？|哪|nào
+_你叫___名字？|什么|gì
+_你去___？ — 我去银行。|哪儿;哪里|đâu
+E Tự giới thiệu 3–4 câu: tên, quốc tịch, đang học gì, thấy thế nào.|你好！我叫阿兰，我是越南人。我学习汉语。汉语发音不太难，汉字很难。|Xin chào! Mình tên là A Lan, mình là người Việt Nam. Mình học tiếng Hán. Phát âm tiếng Hán không khó lắm, chữ Hán rất khó.
+C <p>Tên người Trung Quốc: <b>họ đứng trước, tên đứng sau</b>, giống tiếng Việt. Khác tiếng Việt ở chỗ người ta xưng hô theo <b>họ</b>: 王老师 là "thầy Vương", không gọi theo tên.</p>

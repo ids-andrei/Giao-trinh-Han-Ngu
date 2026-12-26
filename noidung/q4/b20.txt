@@ -1,0 +1,77 @@
+# 20|吉利的数字|Những con số may mắn
+s: Câu phản vấn; 连…也 / 都…; phủ định của phủ định
+g: Nhấn mạnh với 连…都…
+g: Nói ý khẳng định bằng câu phản vấn, hai lần phủ định
+g: Văn hóa con số, đồng âm, bàn tiệc
+V
+数字|d|con số (số tự)
+吉利|t|may mắn (cát lợi)
+简单|t|đơn giản (giản đơn)
+伟大|t|vĩ đại (vĩ đại)
+申请|đ|xin, nộp đơn (thân thỉnh)
+认为|đ|cho rằng (nhận vi)
+音|d|âm (âm)
+谐音|d|đồng âm, gần âm (hài âm)
+笨|t|ngốc (bổn)
+胡说|đ|nói bậy (hồ thuyết)
+友谊|d|tình bạn (hữu nghị)
+长久|t|lâu dài (trường cửu)
+爱情|d|tình yêu (ái tình)
+活|đ|sống (hoạt)
+顺|t|thuận lợi (thuận)
+宴会|d|bữa tiệc (yến hội)
+规矩|d|phép tắc (quy củ)
+首先|p|trước hết (thủ tiên)
+重要|t|quan trọng (trọng yếu)
+领导|dđ|lãnh đạo (lãnh đạo)
+长辈|d|bậc trên, người lớn (trưởng bối)|zhǎng bèi
+敬酒|lh|mời rượu (kính tửu)
+如果|n|nếu (như quả)
+干杯|lh|cạn chén (can bôi)|gān bēi
+代替|đ|thay thế (đại thế)
+感情|d|tình cảm (cảm tình)
+牌照|d|biển số xe (bài chiếu)
+污染|dđ|ô nhiễm (ô nhiễm)
+死|đ|chết (tử)
+连|g|ngay cả (liên)
+G 连…也 / 都…|连 + thành phần cần nhấn mạnh + 也 / 都 + động từ
+> "Ngay cả … cũng …".
+这么简单的字，连孩子都会写。|Chữ đơn giản thế này, đến trẻ con cũng biết viết.
+他忙得连饭也没吃。|Anh ấy bận đến cơm cũng không ăn.
+G Câu phản vấn|难道…吗？ · 怎么能…呢？ · 哪儿…？ · 谁…？
+> Hình thức hỏi nhưng ý khẳng định ngược lại: câu khẳng định mang nghĩa phủ định và ngược lại.
+这么重要的事，我怎么能忘呢？|Việc quan trọng thế, sao tôi quên được?
+谁不喜欢吉利的数字？|Ai mà chẳng thích con số may mắn?
+G Phủ định của phủ định|没有…不… · 不能不… · 不…不行
+> Hai lần phủ định thành khẳng định mạnh.
+我们班没有人不认识他。|Lớp tôi không ai không biết anh ấy.
+他请我，我不能不去。|Anh ấy mời, tôi không thể không đi.
+D Biển số xe
+小雨|你看，这辆车的牌照是8888，车主一定很喜欢这个号。|Bạn xem, biển số xe này là 8888, chủ xe chắc rất thích số này.
+大卫|为什么？8有什么特别的？|Vì sao? Số 8 có gì đặc biệt?
+小雨|“八”跟“发”谐音，就是“发财”。谁不想发财呢？|"Bát" gần âm với "phát", tức là "phát tài". Ai mà chẳng muốn phát tài?
+大卫|那么中国人也有不喜欢的数字吗？|Thế người Trung Quốc có số nào không thích không?
+小雨|当然有，“四”听起来像“死”，有的楼连四层都没有。|Tất nhiên có, "tứ" nghe giống "tử" (chết), có tòa nhà đến tầng 4 cũng không có.
+大卫|真有意思！我的手机号里有三个4，怪不得朋友们都笑我。|Thú vị thật! Số điện thoại của mình có ba số 4, thảo nào bạn bè cứ cười mình.
+R Trên bàn tiệc
+中国人认为，数字也会带来好运气。|Người Trung Quốc cho rằng con số cũng có thể mang đến may mắn.
+“六”表示“顺”，人们常说“六六大顺”；“九”跟“久”谐音，表示长久。|"Lục" biểu thị "thuận", người ta hay nói "lục lục đại thuận"; "cửu" đồng âm với "cửu" (lâu), biểu thị lâu dài.
+所以送给爱人九十九朵花，意思就是爱情长长久久。|Vì vậy tặng người yêu 99 bông hoa nghĩa là tình yêu dài lâu.
+参加宴会的时候，也有不少规矩。|Khi dự tiệc cũng có không ít phép tắc.
+首先要请领导和长辈坐在重要的座位上，然后给他们敬酒。|Trước hết phải mời lãnh đạo và bậc trên ngồi chỗ quan trọng, sau đó mời rượu họ.
+敬酒的时候，自己的杯子要比长辈的低一点儿。|Khi mời rượu, cốc của mình phải thấp hơn cốc người lớn một chút.
+如果不会喝酒，也可以用茶代替。感情到了，喝什么都一样，难道不是吗？|Nếu không biết uống rượu, có thể dùng trà thay. Có tình cảm rồi thì uống gì cũng như nhau, chẳng phải vậy sao?
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Vì sao người Trung Quốc thích số 8?|giống chữ "phúc"|*gần âm với "phát" (tài)|là số chẵn
+?@D1|Số nào có tòa nhà bỏ hẳn?|3|*4|9
+?@R1|99 bông hoa có nghĩa gì?|*tình yêu dài lâu|phát tài|thuận lợi
+?@R1|Khi mời rượu người lớn, cốc của mình phải thế nào?|cao hơn|*thấp hơn|bằng nhau
+X read|Chọn cách hiểu đúng
+?|这件事谁不知道？|Không ai biết việc này.|*Ai cũng biết việc này.|Ai biết việc này?
+?|我不能不告诉你。|*Tôi phải nói cho bạn biết.|Tôi không thể nói cho bạn.|Tôi không muốn nói cho bạn.
+?|他哪儿会开车？|Anh ấy lái xe ở đâu?|*Anh ấy đâu có biết lái xe.|Anh ấy lái xe giỏi.
+X write|Điền từ
+_他忙得___电话都没接。|连
+_汉语这么有意思，我___能不学呢？|怎么
+_没有人___喜欢她。(ai cũng thích)|不
+E Giới thiệu những con số may mắn, kiêng kỵ ở Việt Nam và so sánh với Trung Quốc (8 câu).|越南人也很注意数字。很多人喜欢“九”，因为它表示长久；也有人喜欢“六”和“八”，这跟中国人一样，因为“六”听起来像“禄”，“八”听起来像“发”。买手机号和车牌照的时候，谁不想要一个吉利的数字呢？越南人不喜欢的数字是“七”和“四”，有的楼里连十三层都没有。我认为数字只是数字，只要自己努力，什么数字都是吉利的。|Người Việt Nam cũng rất để ý con số. Nhiều người thích số 9 vì nó biểu thị lâu dài; cũng có người thích số 6 và 8, giống người Trung Quốc, vì "lục" nghe giống "lộc", "bát" nghe giống "phát". Khi mua số điện thoại và biển số xe, ai mà chẳng muốn một con số đẹp? Con số người Việt không thích là 7 và 4, có tòa nhà đến tầng 13 cũng không có. Tôi cho rằng con số chỉ là con số, chỉ cần mình cố gắng thì số nào cũng may mắn.

@@ -1,0 +1,88 @@
+# 13|这是不是中药|Đây có phải là thuốc Đông y không
+s: Câu vị ngữ tính từ, câu hỏi chính phản, cụm chữ 的; lượng từ
+p: 110–123
+g: Miêu tả đồ vật (nặng, nhẹ, mới, cũ, màu sắc)
+g: Hỏi bằng câu chính phản
+g: Dùng lượng từ 件 把 瓶 本 张 支
+V
+没有|đ|không có (một hữu)
+箱子|d|va li, hòm (tương tử)
+有|đ|có (hữu)
+这儿|đt|đây, ở đây
+重|t|nặng (trọng)
+黑|t|đen (hắc)
+红|t|đỏ (hồng)
+轻|t|nhẹ (khinh)
+旧|t|cũ (cựu)
+药|d|thuốc (dược)
+中药|d|thuốc Bắc, thuốc Đông y (trung dược)
+西药|d|thuốc Tây (tây dược)
+茶叶|d|chè, lá trà (trà diệp)
+里|d|trong (lý)
+日用品|d|đồ dùng hằng ngày (nhật dụng phẩm)
+件|l|cái, chiếc (áo quần, sự việc) (kiện)
+衣服|d|quần áo (y phục)
+把|l|cái (vật có cán) (bả)
+雨伞|d|cái ô (vũ tản)
+瓶|l|chai, lọ (bình)
+香水|d|nước hoa (hương thủy)
+本|l|quyển (bản)
+词典|d|từ điển (từ điển)
+张|l|tờ, tấm (trương)
+光盘|d|đĩa CD (quang bàn)
+支|l|cây, chiếc (bút) (chi)
+笔|d|bút (bút)
+地图|d|bản đồ (địa đồ)
+椅子|d|cái ghế (ỷ tử)
+G Câu vị ngữ tính từ|Chủ ngữ + 很 / 比较 / 不 + tính từ
+> Không dùng 是. Nếu bỏ phó từ, câu mang ý so sánh: 这个重，那个轻 (cái này nặng, cái kia nhẹ).
+这个箱子很重。|Cái va li này rất nặng.
+我的词典不新。|Từ điển của tôi không mới.
+这个比较轻。|Cái này khá nhẹ.
+G Câu hỏi chính phản|是不是 / 重不重 / 有没有 …？
+> Với 有 dùng 有没有. Tân ngữ có thể đứng sau cả cụm: 你有没有词典？
+这是不是你的箱子？|Đây có phải va li của bạn không?
+你的箱子重不重？|Va li của bạn có nặng không?
+你有没有雨伞？|Bạn có ô không?
+G Cụm chữ 的|Tính từ / danh từ / đại từ + 的 (= cái …)
+> Thay cho cả cụm danh từ khi đã rõ đang nói về vật gì.
+红的是我的，黑的是他的。|Cái đỏ là của tôi, cái đen là của anh ấy.
+这本书是图书馆的。|Quyển sách này là của thư viện.
+G Lượng từ riêng|一件衣服 · 一把雨伞 · 一瓶香水 · 一本书 · 一张地图 · 一支笔
+> 这 / 那 + lượng từ + danh từ: 这本书, 那件衣服.
+我买两支笔。|Tôi mua hai cây bút.
+这件衣服太贵了。|Cái áo này đắt quá.
+D Va li của ai|Tại sân bay.
+阿明|你有没有箱子？|Bạn có va li không?
+安娜|有，我的在这儿呢，是红的。|Có, của mình ở đây này, cái màu đỏ.
+阿明|你的箱子重不重？|Va li của bạn có nặng không?
+安娜|很重。你的呢？|Rất nặng. Còn của bạn?
+阿明|我的比较轻。那个黑的是谁的？|Của mình khá nhẹ. Cái đen kia là của ai?
+安娜|那个旧的是大卫的。|Cái cũ đó là của David.
+D Ở hải quan
+职员|先生，这是不是药？|Thưa ông, đây có phải là thuốc không?
+大卫|不是药，这是茶叶。|Không phải thuốc, đây là trà.
+职员|箱子里还有什么？|Trong va li còn có gì nữa?
+大卫|都是日用品。有三件衣服、一把雨伞和一瓶香水。|Đều là đồ dùng hằng ngày. Có ba bộ quần áo, một cái ô và một lọ nước hoa.
+职员|这些黑的是什么东西？|Những thứ màu đen này là gì?
+大卫|这是一些中药。|Đây là một ít thuốc Bắc.
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|Va li của Anna màu gì?|đen|*đỏ|trắng
+?@D1|Va li cũ là của ai?|A Minh|Anna|*David
+?@D2|Trong va li có mấy bộ quần áo?|một|hai|*ba
+?@D2|Những thứ màu đen là gì?|trà|*thuốc Bắc|nước hoa
+X read|Chọn lượng từ đúng
+?|一___雨伞|本|*把|张
+?|两___衣服|*件|支|瓶
+?|三___地图|把|*张|件
+?|五___笔|瓶|本|*支
+?|四___词典|*本|张|把
+X read|Chọn câu đúng
+?|Cái này rất nặng.|这个是很重。|*这个很重。|这个重是。
+?|Bạn có từ điển không?|你有不有词典？|*你有没有词典？|你有没有词典吗？
+?|Quyển mới là của tôi.|新是我。|*新的是我的。|新的是我。
+X write|Chuyển thành câu hỏi chính phản
+_你的箱子重吗？→ 你的箱子___？|重不重
+_你去银行吗？→ 你___银行？|去不去
+_你有笔吗？→ 你___笔？|有没有
+E Tả đồ trong túi hoặc va li của bạn (4–5 câu, dùng lượng từ và cụm chữ 的).|我有两个箱子，一个是红的，一个是黑的。红的很重，黑的比较轻。红箱子里有四件衣服、一本词典和两支笔。黑箱子里都是日用品。|Tôi có hai va li, một cái đỏ, một cái đen. Cái đỏ rất nặng, cái đen khá nhẹ. Trong va li đỏ có bốn bộ quần áo, một quyển từ điển và hai cây bút. Trong va li đen đều là đồ dùng hằng ngày.

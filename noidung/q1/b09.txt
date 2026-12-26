@@ -1,0 +1,75 @@
+# 9|我换人民币|Tôi đổi tiền Nhân dân tệ
+s: Đổi tiền ở ngân hàng; trăm nghìn vạn; ba thanh 3 đi liền
+p: 70–75
+g: Nói muốn làm gì với 要
+g: Đọc số tiền hàng trăm, nghìn, vạn
+g: Xưng hô 先生, 小姐; nhờ chờ một lát
+S 🔤 Ba thanh 3 đi liền
+<p>Khi ba âm tiết thanh 3 đi liền, thường hai âm đầu đọc thành thanh 2, âm cuối giữ thanh 3: [[我很好 wǒ hěn hǎo]] đọc gần như <i>wó hén hǎo</i>. Nếu ngắt sau chữ đầu thì chữ đầu đọc nửa thanh 3: 我 / 很好 → <i>wǒ hén hǎo</i>.</p>
+V
+下午|d|buổi chiều (hạ ngọ)
+上午|d|buổi sáng (thượng ngọ)
+图书馆|d|thư viện (đồ thư quán)
+要|nn|muốn, cần (làm gì) (yếu)
+换|đ|đổi, thay (hoán)
+小姐|d|cô (tiểu thư)
+营业员|d|nhân viên giao dịch, bán hàng
+人民币|d|đồng Nhân dân tệ
+人民|d|nhân dân
+百|s|trăm (bách)
+千|s|nghìn (thiên)
+万|s|vạn, mười nghìn (vạn)
+美元|d|đô la Mỹ (Mỹ nguyên)
+港币|d|đô la Hồng Kông (cảng tệ)
+日元|d|yên Nhật (Nhật nguyên)
+欧元|d|đồng Euro (Âu nguyên)
+等|đ|đợi (đẳng)
+一会儿|d|một lát
+先生|d|ông, ngài (tiên sinh)
+数|đ|đếm (sổ)
+G 要 + động từ|Chủ ngữ + 要 + động từ
+> Diễn tả ý muốn, dự định làm gì. Phủ định thông thường dùng 不想 / 不 + động từ.
+我要去银行换钱。|Tôi muốn đi ngân hàng đổi tiền.
+下午我要去图书馆。|Buổi chiều tôi sẽ đi thư viện.
+G Trăm, nghìn, vạn|100 = 一百 · 1.000 = 一千 · 10.000 = 一万
+> Tiếng Trung đếm theo <b>vạn</b> (4 chữ số): 100.000 = 十万, 1 triệu = 一百万. 200 nói 二百 hoặc 两百; 2.000 = 两千; 20.000 = 两万.
+我换五百美元。|Tôi đổi 500 đô la Mỹ.
+一万日元是多少人民币？|10.000 yên Nhật là bao nhiêu Nhân dân tệ?
+! 1 triệu đồng Việt Nam = 一百万越南盾 (dùng "trăm vạn", không có từ riêng cho "triệu").
+G Nhờ đợi một lát|请 + động từ + 一会儿
+> 一会儿 đặt sau động từ, chỉ khoảng thời gian ngắn.
+请等一会儿。|Xin đợi một lát.
+请坐一会儿。|Mời ngồi một lát.
+D Chiều nay đi đâu
+小雨|下午我去图书馆，你去不去？|Chiều nay mình đi thư viện, bạn có đi không?
+大卫|我不去，我要去银行。|Mình không đi, mình phải đi ngân hàng.
+小雨|你去银行取钱吗？|Bạn đi ngân hàng rút tiền à?
+大卫|不，我去换钱。|Không, mình đi đổi tiền.
+D Ở quầy đổi tiền
+营业员|先生，您好！您换什么钱？|Chào ông! Ông đổi tiền gì ạ?
+大卫|小姐，我要换人民币。|Cô ơi, tôi muốn đổi Nhân dân tệ.
+营业员|您换多少？|Ông đổi bao nhiêu?
+大卫|三百美元。|300 đô la Mỹ.
+营业员|请等一会儿。给您钱，请数一数。|Xin đợi một lát. Gửi ông tiền, mời ông đếm lại.
+大卫|对了，谢谢！|Đúng rồi, cảm ơn!
+营业员|不客气！|Không có gì ạ!
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|Chiều nay David đi đâu?|thư viện|*ngân hàng|bưu điện
+?@D2|David đổi bao nhiêu đô la?|200|*300|500
+?@D2|Nhân viên mời David làm gì?|uống trà|*đếm tiền|viết chữ
+X listen|Nghe và chọn số đúng
+?五百|Số|50|*500|5.000
+?两千|Số|200|*2.000|20.000
+?三万|Số|3.000|*30.000|300.000
+?八百五十|Số|*850|815|580
+X read|Chọn cách nói đúng
+?|100.000|一百千|*十万|百万
+?|Tôi muốn đổi tiền.|我换要钱。|*我要换钱。|要我换钱。
+?|Xin đợi một lát.|请一会儿等。|*请等一会儿。|一会儿等请。
+?|Ông Trương|先生张|*张先生|小姐张
+X write|Viết số bằng chữ Hán
+_300 → ___|三百
+_2.000 → ___|两千;二千
+_10.000 → ___|一万
+_45 → ___|四十五
+E Viết 3–4 câu: chiều nay bạn đi ngân hàng làm gì, đổi bao nhiêu tiền.|下午我不去图书馆，我要去银行换钱。我换二百美元。营业员说：请等一会儿。|Chiều nay tôi không đi thư viện, tôi muốn đi ngân hàng đổi tiền. Tôi đổi 200 đô la Mỹ. Nhân viên nói: Xin đợi một lát.

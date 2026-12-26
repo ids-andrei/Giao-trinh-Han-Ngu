@@ -1,0 +1,73 @@
+# 3|明天见|Ngày mai gặp lại
+s: Thanh mẫu j q x; các vận mẫu bắt đầu bằng i và ü; biến điệu của 不
+p: 19–27
+g: Đọc đúng j, q, x và ü sau j q x
+g: Viết đúng y / w ở đầu âm tiết
+g: Nói đi đâu làm gì, chào tạm biệt
+S 🔤 Ngữ âm: j q x và vận mẫu i-, ü-
+<table class="grid-table cmp"><tr><td>j [tɕ]</td><td>gần "ch" nhẹ, mặt lưỡi áp ngạc, không bật hơi: [[见 jiàn]] [[九 jiǔ]]</td></tr><tr><td>q [tɕʰ]</td><td>như j nhưng bật hơi mạnh: [[七 qī]] [[去 qù]] [[钱 qián]]</td></tr><tr><td>x [ɕ]</td><td>gần "x" tiếng Việt, mặt lưỡi: [[学 xué]] [[信 xìn]]</td></tr></table>
+<h3>Vận mẫu mới</h3>
+<table class="grid-table"><tr><td>ia [[家 jiā]]</td><td>ie [[写 xiě]]</td><td>iao [[叫 jiào]]</td><td>iu [[六 liù]]</td><td>ian [[天 tiān]]</td></tr><tr><td>in [[信 xìn]]</td><td>iang [[想 xiǎng]]</td><td>ing [[明 míng]]</td><td>iong [[用 yòng]]</td><td>üe [[学 xué]]</td></tr><tr><td>üan [[远 yuǎn]]</td><td>ün [[云 yún]]</td><td>ü [[去 qù]]</td><td></td><td></td></tr></table>
+<h3>Quy tắc viết</h3>
+<ul><li>Vần bắt đầu bằng <b>i</b> khi không có thanh mẫu: i → y (ia → ya, ie → ye, iou → you); i, in, ing → yi, yin, ying.</li><li>Vần <b>ü</b> không có thanh mẫu → yu, yue, yuan, yun.</li><li>Sau j, q, x viết <b>u</b> nhưng đọc <b>ü</b>: ju, qu, xu. Sau n, l vẫn giữ hai chấm: nǚ, lǜ.</li><li>iou có thanh mẫu viết là <b>iu</b>: liù, jiǔ.</li></ul>
+<h3>Biến điệu của 不</h3>
+<p>不 vốn là thanh 4. Đứng trước một thanh 4 khác thì đọc thanh 2: [[不去 bú qù]] [[不对 bú duì]]; còn lại giữ nguyên: [[不好 bù hǎo]] [[不忙 bù máng]] [[不学 bù xué]].</p>
+V
+学|đ|học (học)
+英语|d|tiếng Anh (Anh ngữ)
+法语|d|tiếng Pháp (Pháp ngữ)
+日语|d|tiếng Nhật (Nhật ngữ)
+韩国语|d|tiếng Hàn (Hàn Quốc ngữ)
+对|t|đúng (đối)
+明天|d|ngày mai (minh thiên)
+见|đ|gặp, thấy (kiến)
+去|đ|đi (khứ)
+邮局|d|bưu điện (bưu cục)
+寄|đ|gửi (ký)
+信|d|thư (tín)
+银行|d|ngân hàng (ngân hàng)
+取|đ|rút, lấy (thủ)
+钱|d|tiền (tiền)
+六|s|sáu (lục)
+七|s|bảy (thất)
+九|s|chín (cửu)
+北京|r|Bắc Kinh
+G Câu động từ và rút gọn chủ ngữ|(Chủ ngữ) + động từ + tân ngữ
+> Trật tự giống tiếng Việt. Khi ngữ cảnh rõ, chủ ngữ thường được bỏ. Phủ định: 不 + động từ.
+我学汉语。|Tôi học tiếng Hán.
+他不学英语。|Anh ấy không học tiếng Anh.
+去北京吗？|Đi Bắc Kinh à?
+G Đi đâu để làm gì|去 + nơi chốn + động từ + tân ngữ
+> Hai hành động nối tiếp, hành động sau là mục đích.
+我去邮局寄信。|Tôi đi bưu điện gửi thư.
+妈妈去银行取钱。|Mẹ đi ngân hàng rút tiền.
+D Học tiếng gì
+A|你学法语吗？|Bạn học tiếng Pháp à?
+B|不，我学汉语。|Không, mình học tiếng Hán.
+A|汉语难吗？|Tiếng Hán có khó không?
+B|不太难。|Không khó lắm.
+D Trên đường
+A|你去银行吗？|Bạn đi ngân hàng à?
+B|对，去银行取钱。你去邮局吗？|Đúng, đi ngân hàng rút tiền. Bạn đi bưu điện à?
+A|不去邮局。明天见！|Không đi bưu điện. Mai gặp nhé!
+B|明天见！|Mai gặp nhé!
+X listen|Nghe và chọn pinyin đúng
+?七||jī|*qī|xī
+?九||*jiǔ|qiǔ|xiǔ
+?学||jué|qué|*xué
+?去||jù|*qù|xù
+?见||*jiàn|qiàn|xiàn
+?钱||jián|*qián|xián
+X listen|Nghe hội thoại 2, chọn đáp án
+?@D2|B đi đâu?|bưu điện|*ngân hàng|Bắc Kinh
+?@D2|B đi để làm gì?|gửi thư|*rút tiền|học
+X read|不 trong cụm từ sau đọc là bù hay bú?
+?|不去|bù|*bú|=去 là thanh 4
+?|不好|*bù|bú
+?|不对|bù|*bú
+?|不学|*bù|bú
+?|không có thanh mẫu, "iou" viết là|iou|*you|yiu
+X write|Điền chữ Hán
+_我去邮局___信。|寄|gửi
+_他去银行取___。|钱|tiền
+_明天___！|见|Ngày mai gặp lại!

@@ -1,0 +1,73 @@
+# 18|我去邮局寄包裹|Tôi đến bưu điện gửi bưu kiện
+s: Câu liên động: mục đích và phương thức
+g: Nói đi đâu làm gì, làm bằng cách nào
+g: Nhờ người khác làm giúp với 帮, 替
+V
+包裹|d|bưu kiện (bao khỏa)
+顺便|p|tiện thể (thuận tiện)
+替|g|thay, giúp (thế)
+邮票|d|tem thư (bưu phiếu)
+份|l|tờ, phần, bản (phận)
+青年|d|thanh niên (thanh niên)
+报|d|báo (báo)
+报纸|d|tờ báo (báo chỉ)
+拿|đ|cầm, lấy (nã)
+不用|p|không cần (bất dụng)
+用|đ|dùng (dụng)
+旅行|đ|du lịch (lữ hành)
+代表|dđ|đại biểu; đại diện (đại biểu)
+团|d|đoàn (đoàn)
+参观|đ|tham quan (tham quan)
+当|đ|làm (nghề), đảm nhận (đương)
+翻译|dđ|phiên dịch (phiên dịch)
+飞机|d|máy bay (phi cơ)
+飞|đ|bay (phi)
+回来|đ|trở về (hồi lai)
+办|đ|làm, lo liệu (biện)
+帮|đ|giúp (bang)
+浇|đ|tưới (kiêu)
+花|d|hoa (hoa)
+没问题|c|không vấn đề gì
+问题|d|vấn đề, câu hỏi (vấn đề)
+上海|r|Thượng Hải
+G Câu liên động chỉ mục đích|Chủ ngữ + 去 / 来 + (nơi) + động từ 2
+> Động từ sau là mục đích của động từ trước. Trật tự cố định theo thời gian.
+我去邮局寄包裹。|Tôi đi bưu điện gửi bưu kiện.
+他来中国学习汉语。|Anh ấy đến Trung Quốc học tiếng Hán.
+G Câu liên động chỉ phương thức|坐 / 骑 / 用 + danh từ + động từ 2
+> Phương tiện, cách thức đứng <b>trước</b> hành động chính, ngược tiếng Việt "đi Thượng Hải <b>bằng</b> máy bay".
+代表团坐飞机去上海。|Đoàn đại biểu đi Thượng Hải bằng máy bay.
+我们用汉语聊天儿。|Chúng tôi trò chuyện bằng tiếng Hán.
+G Nhờ giúp|替 / 帮 + người + động từ
+> 替: làm thay; 帮: giúp. 顺便: tiện thể.
+你帮我买一份报纸，好吗？|Bạn mua giúp tôi một tờ báo được không?
+我替你浇花。|Tôi tưới hoa thay bạn.
+D Tiện thể mua giúp
+阿兰|小雨，我去邮局寄包裹，顺便去超市。|Tiểu Vũ, mình đi bưu điện gửi bưu kiện, tiện thể đi siêu thị.
+小雨|你顺便替我买几张邮票吧。|Tiện thể bạn mua giúp mình mấy con tem nhé.
+阿兰|没问题。要不要报纸？|Không vấn đề gì. Có cần báo không?
+小雨|要一份青年报。我给你拿钱。|Cho mình một tờ báo Thanh niên. Để mình lấy tiền đưa bạn.
+阿兰|不用，我有钱。|Không cần, mình có tiền.
+D Đi Thượng Hải
+阿明|小龙，明天我去上海。|Tiểu Long, ngày mai mình đi Thượng Hải.
+小龙|去旅行吗？|Đi du lịch à?
+阿明|不，一个越南代表团去上海参观，我去给他们当翻译。|Không, một đoàn đại biểu Việt Nam đi tham quan Thượng Hải, mình đi làm phiên dịch cho họ.
+小龙|你们怎么去？坐飞机还是坐火车？|Các bạn đi bằng gì? Máy bay hay tàu hỏa?
+阿明|坐飞机去，坐火车回来。你帮我办件事，行吗？|Đi bằng máy bay, về bằng tàu hỏa. Bạn giúp mình một việc được không?
+小龙|什么事？你说吧。|Việc gì? Bạn nói đi.
+阿明|帮我浇一下儿花。|Tưới hoa giúp mình.
+小龙|行，没问题。|Được, không vấn đề gì.
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|A Lan đi bưu điện làm gì?|mua báo|*gửi bưu kiện|rút tiền
+?@D2|A Minh đi Thượng Hải để làm gì?|du lịch|*làm phiên dịch|học tập
+?@D2|A Minh nhờ Tiểu Long làm gì?|mua vé|*tưới hoa|gửi thư
+X read|Chọn câu đúng
+?|Tôi đi làm bằng xe đạp.|我上班骑车去。|*我骑车去上班。|我去上班骑车。
+?|Anh ấy viết thư bằng tiếng Trung.|他写信用中文。|*他用中文写信。|他中文用写信。
+?|Mẹ đi siêu thị mua hoa quả.|*妈妈去超市买水果。|妈妈买水果去超市。|妈妈超市去买水果。
+?|Tôi mua báo giúp bạn.|我买报纸替你。|*我替你买报纸。|替我你买报纸。
+X write|Ghép thành một câu
+_我坐飞机。我去北京。→ 我___北京。|坐飞机去
+_他去银行。他换钱。→ 他___。|去银行换钱
+_我们用汉语。我们说话。→ 我们___说话。|用汉语
+E Bạn nhờ bạn cùng phòng giúp vài việc khi bạn đi xa. Viết 5 câu.|明天我坐火车去上海旅行，星期五坐飞机回来。你帮我办几件事，好吗？请你替我浇花。你去邮局的时候，顺便帮我寄一个包裹。谢谢你！|Ngày mai mình đi du lịch Thượng Hải bằng tàu hỏa, thứ sáu về bằng máy bay. Bạn giúp mình mấy việc được không? Nhờ bạn tưới hoa thay mình. Khi bạn đi bưu điện thì tiện thể gửi giúp mình một bưu kiện. Cảm ơn bạn!

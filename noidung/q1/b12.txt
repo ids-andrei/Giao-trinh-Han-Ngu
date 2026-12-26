@@ -1,0 +1,75 @@
+# 12|你在哪儿学习|Bạn học ở đâu
+s: Câu hỏi với đại từ nghi vấn; định ngữ và 的; giới từ 在 và 给
+p: 98–109
+g: Nói học, làm việc ở đâu với 在
+g: Nói cảm nhận với 觉得, 比较
+g: Dùng 给 giới thiệu, gọi điện cho ai
+V
+语言|d|ngôn ngữ (ngữ ngôn)
+大学|d|đại học (đại học)
+怎么样|đt|thế nào, ra sao
+觉得|đ|cảm thấy, cho rằng (giác đắc)
+语法|d|ngữ pháp (ngữ pháp)
+听|đ|nghe (thính)
+和|n|và (hòa)
+说|đ|nói (thuyết)
+比较|p|tương đối, khá (tỉ giảo)
+容易|t|dễ (dung dị)
+读|đ|đọc (độc)
+写|đ|viết (tả)
+但是|n|nhưng (đãn thị)
+给|g|cho (đối tượng nhận)
+新|t|mới (tân)
+同学|d|bạn học (đồng học)
+同屋|d|bạn cùng phòng (đồng ốc)
+班|d|lớp (ban)
+文学|d|văn học (văn học)
+历史|d|lịch sử (lịch sử)
+法律|d|pháp luật (pháp luật)
+经济|d|kinh tế (kinh tế)
+林|r|họ Lâm
+G Đại từ nghi vấn|谁 · 什么 · 哪 · 哪儿 · 怎么样 · 几 · 多少
+> Đặt từ hỏi vào đúng chỗ của thông tin cần hỏi, giữ nguyên trật tự câu, <b>không dùng 吗</b>.
+你们的老师是谁？|Thầy giáo của các bạn là ai?
+你觉得这个大学怎么样？|Bạn thấy trường đại học này thế nào?
+G Giới từ 在|Chủ ngữ + 在 + nơi chốn + động từ
+> Nơi xảy ra hành động đứng <b>trước</b> động từ, ngược với tiếng Việt "học <b>ở</b> Bắc Kinh".
+我在北京学习汉语。|Tôi học tiếng Hán ở Bắc Kinh.
+他爸爸在银行工作。|Bố anh ấy làm việc ở ngân hàng.
+! Sai: <s>我学习在北京</s>.
+G Giới từ 给|Chủ ngữ + 给 + người + động từ
+> Chỉ người nhận hành động, cũng đứng trước động từ.
+我给你们介绍一下儿。|Tôi giới thiệu với các bạn một chút.
+下午我给妈妈打电话。|Buổi chiều tôi gọi điện cho mẹ.
+G Định ngữ và 的|Đại từ / danh từ / 很 + tính từ + 的 + danh từ
+> Tính từ một chữ không cần 的: 新同学. Có 很 thì phải có 的: 很好的老师. Danh từ chỉ loại không cần: 汉语老师.
+她是我们的新同学。|Cô ấy là bạn học mới của chúng tôi.
+林老师是很好的老师。|Thầy Lâm là một người thầy rất tốt.
+D Học ở đâu|A Minh gặp lại một người bạn cũ.
+朋友|你在哪儿学习汉语？|Bạn học tiếng Hán ở đâu?
+阿明|我在语言大学学习。|Mình học ở Đại học Ngôn ngữ.
+朋友|你们的老师怎么样？|Thầy cô của các bạn thế nào?
+阿明|老师们都很好。|Các thầy cô đều rất tốt.
+朋友|你觉得汉语难不难？|Bạn thấy tiếng Hán có khó không?
+阿明|我觉得听和说比较容易，但是写汉字很难。|Mình thấy nghe và nói khá dễ, nhưng viết chữ Hán rất khó.
+D Bạn cùng phòng mới
+阿兰|我给你们介绍一下儿，这是我的新同屋，安娜。|Mình giới thiệu với các bạn, đây là bạn cùng phòng mới của mình, Anna.
+小龙|你好！你在哪个班学习？|Chào bạn! Bạn học ở lớp nào?
+安娜|我在三班。|Mình ở lớp 3.
+小龙|你们班的老师是谁？|Thầy cô lớp bạn là ai?
+安娜|是林老师。|Là cô Lâm.
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|A Minh thấy điều gì khó?|nghe|nói|*viết chữ Hán
+?@D1|A Minh học ở đâu?|*Đại học Ngôn ngữ|ngân hàng|ở nhà
+?@D2|Anna học lớp mấy?|lớp 1|lớp 2|*lớp 3
+?@D2|Anna là ai?|*bạn cùng phòng của A Lan|cô giáo|em gái A Lan
+X read|Chọn câu đúng
+?|Tôi học ở Hà Nội.|我学习在河内。|*我在河内学习。|在河内我学习的。
+?|Tôi gọi điện cho mẹ.|我打电话给妈妈在。|*我给妈妈打电话。|我打给电话妈妈。
+?|một cuốn từ điển rất tốt|很好词典|*很好的词典|好很的词典
+?|Thầy giáo của bạn là ai?|*你的老师是谁？|你的老师是谁吗？|谁的老师是你？
+X write|Đặt câu hỏi cho phần trong ngoặc
+_他是（我们的老师）。→ 他是___？|谁
+_我在（北京大学）学习。→ 你在___学习？|哪儿;哪里
+_我觉得汉语语法（不太难）。→ 你觉得汉语语法___？|怎么样;难吗;难不难
+E Viết 4–5 câu về nơi bạn học, thầy cô, và cảm nhận về tiếng Hán.|我叫阿明，我在语言大学学习汉语。我们班的老师是林老师，他是很好的老师。我觉得汉语语法不太难，听和说也比较容易，但是读和写很难。|Mình tên A Minh, học tiếng Hán ở Đại học Ngôn ngữ. Giáo viên lớp mình là thầy Lâm, thầy là một người thầy rất tốt. Mình thấy ngữ pháp tiếng Hán không khó lắm, nghe và nói cũng khá dễ, nhưng đọc và viết rất khó.

@@ -1,0 +1,85 @@
+# 21|我们明天七点一刻出发|Ngày mai chúng ta xuất phát lúc bảy giờ mười lăm
+s: Nói giờ; thời gian biểu một ngày; 以前, 以后
+g: Đọc giờ: 点, 分, 刻, 半, 差
+g: Kể thời gian biểu một ngày
+g: Hẹn giờ và địa điểm tập trung
+V
+每|đt|mỗi (mỗi)
+早上|d|sáng sớm (tảo thượng)
+半|s|nửa, rưỡi (bán)
+起床|lh|thức dậy (khởi sàng)
+床|d|giường (sàng)
+早饭|d|bữa sáng (tảo phạn)
+午饭|d|bữa trưa (ngọ phạn)
+晚饭|d|bữa tối (vãn phạn)
+以后|d|sau khi, sau này (dĩ hậu)
+差|đ|kém, thiếu (sai)
+分|l|phút (phân)
+刻|l|khắc, 15 phút (khắc)
+上课|lh|lên lớp (thượng khóa)
+节|l|tiết (tiết)
+教室|d|phòng học (giáo thất)
+操场|d|sân vận động, sân tập (thao trường)
+锻炼|đ|rèn luyện, tập thể dục (đoàn luyện)
+洗澡|lh|tắm (tẩy táo)
+洗|đ|rửa, giặt (tẩy)
+然后|n|sau đó (nhiên hậu)
+睡觉|lh|ngủ (thụy giác)
+爬|đ|leo, trèo (bà)
+山|d|núi (sơn)
+年级|d|khối, năm học (niên cấp)
+出发|đ|xuất phát (xuất phát)
+前|d|trước (tiền)
+集合|đ|tập trung (tập hợp)
+上车|lh|lên xe (thượng xa)
+准时|t|đúng giờ (chuẩn thời)
+带|đ|mang theo (đái)
+课间|d|giờ giải lao (khóa gian)
+上班|lh|đi làm (thượng ban)
+下班|lh|tan làm (hạ ban)
+G Cách nói giờ|点 + 分 / 刻 / 半 · 差 + phút + giờ
+> 7:15 = 七点一刻; 7:30 = 七点半; 7:55 = 差五分八点. Hai giờ là <b>两点</b>, không nói 二点.
+现在七点一刻。|Bây giờ là 7 giờ 15.
+差十分八点上课。|8 giờ kém 10 vào học.
+我两点半去图书馆。|Hai rưỡi tôi đi thư viện.
+G 以前 / 以后|Thời điểm / động từ + 以前 / 以后
+> Đứng <b>sau</b> cụm từ, ngược tiếng Việt: "sau khi ăn cơm" là 吃饭以后.
+吃晚饭以后，我去操场锻炼。|Sau khi ăn tối, tôi ra sân tập thể dục.
+睡觉以前他常听音乐。|Trước khi ngủ anh ấy hay nghe nhạc.
+G Trình tự: 先…然后…|先 + động từ 1，然后 + động từ 2
+> Kể việc theo thứ tự.
+我先洗澡，然后睡觉。|Tôi tắm trước, sau đó đi ngủ.
+D Leo núi ngày mai|Thầy giáo thông báo với lớp.
+老师|明天咱们年级去爬山，不上课。|Ngày mai khối ta đi leo núi, không lên lớp.
+大卫|太好了！几点出发？|Hay quá! Mấy giờ xuất phát ạ?
+老师|早上七点一刻集合，七点半准时出发。|7 giờ 15 sáng tập trung, 7 rưỡi xuất phát đúng giờ.
+大卫|在哪儿集合？|Tập trung ở đâu ạ?
+老师|在教学楼前上车。|Lên xe trước tòa nhà giảng đường.
+大卫|中午回来吗？|Trưa có về không ạ?
+老师|不回来，要带午饭。|Không về, phải mang theo bữa trưa.
+R Một ngày của A Minh
+我每天早上六点半起床，六点五十吃早饭。|Mỗi ngày tôi dậy lúc 6 rưỡi sáng, 6 giờ 50 ăn sáng.
+吃早饭以后，我去教室上课。|Sau khi ăn sáng, tôi đến lớp học.
+我们八点上第一节课，十二点下课。|Chúng tôi 8 giờ vào tiết một, 12 giờ tan học.
+中午我在食堂吃午饭，然后回宿舍休息一会儿。|Buổi trưa tôi ăn trưa ở nhà ăn, sau đó về ký túc xá nghỉ một lát.
+下午有时候我去图书馆，有时候去操场锻炼身体。|Buổi chiều có khi tôi đến thư viện, có khi ra sân tập thể dục.
+晚上我先写练习，然后看电视。|Buổi tối tôi làm bài tập trước, sau đó xem ti vi.
+十点半洗澡，差一刻十一点睡觉。|10 rưỡi tắm, 11 giờ kém 15 đi ngủ.
+X listen|Nghe và chọn giờ đúng
+?六点半|Mấy giờ?|*6:30|6:15|6:45
+?差五分九点|Mấy giờ?|9:05|*8:55|8:05
+?两点一刻|Mấy giờ?|*2:15|2:45|1:45
+?十二点零五分|Mấy giờ?|12:50|*12:05|10:25
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Mấy giờ xuất phát?|7:15|*7:30|7:45
+?@D1|Cần mang theo gì?|*bữa trưa|từ điển|quần áo
+?@R1|A Minh ngủ lúc mấy giờ?|10:30|*10:45|11:15
+X read|Chọn câu đúng
+?|Sau khi tan học tôi về nhà.|以后下课我回家。|*下课以后我回家。|我回家以后下课。
+?|2 giờ|二点|*两点|两个点
+?|Tôi ăn cơm trước, sau đó làm bài tập.|*我先吃饭，然后写练习。|我然后写练习，先吃饭。|先我吃饭，然后写练习。
+X write|Viết giờ bằng chữ Hán
+_3:30 → ___|三点半;三点三十分;三点三十
+_10:15 → ___|十点一刻;十点十五分;十点十五
+_7:50 → ___|差十分八点;七点五十;七点五十分
+E Viết thời gian biểu một ngày của bạn (6–8 câu).|我每天早上六点起床，然后去操场锻炼。七点吃早饭，八点上课。中午十二点我在食堂吃午饭。下午两点到四点我在图书馆学习。晚上七点吃晚饭，吃饭以后写练习、看电视。十一点睡觉。|Mỗi ngày tôi dậy lúc 6 giờ sáng, sau đó ra sân tập. 7 giờ ăn sáng, 8 giờ vào học. 12 giờ trưa tôi ăn trưa ở nhà ăn. Từ 2 đến 4 giờ chiều tôi học ở thư viện. 7 giờ tối ăn tối, ăn xong làm bài tập, xem ti vi. 11 giờ đi ngủ.

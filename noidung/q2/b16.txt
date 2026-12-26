@@ -1,0 +1,80 @@
+# 16|你常去图书馆吗|Bạn có hay đến thư viện không
+s: Trạng ngữ thời gian; 还是 và 或者; tần suất
+g: Nói thói quen với 常, 有时候, 总
+g: Đặt trạng ngữ thời gian đúng chỗ
+g: Phân biệt 还是 (câu hỏi) và 或者 (câu trần thuật)
+V
+现在|d|bây giờ (hiện tại)
+跟|g|cùng, với (cân)
+一起|p|cùng nhau (nhất khởi)
+咱们|đt|chúng ta (gồm cả người nghe)
+走|đ|đi, rời đi (tẩu)
+常|p|thường, hay (thường)
+有时候|p|có lúc, có khi
+时候|d|lúc, khi (thời hậu)
+借|đ|mượn, vay; cho mượn (tá)
+上网|lh|lên mạng (thượng võng)
+查|đ|tra, kiểm tra (tra)
+资料|d|tài liệu (tư liệu)
+总|p|luôn luôn (tổng)
+安静|t|yên tĩnh (an tĩnh)
+晚上|d|buổi tối (vãn thượng)
+复习|đ|ôn tập (phục tập)
+课文|d|bài khóa (khóa văn)
+预习|đ|chuẩn bị bài trước (dự tập)
+生词|d|từ mới (sinh từ)
+或者|n|hoặc là (hoặc giả)
+练习|dđ|luyện tập; bài tập (luyện tập)
+聊天儿|lh|trò chuyện (liêu thiên)
+收发|đ|nhận và gửi (thu phát)
+电影|d|phim, điện ảnh (điện ảnh)
+电视剧|d|phim truyền hình (điện thị kịch)
+电视|d|ti vi (điện thị)
+休息|đ|nghỉ ngơi (hưu tức)
+宿舍|d|ký túc xá (túc xá)
+公园|d|công viên (công viên)
+超市|d|siêu thị (siêu thị)
+东西|d|đồ đạc, thứ (đông tây)
+G Trạng ngữ thời gian|Thời gian + chủ ngữ + động từ · Chủ ngữ + thời gian + động từ
+> Từ chỉ thời điểm luôn đứng <b>trước động từ</b>, trước hoặc sau chủ ngữ. Không đặt cuối câu như tiếng Việt.
+我晚上复习课文。|Buổi tối tôi ôn bài khóa.
+下午咱们一起去超市吧。|Chiều nay chúng ta cùng đi siêu thị nhé.
+! Sai: <s>我复习课文晚上</s>.
+G 还是 và 或者|Câu hỏi: A 还是 B？ · Câu trần thuật: A 或者 B
+> Cả hai đều dịch là "hoặc/hay". 还是 để hỏi lựa chọn, 或者 để kể các khả năng.
+你去公园还是去超市？|Bạn đi công viên hay đi siêu thị?
+晚上我看电视或者上网。|Buổi tối tôi xem ti vi hoặc lên mạng.
+G Phó từ tần suất|常 / 常常 / 总(是) / 有时候 + động từ
+> Phủ định của 常常 là <b>不常</b>, không nói 不常常.
+我常去图书馆借书。|Tôi hay đến thư viện mượn sách.
+我不常看电影。|Tôi không hay xem phim.
+G 跟…一起|A + 跟 + B + 一起 + động từ
+> "Cùng với ai làm gì", cụm 跟… đứng trước động từ.
+我跟同屋一起练习口语。|Tôi cùng bạn cùng phòng luyện nói.
+D Cùng đi thư viện|Sau giờ học.
+小雨|我现在去图书馆，你跟我一起去，好吗？|Bây giờ mình đi thư viện, bạn đi cùng mình nhé?
+阿兰|好，咱们走吧。你常去图书馆吗？|Được, chúng ta đi thôi. Bạn có hay đến thư viện không?
+小雨|常去。我常在那儿看书，有时候上网查资料。你呢？|Hay chứ. Mình thường đọc sách ở đó, có khi lên mạng tra tài liệu. Còn bạn?
+阿兰|我也常去，有时候借书，有时候写练习。|Mình cũng hay đến, có khi mượn sách, có khi làm bài tập.
+小雨|你总在图书馆学习吗？|Bạn luôn học ở thư viện à?
+阿兰|不，晚上我在宿舍学习，我的宿舍很安静。|Không, buổi tối mình học ở ký túc xá, ký túc xá của mình rất yên tĩnh.
+D Buổi tối làm gì
+大卫|晚上你做什么？|Buổi tối bạn làm gì?
+阿明|复习课文，预习生词，或者写汉字。你呢？|Ôn bài khóa, xem trước từ mới, hoặc viết chữ Hán. Còn bạn?
+大卫|我有时候看电视剧，有时候跟朋友聊天儿。|Mình có khi xem phim truyền hình, có khi trò chuyện với bạn.
+阿明|星期天你也学习吗？|Chủ nhật bạn cũng học à?
+大卫|不，星期天我休息，去公园或者去超市买东西。|Không, chủ nhật mình nghỉ, đi công viên hoặc đi siêu thị mua đồ.
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|Buổi tối A Lan học ở đâu?|thư viện|*ký túc xá|lớp học
+?@D1|Tiểu Vũ không nhắc đến việc gì?|đọc sách|tra tài liệu|*xem ti vi
+?@D2|Chủ nhật David làm gì?|*đi công viên hoặc siêu thị|ôn bài|xem phim ở rạp
+X read|Chọn 还是 hay 或者
+?|你喝茶___喝咖啡？|*还是|或者
+?|晚上我看书___上网。|还是|*或者
+?|星期六___星期天去都可以。|还是|*或者
+?|这是你的___他的？|*还是|或者
+X read|Chọn câu đúng
+?|Tối nay tôi ở nhà nghỉ ngơi.|我在家休息晚上。|*晚上我在家休息。|我休息在家晚上。
+?|Tôi không hay lên mạng.|我不常常上网。|*我不常上网。|我上网不常。
+?|Tôi đi siêu thị cùng mẹ.|我去超市跟妈妈一起。|*我跟妈妈一起去超市。|我一起跟妈妈去超市。
+E Viết 5–6 câu về buổi tối và cuối tuần của bạn (dùng 常, 有时候, 或者).|晚上我常在宿舍复习课文、预习生词，有时候上网看电影，或者跟朋友聊天儿。星期天我不学习，我跟同屋一起去公园或者去超市买东西。我觉得这样很好。|Buổi tối tôi thường ở ký túc xá ôn bài khóa, xem trước từ mới, có khi lên mạng xem phim hoặc trò chuyện với bạn bè. Chủ nhật tôi không học, tôi cùng bạn cùng phòng đi công viên hoặc đi siêu thị mua đồ. Tôi thấy như vậy rất tốt.

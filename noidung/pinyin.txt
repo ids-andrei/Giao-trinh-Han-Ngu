@@ -1,0 +1,541 @@
+# từ|pinyin từng chữ (thanh nhẹ, chữ đa âm). "r" = vần cuốn lưỡi
+爸爸|bà ba
+妈妈|mā ma
+哥哥|gē ge
+弟弟|dì di
+妹妹|mèi mei
+姐姐|jiě jie
+爷爷|yé ye
+奶奶|nǎi nai
+叔叔|shū shu
+阿姨|ā yí
+谢谢|xiè xie
+先生|xiān sheng
+小姐|xiǎo jie
+学生|xué sheng
+朋友|péng you
+名字|míng zi
+什么|shén me
+怎么|zěn me
+怎么样|zěn me yàng
+这么|zhè me
+那么|nà me
+多么|duō me
+为什么|wèi shén me
+没什么|méi shén me
+多少|duō shao
+我们|wǒ men
+你们|nǐ men
+他们|tā men
+她们|tā men
+它们|tā men
+咱们|zán men
+人们|rén men
+同学们|tóng xué men
+孩子们|hái zi men
+朋友们|péng you men
+东西|dōng xi
+衣服|yī fu
+觉得|jué de
+认识|rèn shi
+知道|zhī dào
+漂亮|piào liang
+客气|kè qi
+不客气|bú kè qi
+关系|guān xi
+没关系|méi guān xi
+对不起|duì bu qǐ
+大夫|dài fu
+身体|shēn tǐ
+馒头|mán tou
+包子|bāo zi
+饺子|jiǎo zi
+橘子|jú zi
+箱子|xiāng zi
+孩子|hái zi
+儿子|ér zi
+妻子|qī zi
+房子|fáng zi
+屋子|wū zi
+桌子|zhuō zi
+椅子|yǐ zi
+本子|běn zi
+杯子|bēi zi
+筷子|kuài zi
+盘子|pán zi
+裤子|kù zi
+裙子|qún zi
+帽子|mào zi
+鞋子|xié zi
+鼻子|bí zi
+肚子|dù zi
+嗓子|sǎng zi
+个子|gè zi
+样子|yàng zi
+句子|jù zi
+镜子|jìng zi
+梳子|shū zi
+院子|yuàn zi
+竹子|zhú zi
+叶子|yè zi
+日子|rì zi
+被子|bèi zi
+小伙子|xiǎo huǒ zi
+告诉|gào su
+喜欢|xǐ huan
+舒服|shū fu
+意思|yì si
+有意思|yǒu yì si
+没意思|méi yì si
+时候|shí hou
+有时候|yǒu shí hou
+晚上|wǎn shang
+早上|zǎo shang
+事情|shì qing
+地方|dì fang
+窗户|chuāng hu
+头发|tóu fa
+眼睛|yǎn jing
+耳朵|ěr duo
+厉害|lì hai
+消息|xiāo xi
+休息|xiū xi
+打听|dǎ ting
+打扮|dǎ ban
+打算|dǎ suàn
+收拾|shōu shi
+咳嗽|ké sou
+月亮|yuè liang
+太阳|tài yáng
+热闹|rè nao
+暖和|nuǎn huo
+凉快|liáng kuai
+便宜|pián yi
+明白|míng bai
+清楚|qīng chu
+麻烦|má fan
+辛苦|xīn kǔ
+聪明|cōng ming
+老实|lǎo shi
+商量|shāng liang
+石头|shí tou
+木头|mù tou
+骨头|gǔ tou
+馒头|mán tou
+里边|lǐ bian
+外边|wài bian
+前边|qián bian
+后边|hòu bian
+左边|zuǒ bian
+右边|yòu bian
+上边|shàng bian
+下边|xià bian
+旁边|páng biān
+东边|dōng bian
+西边|xī bian
+南边|nán bian
+北边|běi bian
+哪儿|nǎ r
+那儿|nà r
+这儿|zhè r
+一点儿|yì diǎn r
+有点儿|yǒu diǎn r
+有一点儿|yǒu yì diǎn r
+点儿|diǎn r
+一会儿|yí huì r
+一下儿|yí xià r
+面条儿|miàn tiáo r
+画儿|huà r
+聊天儿|liáo tiān r
+好玩儿|hǎo wán r
+空儿|kòng r
+没准儿|méi zhǔn r
+一块儿|yí kuài r
+好好儿|hǎo hāo r
+味儿|wèi r
+事儿|shì r
+玩儿|wán r
+头儿|tóu r
+女儿|nǚ ér
+幼儿园|yòu ér yuán
+儿童|ér tóng
+睡觉|shuì jiào
+午觉|wǔ jiào
+银行|yín háng
+行业|háng yè
+行李|xíng li
+自行车|zì xíng chē
+旅行|lǚ xíng
+不行|bù xíng
+音乐|yīn yuè
+乐器|yuè qì
+乐队|yuè duì
+快乐|kuài lè
+校长|xiào zhǎng
+班长|bān zhǎng
+长大|zhǎng dà
+成长|chéng zhǎng
+长辈|zhǎng bèi
+家长|jiā zhǎng
+爱好|ài hào
+好学|hào xué
+首都|shǒu dū
+还书|huán shū
+方便|fāng biàn
+顺便|shùn biàn
+随便|suí biàn
+大便|dà biàn
+教室|jiào shì
+教授|jiào shòu
+教学|jiào xué
+教育|jiào yù
+教师|jiào shī
+睡着|shuì zháo
+着急|zháo jí
+接着|jiē zhe
+随着|suí zhe
+沿着|yán zhe
+觉着|jué zhe
+干净|gān jìng
+干燥|gān zào
+饼干|bǐng gān
+干杯|gān bēi
+干什么|gàn shén me
+干脆|gān cuì
+重新|chóng xīn
+重要|zhòng yào
+重庆|chóng qìng
+理发|lǐ fà
+发廊|fà láng
+头疼|tóu téng
+空儿|kòng r
+空调|kōng tiáo
+调查|diào chá
+调整|tiáo zhěng
+协调|xié tiáo
+调离|diào lí
+声调|shēng diào
+色调|sè diào
+音调|yīn diào
+出差|chū chāi
+差不多|chà bu duō
+差错|chā cuò
+差别|chā bié
+时差|shí chā
+因为|yīn wèi
+为了|wèi le
+认为|rèn wéi
+以为|yǐ wéi
+成为|chéng wéi
+作为|zuò wéi
+行为|xíng wéi
+为难|wéi nán
+数字|shù zì
+数学|shù xué
+多数|duō shù
+少数|shǎo shù
+大多数|dà duō shù
+无数|wú shù
+人数|rén shù
+倒霉|dǎo méi
+摔倒|shuāi dǎo
+撞倒|zhuàng dǎo
+晕倒|yūn dǎo
+背包|bēi bāo
+照相|zhào xiàng
+照相机|zhào xiàng jī
+相声|xiàng sheng
+相貌|xiàng mào
+相信|xiāng xìn
+真相|zhēn xiàng
+当做|dàng zuò
+上当|shàng dàng
+适当|shì dàng
+结果|jié guǒ
+结实|jiē shi
+角色|jué sè
+主角|zhǔ jué
+血|xiě
+高血压|gāo xuè yā
+供应|gōng yìng
+适应|shì yìng
+答应|dā ying
+反应|fǎn yìng
+应该|yīng gāi
+一切|yí qiè
+亲切|qīn qiè
+切|qiē
+曾经|céng jīng
+记者|jì zhě
+假期|jià qī
+放假|fàng jià
+请假|qǐng jià
+寒假|hán jià
+暑假|shǔ jià
+散步|sàn bù
+尽管|jǐn guǎn
+尽量|jǐn liàng
+尽情|jìn qíng
+待会儿|dāi huì r
+转椅|zhuàn yǐ
+自转|zì zhuàn
+团团转|tuán tuán zhuàn
+转身|zhuǎn shēn
+目的|mù dì
+的确|dí què
+别的|bié de
+有的|yǒu de
+地铁|dì tiě
+地址|dì zhǐ
+地图|dì tú
+目的地|mù dì dì
+得到|dé dào
+获得|huò dé
+取得|qǔ dé
+赢得|yíng dé
+难得|nán dé
+值得|zhí de
+记得|jì de
+舍不得|shě bu de
+觉得|jué de
+显得|xiǎn de
+使得|shǐ de
+懂得|dǒng de
+不得不|bù dé bù
+不得了|bù dé liǎo
+了不起|liǎo bu qǐ
+受不了|shòu bu liǎo
+忘不了|wàng bu liǎo
+来不了|lái bu liǎo
+去不了|qù bu liǎo
+免不了|miǎn bu liǎo
+了解|liǎo jiě
+极了|jí le
+对了|duì le
+好了|hǎo le
+只好|zhǐ hǎo
+只有|zhǐ yǒu
+只要|zhǐ yào
+只是|zhǐ shì
+只能|zhǐ néng
+只见|zhǐ jiàn
+只想|zhǐ xiǎng
+不只|bù zhǐ
+过去|guò qù
+过来|guò lái
+路过|lù guò
+经过|jīng guò
+难过|nán guò
+通过|tōng guò
+超过|chāo guò
+过年|guò nián
+过节|guò jié
+过生日|guò shēng rì
+不过|bú guò
+没有|méi yǒu
+这个|zhè ge
+那个|nà ge
+哪个|nǎ ge
+几个|jǐ ge
+每个|měi ge
+整个|zhěng ge
+自己|zì jǐ
+回来|huí lái
+出来|chū lái
+起来|qǐ lái
+下来|xià lái
+上来|shàng lái
+进来|jìn lái
+看看|kàn kan
+试试|shì shi
+想想|xiǎng xiang
+听听|tīng ting
+说说|shuō shuo
+尝尝|cháng chang
+问问|wèn wen
+等等|děng deng
+数数|shǔ shu
+聊聊|liáo liao
+走走|zǒu zou
+坐坐|zuò zuo
+谈谈|tán tan
+找找|zhǎo zhao
+练练|liàn lian
+玩儿玩儿|wán r wan r
+星期天|xīng qī tiān
+马马虎虎|mǎ mǎ hū hū
+卡片|kǎ piàn
+照片|zhào piàn
+唱片|chàng piàn
+丈夫|zhàng fu
+功夫|gōng fu
+工夫|gōng fu
+师傅|shī fu
+姑娘|gū niang
+新娘|xīn niáng
+太太|tài tai
+老婆|lǎo po
+傻瓜|shǎ guā
+家伙|jiā huo
+运气|yùn qi
+脾气|pí qi
+故事|gù shi
+本事|běn shi
+钥匙|yào shi
+护士|hù shi
+点心|diǎn xin
+糊涂|hú tu
+葡萄|pú tao
+西瓜|xī guā
+苹果|píng guǒ
+豆腐|dòu fu
+亲戚|qīn qi
+客人|kè rén
+爱人|ài ren
+别人|bié ren
+夫人|fū ren
+大人|dà ren
+丈人|zhàng ren
+生日|shēng rì
+生意|shēng yi
+主意|zhǔ yi
+注意|zhù yì
+道理|dào li
+力气|lì qi
+天气|tiān qì
+福气|fú qi
+招呼|zhāo hu
+打招呼|dǎ zhāo hu
+佩服|pèi fú
+委屈|wěi qu
+耽误|dān wu
+关上|guān shang
+穿上|chuān shang
+考上|kǎo shang
+爱上|ài shang
+墙上|qiáng shang
+桌子上|zhuō zi shang
+身上|shēn shang
+路上|lù shang
+地上|dì shang
+脸上|liǎn shang
+天上|tiān shàng
+世上|shì shàng
+心上|xīn shang
+门上|mén shang
+树上|shù shang
+车上|chē shang
+书上|shū shang
+家里|jiā li
+心里|xīn li
+手里|shǒu li
+学校里|xué xiào li
+屋里|wū li
+城里|chéng li
+这里|zhè lǐ
+那里|nà lǐ
+哪里|nǎ lǐ
+怎么了|zěn me le
+差点儿|chà diǎn r
+早点儿|zǎo diǎn r
+慢点儿|màn diǎn r
+快点儿|kuài diǎn r
+冲动|chōng dòng
+处理|chǔ lǐ
+相处|xiāng chǔ
+独处|dú chǔ
+好处|hǎo chù
+坏处|huài chù
+到处|dào chù
+处处|chù chù
+到底|dào dǐ
+弹钢琴|tán gāng qín
+答案|dá àn
+回答|huí dá
+答|dá
+沉闷|chén mèn
+系安全带|jì ān quán dài
+高兴|gāo xìng
+兴趣|xìng qù
+感兴趣|gǎn xìng qù
+兴奋|xīng fèn
+兴旺|xīng wàng
+兴高采烈|xìng gāo cǎi liè
+兴致勃勃|xìng zhì bó bó
+会议|huì yì
+会计|kuài jì
+宿舍|sù shè
+担心|dān xīn
+大概|dà gài
+模样|mú yàng
+模糊|mó hu
+落|luò
+丢三落四|diū sān là sì
+涨价|zhǎng jià
+曲子|qǔ zi
+协奏曲|xié zòu qǔ
+歌曲|gē qǔ
+流行歌曲|liú xíng gē qǔ
+泡|pào
+稍微|shāo wēi
+还是|hái shi
+但是|dàn shì
+可是|kě shì
+要是|yào shi
+就是|jiù shì
+总是|zǒng shì
+正是|zhèng shì
+不一定|bù yí dìng
+不好意思|bù hǎo yì si
+数一数|shǔ yi shǔ
+星期三|xīng qī sān
+星期四|xīng qī sì
+星期五|xīng qī wǔ
+星期六|xīng qī liù
+星期日|xīng qī rì
+星期几|xīng qī jǐ
+找着|zhǎo zháo
+睡着|shuì zháo
+客人们|kè rén men
+老人们|lǎo rén men
+系上|jì shàng
+真正|zhēn zhèng
+真的|zhēn de
+真是|zhēn shì
+种树|zhòng shù
+种花|zhòng huā
+怪不得|guài bu de
+一边|yì biān
+说法|shuō fǎ
+看法|kàn fǎ
+想法|xiǎng fǎ
+这样|zhè yàng
+那样|nà yàng
+学院|xué yuàn
+日记|rì jì
+欧洲|ōu zhōu
+活儿|huó r
+草地|cǎo dì
+过路|guò lù
+过铁道|guò tiě dào
+过河|guò hé
+过马路|guò mǎ lù
+过生日|guò shēng rì
+过年|guò nián
+急诊室|jí zhěn shì
+不得了|bù dé liǎo
+女孩儿|nǚ hái r
+男孩儿|nán hái r
+一个劲儿|yí gè jìn r
+工人|gōng rén
+男生|nán shēng
+老老实实|lǎo lǎo shí shí
+真话|zhēn huà
+高考|gāo kǎo
+喊声|hǎn shēng
+母子|mǔ zǐ
+喉咙|hóu long
+教务|jiào wù
+长裙|cháng qún
+流过|liú guò
+怎么过|zěn me guò

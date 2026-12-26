@@ -1,0 +1,83 @@
+# 30|我来了两个多月了|Tôi đến đây hơn hai tháng rồi
+s: Bổ ngữ thời lượng; số ước lượng; động từ ly hợp
+g: Nói làm việc gì trong bao lâu
+g: Phân biệt một 了 và hai 了
+g: Dùng số ước lượng với 多, 左右, 两三
+V
+生活|dđ|cuộc sống; sinh sống (sinh hoạt)
+差不多|p|gần như, xấp xỉ
+习惯|dđ|thói quen; quen (tập quán)
+气候|d|khí hậu (khí hậu)
+干燥|t|khô (can táo)
+干净|t|sạch sẽ (can tịnh)
+菜|d|món ăn, rau (thái)
+油腻|t|nhiều dầu mỡ (du nị)
+牛奶|d|sữa bò (ngưu nãi)
+不过|n|nhưng, có điều (bất quá)
+点心|d|điểm tâm, bánh ngọt (điểm tâm)
+从来|p|từ trước đến nay (tòng lai)
+午觉|d|giấc ngủ trưa (ngọ giác)
+散步|lh|đi dạo (tản bộ)
+功课|d|bài vở (công khóa)
+记|đ|nhớ, ghi (ký)
+一般|t|thông thường (nhất ban)
+感谢|đ|cảm ơn (cảm tạ)
+父母|d|bố mẹ (phụ mẫu)
+机会|d|cơ hội (cơ hội)
+原来|t|ban đầu, vốn (nguyên lai)
+延长|đ|kéo dài (diên trường)
+练|đ|luyện (luyện)
+气功|d|khí công (khí công)
+不一定|p|không chắc, chưa hẳn
+钟头|d|tiếng đồng hồ (chung đầu)
+效果|d|hiệu quả (hiệu quả)
+挺|p|khá, rất (đĩnh)
+好处|d|điểm lợi (hảo xứ)
+坏处|d|điểm hại (hoại xứ)
+高血压|d|cao huyết áp (cao huyết áp)
+失眠|đ|mất ngủ (thất miên)
+G Bổ ngữ thời lượng|Động từ + (了) + khoảng thời gian (+ 的 + tân ngữ)
+> Khoảng thời gian đứng <b>sau</b> động từ. Có tân ngữ: 学了两年(的)汉语, hoặc lặp động từ: 学汉语学了两年. Tân ngữ là đại từ thì đứng trước: 等了他半天.
+我每天学习八个小时。|Mỗi ngày tôi học 8 tiếng.
+昨天我看了一个小时的电视。|Hôm qua tôi xem ti vi một tiếng.
+他学汉语学了两年。|Anh ấy học tiếng Hán được hai năm (đã xong).
+G Hai 了: việc vẫn tiếp tục|Động từ + 了 + thời lượng + (tân ngữ) + 了
+> Thêm 了 ở cuối câu: tính đến nay đã … và thường còn tiếp tục.
+我来中国两个多月了。|Tôi đến Trung Quốc hơn hai tháng rồi.
+她学了三年汉语了。|Cô ấy học tiếng Hán được ba năm rồi (vẫn đang học).
+G Động từ ly hợp|睡觉, 游泳, 见面, 跳舞, 散步…
+> Bản thân đã gồm động từ + tân ngữ nên thời lượng chen vào giữa: 睡了八个小时觉, 游了一个钟头泳. Không có tân ngữ theo sau: 跟他见面, không nói <s>见面他</s>.
+昨天晚上我只睡了五个小时觉。|Tối qua tôi chỉ ngủ được 5 tiếng.
+我每天散半个小时步。|Mỗi ngày tôi đi dạo nửa tiếng.
+G Số ước lượng|两三个 · 十多个 · 三十左右
+> Hai số liền nhau: 两三天; 多 sau số tròn: 二十多天; 多 sau số lẻ + lượng từ: 两个多月.
+我每天写五六十个汉字。|Mỗi ngày tôi viết năm sáu mươi chữ Hán.
+D Quen với cuộc sống ở đây chưa
+关经理|阿明，你来中国多长时间了？|A Minh, cháu đến Trung Quốc bao lâu rồi?
+阿明|来了两个多月了。|Hơn hai tháng rồi ạ.
+关经理|对这儿的生活习惯了吗？|Quen cuộc sống ở đây chưa?
+阿明|差不多习惯了。不过气候太干燥，菜也有点儿油腻。|Gần quen rồi ạ. Có điều khí hậu khô quá, món ăn cũng hơi nhiều dầu mỡ.
+关经理|中午你睡午觉吗？|Buổi trưa cháu có ngủ trưa không?
+阿明|从来不睡，中午我常散一会儿步。|Cháu không bao giờ ngủ, buổi trưa cháu hay đi dạo một lát.
+关经理|每天学习几个小时？|Mỗi ngày học mấy tiếng?
+阿明|上午上四个小时课，晚上还要做两三个钟头的功课。|Buổi sáng lên lớp 4 tiếng, buổi tối còn làm bài hai ba tiếng nữa ạ.
+R Luyện khí công
+王老师练气功练了二十多年了。|Thầy Vương luyện khí công hơn hai mươi năm rồi.
+以前他身体不好，有高血压，晚上还常常失眠。|Trước đây thầy sức khỏe kém, bị cao huyết áp, buổi tối còn hay mất ngủ.
+朋友让他练练气功，说对身体很有好处。|Bạn bè khuyên thầy luyện khí công, nói rất có lợi cho sức khỏe.
+他每天早上练一个小时，练了半年，效果挺好。|Mỗi sáng thầy luyện một tiếng, luyện được nửa năm, hiệu quả khá tốt.
+现在他晚上睡得很好，身体也比较健康。|Bây giờ buổi tối thầy ngủ rất ngon, người cũng khá khỏe mạnh.
+他说，坚持最重要，练几天就停，不一定有效果。|Thầy nói kiên trì là quan trọng nhất, luyện vài ngày rồi nghỉ thì chưa chắc có hiệu quả.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|A Minh đến Trung Quốc bao lâu rồi?|hai tuần|*hơn hai tháng|hơn hai năm
+?@D1|Điều gì A Minh chưa quen?|giờ học|*khí hậu khô và món ăn dầu mỡ|ngủ trưa
+?@R1|Thầy Vương luyện khí công được bao lâu?|nửa năm|hai năm|*hơn hai mươi năm
+X read|Chọn câu đúng
+?|Tôi học tiếng Hán được một năm rồi (vẫn học).|我学汉语一年。|*我学了一年汉语了。|我一年学了汉语。
+?|Tối qua tôi ngủ 8 tiếng.|昨晚我睡觉了八个小时觉。|*昨晚我睡了八个小时觉。|昨晚我八个小时睡了觉。
+?|Tôi đợi anh ấy nửa tiếng.|我等了半个小时他。|*我等了他半个小时。|我半个小时等了他。
+?|hơn hai tháng|两多个月|*两个多月|两个月多
+X write|Trả lời theo gợi ý
+_你每天睡几个小时觉？ (7 tiếng) → 我每天睡___觉。|七个小时;七个钟头
+_你看了多长时间电视？ (nửa tiếng) → 我看了___。|半个小时电视;半个小时的电视;半个小时;半个钟头
+E Viết 6–7 câu về việc học tiếng Hán của bạn: học bao lâu rồi, mỗi ngày học mấy tiếng.|我学汉语学了半年多了。我每天学习两三个小时，先听一个小时录音，然后写汉字、做练习。开始的时候我觉得发音很难，现在差不多习惯了。我每天晚上都坚持练习，效果挺好。我打算明年去中国，在那儿生活一两年。|Tôi học tiếng Hán được hơn nửa năm rồi. Mỗi ngày tôi học hai ba tiếng, trước tiên nghe ghi âm một tiếng, sau đó viết chữ Hán, làm bài tập. Lúc đầu tôi thấy phát âm rất khó, bây giờ gần quen rồi. Tối nào tôi cũng kiên trì luyện, hiệu quả khá tốt. Tôi định năm sau đi Trung Quốc, sống ở đó một hai năm.

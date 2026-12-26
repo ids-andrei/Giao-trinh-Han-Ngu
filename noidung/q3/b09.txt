@@ -1,0 +1,80 @@
+# 9|钥匙忘拔下来了|Quên rút chìa khóa ra rồi
+s: Bổ ngữ xu hướng kép: động từ + 上/下/进/出/回/过/起 + 来/去
+g: Tả hướng chuyển động đầy đủ
+g: Đặt tân ngữ đúng chỗ trong bổ ngữ xu hướng kép
+V
+累|t|mệt (luy)
+困|t|buồn ngủ (khốn)
+进去|đ|đi vào (tiến khứ)
+下来|đ|xuống (hạ lai)
+起来|đ|đứng dậy, lên (khởi lai)
+各种各样|tn|đủ các loại
+各|đt|các, mỗi (các)
+兴奋|t|phấn khích (hưng phấn)
+书架|d|giá sách (thư giá)
+抽|đ|rút, lấy ra (trừu)
+选|đ|chọn (tuyển)
+小说|d|tiểu thuyết (tiểu thuyết)
+这里|đt|ở đây
+那里|đt|ở kia
+根据|g|căn cứ, dựa theo (căn cứ)
+拍|đ|quay phim, chụp; vỗ (phách)
+盒|l|hộp (hạp)
+学期|d|học kỳ (học kỳ)
+纸|d|giấy (chỉ)
+电梯|d|thang máy (điện thê)
+维修|đ|bảo trì, sửa chữa (duy tu)
+修|đ|sửa (tu)
+楼梯|d|cầu thang (lâu thê)
+只好|p|đành phải (chỉ hảo)
+提|đ|xách (đề)
+步|d|bước (bộ)
+钥匙|d|chìa khóa (thược thi)
+却|p|lại, nhưng (khước)
+忽然|p|bỗng nhiên (hốt nhiên)
+插|đ|cắm (sáp)
+拔|đ|nhổ, rút (bạt)
+哭笑不得|tn|dở khóc dở cười|kū xiào bù dé
+G Bổ ngữ xu hướng kép|Động từ + 上来 / 上去 / 下来 / 下去 / 进来 / 进去 / 出来 / 出去 / 回来 / 回去 / 过来 / 过去 / 起来
+> Từ thứ nhất chỉ hướng, 来/去 chỉ lại gần hay rời xa người nói.
+他从书架上抽出来一本小说。|Anh ấy rút từ giá sách ra một cuốn tiểu thuyết.
+她站起来，走出去了。|Cô ấy đứng dậy, đi ra ngoài.
+G Vị trí của tân ngữ|Nơi chốn: 走 + 进 + 教室 + 来 · Vật: 拿出来 + 一本书 / 拿出一本书来
+> Tân ngữ nơi chốn <b>bắt buộc</b> đứng trước 来/去.
+同学们都跑上楼去了。|Các bạn đều chạy lên lầu rồi.
+他买回来很多东西。|Anh ấy mua về rất nhiều đồ.
+! Sai: <s>他走进来教室</s>. Đúng: 他走进教室来.
+G 却|Chủ ngữ + 却 + động từ
+> 却 là phó từ, đứng <b>sau chủ ngữ</b>, nêu ý trái với dự đoán.
+大家都笑了，他却哭了。|Mọi người đều cười, anh ấy lại khóc.
+D Mua sách
+阿兰|这个书店真大，有各种各样的书。|Hiệu sách này to thật, có đủ các loại sách.
+小雨|咱们先上二楼去吧，小说都在那里。|Chúng mình lên tầng 2 trước đi, tiểu thuyết đều ở đó.
+阿兰|好。……书架上那本红色的，你帮我拿下来，好吗？|Được. … Quyển màu đỏ trên giá, bạn lấy xuống giúp mình nhé?
+小雨|给你。这本小说很有名，有一个电影就是根据它拍的。|Đây. Cuốn tiểu thuyết này rất nổi tiếng, có một bộ phim quay dựa theo nó đấy.
+阿兰|那我买回去看看。你选好了吗？|Thế mình mua về đọc xem. Bạn chọn xong chưa?
+小雨|选好了，我挑出来三本。走吧，咱们下楼去交钱。|Chọn xong rồi, mình chọn ra ba quyển. Đi thôi, chúng mình xuống lầu trả tiền.
+R Chìa khóa ở đâu
+那天晚上，小龙和大卫买了很多东西回来，又累又困。|Tối hôm đó, Tiểu Long và David mua nhiều đồ về, vừa mệt vừa buồn ngủ.
+走到楼门口，他们看见一张纸，上边写着：“电梯维修，请走楼梯。”|Đi đến cửa tòa nhà, họ thấy một tờ giấy viết: "Thang máy bảo trì, xin đi cầu thang."
+他们住在十八层，只好提着东西一步一步地爬上去。|Họ ở tầng 18, đành phải xách đồ leo lên từng bước một.
+爬到十八层，小龙忽然喊起来：“糟糕，我的钥匙忘拔下来了，还插在自行车上呢！”|Leo đến tầng 18, Tiểu Long bỗng kêu lên: "Hỏng rồi, chìa khóa của mình quên rút ra, vẫn cắm ở xe đạp!"
+大卫一听，坐在地上，真是哭笑不得。|David nghe xong ngồi phịch xuống đất, đúng là dở khóc dở cười.
+这时候，一个邻居从电梯里走出来，对他们说：“电梯已经修好了。”|Lúc đó, một người hàng xóm từ thang máy bước ra, nói với họ: "Thang máy sửa xong rồi."
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Tiểu thuyết ở tầng mấy?|tầng 1|*tầng 2|tầng 3
+?@R1|Vì sao họ phải đi cầu thang?|mất điện|*thang máy đang bảo trì|muốn tập thể dục
+?@R1|Chìa khóa ở đâu?|trong túi|ở cửa phòng|*cắm ở xe đạp
+X read|Chọn bổ ngữ xu hướng đúng
+?|(Người nói ở dưới) 他从楼上走___了。|*下来|上去|出去
+?|请大家站___。|*起来|下来|回来
+?|(Người nói ở ngoài) 他走___教室___了。|*进 / 去|去 / 进|来 / 进
+?|他从包里拿___一张照片。|*出来|进去|过去
+X read|Chọn câu đúng
+?|Anh ấy chạy lên lầu rồi.|他跑上去楼了。|*他跑上楼去了。|他上跑楼去了。
+?|Mọi người đều đến, anh ấy lại không đến.|大家都来了，却他没来。|*大家都来了，他却没来。|却大家都来了，他没来。
+X write|Điền từ
+_电梯坏了，我们___走楼梯。(đành phải)|只好
+_天忽然下___雨来了。|起
+_他从外边买___很多水果。(mua về)|回来
+E Kể lại câu chuyện trong bài đọc hoặc một chuyện dở khóc dở cười của bạn (6–7 câu).|有一天我下班回家，电梯坏了，我只好走楼梯。我住在十层，爬上去的时候又累又热。到了门口，我发现钥匙不在包里，想起来是放在办公室了。我只好又走下楼去，回公司去拿钥匙。等我回来的时候，电梯却修好了。真是哭笑不得！|Một hôm tôi đi làm về, thang máy hỏng, tôi đành đi cầu thang. Tôi ở tầng 10, leo lên vừa mệt vừa nóng. Đến cửa, tôi phát hiện chìa khóa không ở trong túi, nhớ ra là để ở văn phòng. Tôi đành đi xuống lầu, về công ty lấy chìa khóa. Lúc tôi quay lại thì thang máy lại sửa xong rồi. Thật dở khóc dở cười!

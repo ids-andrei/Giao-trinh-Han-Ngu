@@ -1,0 +1,78 @@
+# 1|离家的时候|Khi rời xa nhà
+s: 终于, 一下子, 一切, 如果…就…, 果然, 对于
+g: Kể tâm trạng khi xa nhà
+g: Dùng 果然, 终于 để kể chuyện có diễn biến
+V
+愿望|d|nguyện vọng (nguyện vọng)
+终于|p|cuối cùng (chung ư)
+实现|đ|thực hiện (thực hiện)
+联系|dđ|liên hệ (liên hệ)
+瞒|đ|giấu (man)
+独生女|d|con gái một (độc sinh nữ)
+因此|n|vì thế (nhân thử)
+果然|p|quả nhiên (quả nhiên)
+实话|d|lời nói thật (thực thoại)
+对于|g|đối với (đối ư)
+古老|t|cổ xưa (cổ lão)
+独立|đ|độc lập (độc lập)
+自在|t|tự do thoải mái (tự tại)
+考虑|đ|suy nghĩ, cân nhắc (khảo lự)
+今后|d|từ nay về sau (kim hậu)
+改变|dđ|thay đổi (cải biến)
+想法|d|suy nghĩ (tưởng pháp)
+临|g|sắp, ngay trước khi (lâm)
+离别|đ|ly biệt (ly biệt)
+挥|đ|vẫy (huy)
+眼泪|d|nước mắt (nhãn lệ)
+恋恋不舍|tn|lưu luyến không rời|liàn liàn bù shě
+嘱咐|đ|dặn dò (chúc phó)|zhǔ fu
+放心|lh|yên tâm (phóng tâm)
+表达|đ|diễn đạt (biểu đạt)
+想念|đ|nhớ nhung (tưởng niệm)
+鼓励|đ|khích lệ (cổ lệ)
+孤独|t|cô độc (cô độc)
+后悔|đ|hối hận (hậu hối)
+G 终于 và 果然|终于: cuối cùng cũng đạt được · 果然: đúng như dự đoán
+> 终于 dùng cho kết quả đã mong đợi hoặc cố gắng lâu. 果然 xác nhận điều đã đoán trước.
+我的愿望终于实现了。|Nguyện vọng của tôi cuối cùng đã thực hiện được.
+听说这儿的风景很美，来了一看，果然不错。|Nghe nói phong cảnh ở đây đẹp, đến xem quả nhiên không tồi.
+G 对于|对于 + danh từ / cụm từ，…
+> "Đối với …", nêu đối tượng của nhận xét, đứng trước hoặc sau chủ ngữ. 对于 đều thay được bằng 对, ngược lại không luôn đúng: 对他很好 không dùng 对于.
+对于这件事，我要好好儿考虑考虑。|Đối với việc này, tôi phải suy nghĩ kỹ.
+G 一下子|一下子 + động từ
+> "Trong chốc lát, bỗng chốc".
+听到这个消息，她一下子哭了。|Nghe tin này, cô ấy bỗng chốc òa khóc.
+G 如果…就…|如果 + giả thiết，(chủ ngữ) + 就 + kết quả
+> Giống 要是…就…, trang trọng hơn.
+如果有问题，就给我打电话。|Nếu có vấn đề thì gọi cho tôi.
+R Khi rời xa nhà
+我从小就有一个愿望，去看看那个古老的国家，学习那儿的语言和文化。|Từ nhỏ tôi đã có một nguyện vọng: đến thăm đất nước cổ xưa ấy, học ngôn ngữ và văn hóa ở đó.
+今年秋天，这个愿望终于实现了。|Mùa thu năm nay, nguyện vọng ấy cuối cùng đã thành hiện thực.
+可是，我一直不敢把这个消息告诉父母。|Nhưng tôi mãi không dám báo tin này cho bố mẹ.
+我是独生女，他们一定舍不得我离开，因此我瞒了他们半个多月。|Tôi là con gái một, họ nhất định không nỡ xa tôi, vì thế tôi giấu họ hơn nửa tháng.
+后来，我只好说了实话。母亲听了，果然一下子就哭了。|Về sau tôi đành nói thật. Mẹ nghe xong, quả nhiên bật khóc ngay.
+父亲考虑了很久，说：“孩子大了，应该学会独立。你去吧，我们支持你。”|Bố suy nghĩ rất lâu rồi nói: "Con lớn rồi, nên học cách tự lập. Con đi đi, bố mẹ ủng hộ."
+临走那天，母亲一直嘱咐我要注意身体，好好儿吃饭，有事就给家里打电话。|Hôm sắp đi, mẹ cứ dặn tôi phải giữ gìn sức khỏe, ăn uống tử tế, có việc thì gọi về nhà.
+飞机要起飞了，我恋恋不舍地向他们挥手，看见父亲也流下了眼泪。|Máy bay sắp cất cánh, tôi lưu luyến vẫy tay với họ, thấy bố cũng rơi nước mắt.
+以前我常常觉得父母管我太多，现在我的想法改变了。|Trước đây tôi hay thấy bố mẹ quản mình quá nhiều, bây giờ suy nghĩ của tôi đã thay đổi.
+对于我来说，家永远是最温暖的地方。|Đối với tôi, nhà mãi mãi là nơi ấm áp nhất.
+D Gọi điện về nhà
+母亲|孩子，你在那儿生活习惯吗？|Con ơi, con sống ở đó có quen không?
+女儿|习惯了。刚来的时候觉得很孤独，现在认识了很多朋友。|Quen rồi ạ. Lúc mới đến con thấy rất cô đơn, giờ quen nhiều bạn rồi.
+母亲|那我就放心了。你后悔离开家吗？|Thế thì mẹ yên tâm rồi. Con có hối hận khi xa nhà không?
+女儿|不后悔。同学和老师都鼓励我，我学得很高兴。就是非常想念你们。|Không ạ. Bạn bè và thầy cô đều khích lệ con, con học rất vui. Chỉ là con nhớ bố mẹ lắm.
+X listen|Nghe bài đọc và hội thoại, chọn đáp án
+?@R1|Vì sao cô gái giấu bố mẹ?|sợ bị mắng vì học kém|*là con một, sợ bố mẹ không nỡ xa|chưa có tiền
+?@R1|Bố nói gì khi biết chuyện?|không cho đi|*ủng hộ, vì con cần học cách tự lập|bảo sang năm hãy đi
+?@R1|Trước khi đi, mẹ dặn gì?|*giữ sức khỏe, ăn uống tử tế|mua quà về|viết thư hằng ngày
+?@D1|Lúc mới đến cô gái cảm thấy thế nào?|vui vẻ|*cô đơn|hối hận
+X read|Chọn từ thích hợp
+?|他说今天会下雨，下午___下雨了。|终于|*果然|对于
+?|我找了三个月，___找到工作了。|*终于|果然|一下子
+?|___中国历史，他了解得很多。|*对于|如果|因此
+?|听了这句话，她的脸___红了。|对于|*一下子|如果
+X write|Hoàn thành câu theo nghĩa
+_天气预报说有雪，今天___下雪了。(quả nhiên)|果然
+_如果你想家，___给家里打个电话吧。|就
+_经过努力，他___实现了自己的愿望。(cuối cùng)|终于
+E Kể lần đầu bạn rời xa nhà (8–10 câu, dùng 终于, 果然, 如果…就…, 对于).|我第一次离开家是去河内上大学。考上大学是我从小的愿望，愿望终于实现了，我非常高兴。可是临走的时候，母亲哭了，我的眼泪也一下子流下来了。父亲嘱咐我：“如果有困难，就给家里打电话。”刚到河内的时候，我果然觉得很孤独，每天都想念父母。后来我认识了很多同学，慢慢习惯了大学生活，也学会了独立。对于我来说，那次离别让我长大了。|Lần đầu tôi rời nhà là khi ra Hà Nội học đại học. Đỗ đại học là nguyện vọng từ nhỏ của tôi, cuối cùng đã thực hiện được, tôi rất vui. Nhưng lúc sắp đi, mẹ khóc, nước mắt tôi cũng bỗng trào ra. Bố dặn: "Nếu có khó khăn thì gọi về nhà." Lúc mới đến Hà Nội, quả nhiên tôi thấy rất cô đơn, ngày nào cũng nhớ bố mẹ. Về sau tôi quen nhiều bạn, dần quen với đời sống đại học, cũng học được cách tự lập. Đối với tôi, lần chia xa ấy đã làm tôi trưởng thành.

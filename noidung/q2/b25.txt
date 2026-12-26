@@ -1,0 +1,76 @@
+# 25|她学得很好|Cô ấy học rất giỏi
+s: Bổ ngữ trạng thái với 得
+g: Nhận xét cách làm, mức độ với 得
+g: Đáp lại lời khen khiêm tốn
+V
+电视台|d|đài truyền hình (điện thị đài)
+表演|đ|biểu diễn (biểu diễn)
+节目|d|tiết mục, chương trình (tiết mục)
+愿意|nn|bằng lòng, muốn (nguyện ý)
+为什么|đt|tại sao
+得|tr|(trợ từ nối bổ ngữ trạng thái)|de
+不错|t|khá tốt, không tồi (bất thác)
+错|t|sai (thác)
+进步|dđ|tiến bộ (tiến bộ)
+水平|d|trình độ (thủy bình)
+提高|đ|nâng cao (đề cao)
+快|t|nhanh (khoái)
+哪里|đt|đâu có (đáp lời khen)
+准|t|chuẩn (chuẩn)
+流利|t|lưu loát (lưu lợi)
+努力|t|nỗ lực, chăm chỉ (nỗ lực)
+认真|t|nghiêm túc, chăm chú (nhận chân)
+为|g|vì, cho (vị)|wèi
+这么|đt|thế này, như vậy
+那么|đt|thế kia, như thế
+早|t|sớm (tảo)
+晚|t|muộn (vãn)
+运动|dđ|vận động, thể thao (vận động)
+跑步|lh|chạy bộ (bào bộ)
+跑|đ|chạy (bào)
+篮球|d|bóng rổ (lam cầu)
+刚才|d|vừa nãy (cương tài)
+坚持|đ|kiên trì (kiên trì)
+因为|n|bởi vì (nhân vị)
+G Bổ ngữ trạng thái|Động từ + 得 + (很) + tính từ
+> Nhận xét hành động đã hoặc thường xảy ra diễn ra thế nào. Phủ định đặt ở bổ ngữ: 说得<b>不</b>好. Câu hỏi chính phản: 说得好不好？
+她说得很流利。|Cô ấy nói rất lưu loát.
+我跑得不快。|Tôi chạy không nhanh.
+他起得早不早？|Anh ấy dậy có sớm không?
+G Khi động từ có tân ngữ|(Động từ) + tân ngữ + động từ + 得 + bổ ngữ
+> Phải lặp lại động từ, hoặc đưa tân ngữ lên trước. Không đặt tân ngữ ngay trước 得.
+她说汉语说得很好。|Cô ấy nói tiếng Hán rất giỏi.
+他汉字写得很好看。|Anh ấy viết chữ Hán rất đẹp.
+! Sai: <s>她说汉语得很好</s>.
+G Đáp lại lời khen|哪里，哪里 / 还差得远呢
+> Người Trung Quốc thường khiêm tốn khi được khen. Nói 谢谢 cũng được.
+哪里，我说得不太好。|Đâu có, tôi nói không giỏi lắm.
+我的水平还差得远呢。|Trình độ của tôi còn kém xa.
+D Lên truyền hình
+林老师|阿兰，电视台想请留学生表演一个汉语节目，你愿意去吗？|A Lan, đài truyền hình muốn mời lưu học sinh biểu diễn một tiết mục tiếng Hán, em có muốn đi không?
+阿兰|老师，我不想去。|Thưa cô, em không muốn đi ạ.
+林老师|为什么？|Vì sao?
+阿兰|我汉语说得不好，也不会表演。|Em nói tiếng Hán không giỏi, cũng không biết biểu diễn.
+林老师|你学得很不错，进步很快。大家都说你发音很准，说得也很流利。|Em học khá lắm, tiến bộ rất nhanh. Mọi người đều nói em phát âm rất chuẩn, nói cũng rất lưu loát.
+阿兰|哪里，我还差得远呢。大卫说得比较好，您让他去吧。|Đâu có ạ, em còn kém xa. David nói khá tốt, cô bảo bạn ấy đi đi ạ.
+D Dậy sớm tập thể dục
+小龙|你每天都起得这么早吗？|Ngày nào bạn cũng dậy sớm thế này à?
+阿明|对，我每天早上都来操场跑步。|Đúng, sáng nào mình cũng ra sân chạy bộ.
+小龙|你跑得真快！我每天睡得很晚，早上不想起床。|Bạn chạy nhanh thật! Mình ngày nào cũng ngủ rất muộn, sáng không muốn dậy.
+阿明|你喜欢什么运动？|Bạn thích môn thể thao nào?
+小龙|我喜欢打篮球，但是打得不太好。|Mình thích chơi bóng rổ, nhưng chơi không giỏi lắm.
+阿明|坚持锻炼，一定能打得很好。|Kiên trì tập luyện, nhất định sẽ chơi giỏi.
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|Vì sao A Lan không muốn đi?|bận học|*nghĩ mình nói chưa giỏi|bị ốm
+?@D1|Cô Lâm khen A Lan điều gì?|viết chữ đẹp|*phát âm chuẩn|hát hay
+?@D2|Tiểu Long thích môn gì?|chạy bộ|bơi|*bóng rổ
+X read|Chọn câu đúng
+?|Anh ấy nói tiếng Anh rất giỏi.|他说英语得很好。|*他说英语说得很好。|他很好说得英语。
+?|Tôi ngủ không ngon.|我不睡得好。|*我睡得不好。|我睡不得好。
+?|Bạn chạy có nhanh không?|*你跑得快不快？|你跑不跑得快吗？|你快不快跑？
+?|Anh ấy đến rất muộn.|他很晚来得。|*他来得很晚。|他来很晚得。
+X write|Dùng 得 viết lại câu
+_他跑步很快。→ 他跑步跑___。|得很快
+_妈妈做饭很好吃。→ 妈妈做饭做___。|得很好吃
+_我写汉字不好。→ 我写汉字写___。|得不好
+E Viết 5–6 câu nhận xét việc học tiếng Hán của bạn hoặc một người bạn.|我的朋友阿兰汉语学得很好。她学习非常努力，每天都起得很早，坚持读课文。她发音很准，说得也很流利，汉字写得特别好看。我学得没有她好，我还要努力。|A Lan, bạn tôi, học tiếng Hán rất giỏi. Bạn ấy học vô cùng chăm chỉ, ngày nào cũng dậy rất sớm, kiên trì đọc bài khóa. Bạn ấy phát âm rất chuẩn, nói cũng rất lưu loát, chữ Hán viết đặc biệt đẹp. Tôi học không giỏi bằng bạn ấy, tôi còn phải cố gắng.

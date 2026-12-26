@@ -1,0 +1,74 @@
+# 7|你吃什么|Bạn ăn gì
+s: Đồ ăn thức uống, gọi món ở nhà ăn; biến điệu của 一
+p: 56–62
+g: Nói ăn gì, uống gì, muốn bao nhiêu
+g: Dùng lượng từ 个, 碗
+g: Đọc đúng 一 trong từng trường hợp
+S 🔤 Biến điệu của 一
+<table class="grid-table cmp"><tr><td>Đứng một mình, đọc số, thứ tự</td><td>giữ thanh 1: [[一 yī]], 第一 dì-yī, 一月 yīyuè</td></tr><tr><td>Trước thanh 1, 2, 3</td><td>đọc thanh 4: [[一天 yì tiān]] [[一年 yì nián]] [[一碗 yì wǎn]]</td></tr><tr><td>Trước thanh 4 (và 个)</td><td>đọc thanh 2: [[一个 yí ge]] [[一块 yí kuài]]</td></tr></table>
+V
+中午|d|buổi trưa (trung ngọ)
+吃|đ|ăn (ngật)
+饭|d|cơm, bữa ăn (phạn)
+食堂|d|nhà ăn (thực đường)
+馒头|d|bánh màn thầu, bánh bao chay
+米饭|d|cơm (mễ phạn)
+米|d|gạo (mễ)
+要|đ|muốn, cần (yếu)
+个|l|cái, chiếc (lượng từ chung)
+碗|dđ|bát, tô (oản)
+鸡蛋|d|trứng gà (kê đản)
+鸡|d|con gà (kê)
+汤|d|canh (thang)
+啤酒|d|bia (tì tửu)
+酒|d|rượu (tửu)
+这些|đt|những … này
+那些|đt|những … kia
+一些|s|một số, một ít
+饺子|d|sủi cảo, há cảo
+包子|d|bánh bao (có nhân)
+面条儿|d|mì sợi
+G Số từ + lượng từ + danh từ|几个？ — 一个 / 两个 …
+> Giữa số và danh từ phải có lượng từ, giống "một <b>cái</b> bánh". 个 dùng rộng nhất; 碗 (bát) dùng cho đồ đựng trong bát.
+我要一碗米饭。|Tôi muốn một bát cơm.
+你要几个包子？|Bạn muốn mấy cái bánh bao?
+他吃三个馒头。|Anh ấy ăn ba cái màn thầu.
+G 这些 / 那些|这些 / 那些 + 是 + 什么？
+> Chỉ nhiều vật, danh từ sau không cần thêm lượng từ.
+这些是什么？|Những cái này là gì?
+那些是饺子。|Những cái kia là sủi cảo.
+G Hỏi địa điểm ăn uống|去 + nơi + 吃饭
+> 吃饭 là "ăn cơm, dùng bữa" nói chung; ăn món cụ thể thì thay 饭 bằng món đó.
+中午你去哪儿吃饭？|Buổi trưa bạn đi đâu ăn cơm?
+我去食堂吃面条儿。|Tôi đi nhà ăn ăn mì.
+D Trưa nay ăn ở đâu|Trong lớp học.
+大卫|中午你去哪儿吃饭？|Trưa nay bạn đi đâu ăn cơm?
+阿兰|我去食堂。你去不去？|Mình đi nhà ăn. Bạn có đi không?
+大卫|去。你吃什么？|Đi. Bạn ăn gì?
+阿兰|我吃米饭，喝鸡蛋汤。|Mình ăn cơm, uống canh trứng.
+D Ở nhà ăn
+大卫|这些是什么？|Những cái này là gì?
+阿兰|这是饺子，那是包子。你要什么？|Đây là sủi cảo, kia là bánh bao. Bạn muốn gì?
+大卫|我要包子。|Mình muốn bánh bao.
+阿兰|你要几个？|Bạn muốn mấy cái?
+大卫|四个。你喝啤酒吗？|Bốn cái. Bạn uống bia không?
+阿兰|我不喝啤酒，我喝茶。|Mình không uống bia, mình uống trà.
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|A Lan uống gì?|bia|trà|*canh trứng
+?@D2|David muốn mấy cái bánh bao?|hai cái|ba cái|*bốn cái
+?@D2|A Lan có uống bia không?|có|*không
+X read|一 trong cụm từ sau đọc thế nào?
+?|一个|yī|*yí|yì
+?|一碗|yī|yí|*yì
+?|一天|yī|yí|*yì
+?|số 1 đọc riêng|*yī|yí|yì
+X read|Chọn câu đúng
+?|Tôi muốn một bát canh.|我要一汤碗。|*我要一碗汤。|我要碗一汤。
+?|Bạn muốn mấy cái?|*你要几个？|你要几个吗？|几你要个？
+?|Những cái này là bánh bao.|这些个是包子们。|*这些是包子。|这是些包子们。
+X write|Điền chữ Hán
+_我要一___米饭。|碗|bát
+_你要几___馒头？|个|cái
+_我不___啤酒。|喝|uống
+_中午我去___堂吃饭。|食|nhà ăn
+E Viết 3–4 câu: trưa nay bạn ăn ở đâu, ăn gì, uống gì.|中午我去食堂吃饭。我要一碗米饭、一碗鸡蛋汤。我不喝啤酒，我喝茶。|Buổi trưa tôi đi nhà ăn ăn cơm. Tôi lấy một bát cơm, một bát canh trứng. Tôi không uống bia, tôi uống trà.

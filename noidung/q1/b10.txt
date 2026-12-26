@@ -1,0 +1,67 @@
+# 10|他住哪儿|Ông ấy sống ở đâu
+s: Hỏi chỗ ở, số phòng, số điện thoại; trật tự câu tiếng Hán
+p: 76–85
+g: Hỏi người và địa chỉ, đọc số nhà, số điện thoại
+g: Nắm trật tự: chủ ngữ + trạng ngữ + động từ + tân ngữ
+V
+办公室|d|văn phòng (biện công thất)
+职员|d|nhân viên (chức viên)
+找|đ|tìm (trảo)
+在|đ|ở, có mặt (tại)
+家|d|nhà (gia)
+呢|tr|(trợ từ ngữ khí)
+住|đ|ở, sống (trú)
+楼|d|tòa nhà, tầng (lâu)
+门|d|cửa, cổng (môn)
+房间|d|phòng (phòng gian)
+号|d|số; ngày (hiệu)
+知道|đ|biết (tri đạo)
+电话|d|điện thoại (điện thoại)
+号码|d|số, mã số (hiệu mã)
+零|s|số không (linh)
+手机|d|điện thoại di động (thủ cơ)
+手|d|tay (thủ)
+G Trật tự câu tiếng Hán|Chủ ngữ + trạng ngữ + động từ + tân ngữ
+> Khác tiếng Việt: từ chỉ thời gian, phó từ, nơi chốn (trạng ngữ) đứng <b>trước</b> động từ; định ngữ đứng <b>trước</b> danh từ.
+我朋友下午去银行。|Bạn tôi chiều nay đi ngân hàng.
+我不去图书馆。|Tôi không đi thư viện.
+G 在 và 住|Người + 在 / 住 + nơi chốn
+> 在 = đang ở, có mặt; 住 = sống, trú. Phủ định: 不在. 呢 cuối câu trần thuật xác nhận trạng thái đang diễn ra.
+王老师在家呢。|Thầy Vương đang ở nhà.
+他不在办公室。|Ông ấy không có ở văn phòng.
+我住八号楼。|Tôi ở tòa nhà số 8.
+G Đọc số hiệu|Đọc từng chữ số; số 1 đọc là yāo
+> Số điện thoại, số phòng đọc từng số. <b>1 đọc yāo</b> để khỏi nhầm với 7 (qī). 2 đọc èr, không đọc liǎng. Số ngắn như 楼, 门 đọc như số đếm bình thường.
+他住三〇六号房间。|Ông ấy ở phòng số 306.
+你的手机号码是多少？|Số di động của bạn là bao nhiêu?
+D Tìm thầy giáo|Tại văn phòng khoa.
+阿明|请问，王老师在吗？|Xin hỏi, thầy Vương có ở đây không ạ?
+职员|他不在，他在家呢。|Thầy ấy không ở đây, thầy đang ở nhà.
+阿明|您知道他住哪儿吗？|Chị có biết thầy sống ở đâu không ạ?
+职员|他住十二号楼，房间号是五〇八。|Thầy ở tòa 12, số phòng là 508.
+阿明|谢谢您！|Cảm ơn chị!
+D Số điện thoại
+阿明|您知道王老师的电话号码吗？|Chị có biết số điện thoại của thầy Vương không?
+职员|知道，六二三零四五八九。|Biết, 62304589.
+阿明|他的手机号码是多少？|Số di động của thầy là bao nhiêu ạ?
+职员|对不起，我不知道。|Xin lỗi, tôi không biết.
+阿明|没关系，谢谢！|Không sao ạ, cảm ơn chị!
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|Thầy Vương đang ở đâu?|văn phòng|*ở nhà|thư viện
+?@D1|Thầy ở phòng số bao nhiêu?|*508|580|805
+?@D2|Nhân viên không biết điều gì?|số điện thoại nhà|*số di động|tên của thầy
+X listen|Nghe và chọn số phòng
+?三零六号|Phòng|*306|360|630
+?八零二号|Phòng|208|*802|820
+?四零九号|Phòng|904|*409|490
+X read|Chọn câu đúng trật tự
+?|Chiều nay tôi đi thư viện.|我去图书馆下午。|*下午我去图书馆。|去图书馆我下午。
+?|Thầy không có ở văn phòng.|老师在不办公室。|*老师不在办公室。|不老师在办公室。
+?|Trong số điện thoại, số 1 đọc là|yī|*yāo|yì
+X write|Điền chữ Hán
+_他___哪儿？ — 他___八号楼。|住 / 住|sống
+_王老师___家呢。|在|đang ở
+_我不___道他的电话号码。|知|biết
+_你的手机___码是多少？|号|số
+E Viết 3–4 câu: bạn sống ở đâu, phòng số mấy, số điện thoại bao nhiêu.|我住学校的八号楼，房间号是三零六。我的手机号码是一三五零二四六八九七零。我朋友不住学校，他住家里。|Tôi ở tòa nhà số 8 của trường, số phòng là 306. Số di động của tôi là 13502468970. Bạn tôi không ở trường, bạn ấy ở nhà.
+C <p>Số điện thoại hữu ích ở Trung Quốc in trong giáo trình: <b>110</b> cảnh sát, <b>119</b> cứu hỏa, <b>120</b> cấp cứu, 114 tra số điện thoại.</p>

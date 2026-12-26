@@ -1,0 +1,72 @@
+# 3|北京的四季|Bốn mùa ở Bắc Kinh
+s: 拿…来说, 多么, 也许, V+上, V+下, 显得; văn tả cảnh
+g: Tả bốn mùa bằng câu văn miêu tả
+g: Lấy ví dụ với 拿…来说
+V
+部分|d|bộ phận (bộ phận)
+地区|d|khu vực (địa khu)
+脱|đ|cởi (thoát)
+春装|d|quần áo xuân (xuân trang)
+姑娘|d|cô gái (cô nương)
+湖|d|hồ (hồ)
+划船|lh|chèo thuyền (hoa thuyền)|huá chuán
+充满|đ|tràn đầy (sung mãn)
+游人|d|du khách (du nhân)
+显得|đ|tỏ ra, trông có vẻ (hiển đắc)
+火锅|d|lẩu (hỏa oa)
+围|đ|vây quanh (vi)
+堆|đ|đắp, chất đống (đôi)
+雪人|d|người tuyết (tuyết nhân)
+冻|đ|đóng băng, rét cóng (đống)
+收成|d|mùa màng, thu hoạch (thu thành)
+鲜花|d|hoa tươi (tiên hoa)
+瓜果|d|dưa và quả (qua quả)
+郊外|d|ngoại ô (giao ngoại)
+美丽|t|xinh đẹp (mỹ lệ)
+景色|d|cảnh sắc (cảnh sắc)
+国庆节|d|Quốc khánh (quốc khánh tiết)
+多么|p|biết bao (đa ma)
+如今|d|ngày nay (như kim)
+勤劳|t|cần cù (cần lao)
+善良|t|lương thiện (thiện lương)
+热爱|đ|yêu tha thiết (nhiệt ái)
+友好|t|thân thiện (hữu hảo)
+平安|t|bình an (bình an)
+G 拿…来说|拿 + đối tượng + 来说，…
+> "Lấy … mà nói", dùng để nêu ví dụ.
+北京的四季很分明，拿冬天来说，气温常常在零下。|Bốn mùa ở Bắc Kinh rất rõ, lấy mùa đông mà nói, nhiệt độ thường dưới không.
+G Động từ + 上 / 下|上: bắt đầu có được, khoác vào, khép lại · 下: tách ra, để lại
+> 穿上: mặc vào; 脱下: cởi ra; 爱上: đem lòng yêu; 留下: để lại.
+姑娘们脱下冬衣，穿上了春装。|Các cô gái cởi áo đông, mặc đồ xuân.
+来北京不久，我就爱上了这个城市。|Đến Bắc Kinh không lâu tôi đã yêu thành phố này.
+G 多么…啊|多么 + tính từ / động từ tâm lý + 啊
+> Câu cảm thán: "… biết bao!".
+秋天的香山多么美啊！|Hương Sơn mùa thu đẹp biết bao!
+G 显得|显得 + tính từ
+> "Trông có vẻ", người nói nhận xét vẻ ngoài.
+穿上红毛衣，她显得更年轻了。|Mặc áo len đỏ, cô ấy trông trẻ hơn.
+R Bốn mùa ở Bắc Kinh
+中国很大，各个地区的气候很不一样。|Trung Quốc rất rộng, khí hậu các vùng rất khác nhau.
+拿北京来说，一年有春、夏、秋、冬四个季节，每个季节都有自己的特色。|Lấy Bắc Kinh mà nói, một năm có bốn mùa xuân, hạ, thu, đông, mùa nào cũng có nét riêng.
+春天来了，树绿了，花开了，姑娘们早早地脱下冬衣，换上了漂亮的春装。|Xuân đến, cây xanh, hoa nở, các cô gái đã sớm cởi áo đông, thay đồ xuân xinh đẹp.
+公园里到处是游人，人们在湖上划船，笑声充满了整个公园。|Trong công viên đâu đâu cũng là du khách, người ta chèo thuyền trên hồ, tiếng cười tràn ngập công viên.
+夏天虽然热，但是早上和晚上比较凉快。|Mùa hè tuy nóng nhưng sáng và tối khá mát.
+秋天是收成的季节，瓜果多得吃不完，郊外的景色也美丽极了。|Mùa thu là mùa thu hoạch, dưa quả nhiều ăn không hết, cảnh ngoại ô cũng đẹp vô cùng.
+国庆节的时候，城市里摆满了鲜花，显得特别热闹。|Dịp Quốc khánh, thành phố bày đầy hoa tươi, trông đặc biệt náo nhiệt.
+冬天，湖面冻上了厚厚的冰，孩子们滑冰、堆雪人，大人们围着火锅吃饭、聊天儿。|Mùa đông, mặt hồ đóng lớp băng dày, trẻ con trượt băng, đắp người tuyết, người lớn quây quanh nồi lẩu ăn uống trò chuyện.
+我爱北京的四季，更爱这里勤劳、善良、热爱生活的人们。|Tôi yêu bốn mùa Bắc Kinh, càng yêu những con người cần cù, lương thiện, yêu đời ở đây.
+也许有一天我会离开，但是我永远忘不了它。|Có lẽ một ngày nào đó tôi sẽ rời đi, nhưng tôi mãi không quên nơi này.
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Mùa xuân người ta làm gì ở công viên?|trượt băng|*chèo thuyền|hái quả
+?@R1|Mùa nào bày đầy hoa dịp Quốc khánh?|xuân|hè|*thu
+?@R1|Mùa đông người lớn thường làm gì?|*ăn lẩu, trò chuyện|đắp người tuyết|chèo thuyền
+X read|Chọn từ thích hợp
+?|___我来说，每天只睡六个小时。|从|*拿|对了
+?|天气冷了，快把大衣穿___。|*上|下|出
+?|这儿的风景___美啊！|也许|*多么|显得
+?|今天她穿得很漂亮，___特别高兴。|*显得|觉得很|也许是
+X write|Điền từ
+_进屋以后请把鞋脱___。|下;下来
+_他还没来，___路上堵车了。(có lẽ)|也许
+_湖边围___很多人。|着
+E Tả bốn mùa hoặc mùa bạn yêu nhất ở Việt Nam (10 câu, dùng 拿…来说, 多么, 显得, 穿上).|越南南方和北方的气候很不一样。拿河内来说，一年有四个季节，每个季节都有自己的特色。春天常下小雨，街上到处是鲜花，显得特别热闹。夏天很热，人们喜欢去湖边散步。冬天不下雪，可是也很冷，大家都穿上了大衣，围着火锅吃饭。我最喜欢的是秋天。秋天的河内多么美啊！天蓝蓝的，风很凉快，姑娘们穿上漂亮的长裙，在湖边照相。也许很多人都跟我一样，是在秋天爱上河内的。|Khí hậu miền Nam và miền Bắc Việt Nam rất khác nhau. Lấy Hà Nội mà nói, một năm có bốn mùa, mùa nào cũng có nét riêng. Mùa xuân hay mưa nhỏ, phố đầy hoa tươi, trông đặc biệt náo nhiệt. Mùa hè rất nóng, mọi người thích ra bờ hồ đi dạo. Mùa đông không có tuyết nhưng cũng rất lạnh, ai cũng mặc áo khoác, quây quanh nồi lẩu. Tôi thích nhất mùa thu. Hà Nội mùa thu đẹp biết bao! Trời xanh, gió mát, các cô gái mặc váy dài đẹp chụp ảnh bên hồ. Có lẽ nhiều người cũng như tôi, yêu Hà Nội vào mùa thu.

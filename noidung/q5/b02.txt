@@ -1,0 +1,68 @@
+# 2|一封信|Một bức thư
+s: 靠, 各, 又…又…, 表示, 基本上; cách viết thư
+g: Viết thư kể cuộc sống học tập
+g: Dùng 各, 靠, 基本上
+V
+封|l|bức (thư) (phong)
+基本|t|cơ bản (cơ bản)
+基本上|p|về cơ bản
+分别|p|lần lượt, riêng từng (phân biệt)
+来自|đ|đến từ (lai tự)
+课外|d|ngoại khóa (khóa ngoại)
+关心|đ|quan tâm (quan tâm)
+团结|t|đoàn kết (đoàn kết)
+缓慢|t|chậm rãi (hoãn mạn)
+优美|t|đẹp, uyển chuyển (ưu mỹ)
+增强|đ|tăng cường (tăng cường)
+各国|c|các nước (các quốc)
+体质|d|thể chất (thể chất)
+预防|đ|phòng ngừa (dự phòng)
+疾病|d|bệnh tật (tật bệnh)
+作用|d|tác dụng (tác dụng)
+毛笔|d|bút lông (mao bút)
+书画|d|thư họa (thư họa)
+竹子|d|cây trúc, tre (trúc tử)
+诗|d|thơ (thi)
+展出|đ|trưng bày (triển xuất)
+表示|đ|bày tỏ, biểu thị (biểu thị)
+筷子|d|đũa (khoái tử)
+好玩儿|t|vui, thú vị
+适应|đ|thích ứng (thích ứng)
+亚洲|r|châu Á
+非洲|r|châu Phi
+G 各|各 + danh từ / lượng từ · 各…各的
+> Chỉ từng cá thể trong tập thể và nhấn mạnh sự khác nhau. Khác 每 (nhấn mạnh điểm chung).
+我们班的同学来自世界各国。|Học sinh lớp tôi đến từ các nước trên thế giới.
+下课以后，大家各回各的宿舍。|Tan học, ai về ký túc xá người nấy.
+G 靠|靠 + danh từ / động từ + động từ
+> "Dựa vào, nhờ". 靠 + nơi chốn: gần, sát.
+学好外语要靠自己努力。|Học tốt ngoại ngữ phải dựa vào nỗ lực của mình.
+我的床靠窗户。|Giường của tôi kê sát cửa sổ.
+G 基本上|基本上 + động từ / tính từ
+> "Về cơ bản, phần lớn".
+老师说的话我基本上都听得懂了。|Lời thầy nói về cơ bản tôi nghe hiểu hết rồi.
+G Cách viết thư|Người nhận + ： · 您好！ · nội dung · 祝… · tên + ngày
+> Câu chúc cuối thư: 祝 xuống dòng 身体健康. Người viết và ngày đặt góc phải.
+祝老师身体健康，工作顺利！|Chúc thầy mạnh khỏe, công việc thuận lợi!
+R Một bức thư gửi thầy
+王老师：您好！我来北京已经三个月了，今天才给您写信，请您别生气。|Thưa thầy Vương! Em đến Bắc Kinh đã ba tháng, hôm nay mới viết thư cho thầy, mong thầy đừng giận.
+现在我基本上适应了这儿的生活，筷子用得也越来越好了。|Bây giờ em cơ bản đã thích ứng với cuộc sống ở đây, dùng đũa cũng ngày càng khéo.
+我们班有十八个同学，分别来自亚洲、非洲和欧洲的九个国家。|Lớp em có 18 bạn, đến từ chín nước ở châu Á, châu Phi và châu Âu.
+大家各有各的习惯，但是互相关心，互相帮助，非常团结。|Mỗi người có thói quen riêng, nhưng quan tâm, giúp đỡ nhau, rất đoàn kết.
+除了上课以外，我还参加了很多课外活动。|Ngoài giờ học, em còn tham gia nhiều hoạt động ngoại khóa.
+每天早上我跟一位老师学打太极拳，动作又缓慢又优美。|Mỗi sáng em học Thái cực quyền với một thầy, động tác vừa chậm rãi vừa đẹp.
+老师说，打太极拳能增强体质，对预防疾病很有作用。|Thầy nói tập Thái cực quyền tăng cường thể chất, rất có tác dụng phòng bệnh.
+我还学会了用毛笔画竹子，上个月我的画儿在学校的书画展览上展出了。|Em còn học được cách vẽ trúc bằng bút lông, tháng trước tranh của em được trưng bày ở triển lãm thư họa của trường.
+能有今天的进步，不能只靠我自己，我要向您表示感谢。|Có được tiến bộ hôm nay không chỉ nhờ bản thân em, em muốn bày tỏ lời cảm ơn thầy.
+祝您身体健康！您的学生：阿兰|Chúc thầy mạnh khỏe! Học trò của thầy: A Lan
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|A Lan đến Bắc Kinh bao lâu rồi?|ba tuần|*ba tháng|ba năm
+?@R1|Lớp có bao nhiêu bạn?|9|16|*18
+?@R1|A Lan vẽ gì bằng bút lông?|*cây trúc|hoa mai|chân dung
+?@R1|Thái cực quyền có động tác thế nào?|nhanh và mạnh|*chậm rãi và đẹp|khó và nguy hiểm
+X read|Chọn từ thích hợp
+?|世界___国的风俗都不一样。|每|*各|几
+?|他___打工的钱上大学。|*靠|从|向
+?|这本书我___看完了，只剩两页了。|果然|*基本上|分别
+?|他们三个人___来自中国、越南和法国。|*分别|各自己|互相
+E Viết một bức thư cho thầy cô hoặc bạn cũ kể về cuộc sống hiện tại (10 câu, đúng thể thức thư).|小雨：你好！好久没给你写信了，你最近怎么样？我来河内上大学已经两个月了，现在基本上适应了这儿的生活。我们宿舍有四个人，分别来自四个城市，大家各有各的爱好，但是都很关心我。我每天上午上课，下午去图书馆，晚上跟同屋聊天儿。上个周末我还参加了学校的书画活动，学会了用毛笔写诗，好玩儿极了。学习有点儿难，不过我相信，靠自己的努力，一定能学好。你什么时候来河内玩儿？盼望你的回信！祝你学习进步！阿兰，十月五日|Tiểu Vũ thân mến! Lâu rồi mình không viết thư, dạo này bạn thế nào? Mình ra Hà Nội học đại học đã hai tháng, giờ cơ bản đã quen cuộc sống ở đây. Phòng mình có bốn người, đến từ bốn thành phố, mỗi người một sở thích nhưng đều rất quan tâm mình. Mỗi sáng mình lên lớp, chiều đến thư viện, tối trò chuyện với bạn cùng phòng. Cuối tuần trước mình còn tham gia hoạt động thư họa của trường, học viết thơ bằng bút lông, vui cực kỳ. Việc học hơi khó, nhưng mình tin nhờ nỗ lực của bản thân nhất định sẽ học tốt. Khi nào bạn đến Hà Nội chơi? Mong thư bạn! Chúc bạn học tập tiến bộ! A Lan, ngày 5 tháng 10

@@ -1,0 +1,73 @@
+# 25|你喜欢什么颜色|Bạn thích màu gì
+s: 沉静 / 宁静, 舒适 / 舒服, 听说 / 据说, 反正, 意味着; văn thuyết minh
+g: Nói về màu sắc và tính cách
+g: Dùng 据说, 反正, 意味着; phân biệt từ gần nghĩa
+V
+淡|t|nhạt (đạm)
+活跃|t|sôi nổi (hoạt dược)
+乐观|t|lạc quan (lạc quan)|lè guān
+灰色|d|màu xám (hôi sắc)
+具有|đ|có (tính chất) (cụ hữu)
+沉静|t|trầm lặng (trầm tĩnh)
+害羞|t|nhút nhát (hại tu)
+交往|đ|qua lại, kết giao (giao vãng)
+心甘情愿|tn|cam tâm tình nguyện
+悲观|t|bi quan (bi quan)
+反正|p|đằng nào cũng, dù sao (phản chính)|fǎn zhèng
+意味着|đ|có nghĩa là (ý vị trước)|yì wèi zhe
+偏爱|đ|ưa thích hơn (thiên ái)
+清凉|t|mát lạnh (thanh lương)
+宁静|t|yên bình (ninh tĩnh)|níng jìng
+舒适|t|dễ chịu, tiện nghi (thư thích)
+墙壁|d|bức tường (tường bích)
+放松|đ|thả lỏng (phóng tùng)
+食欲|d|cảm giác thèm ăn (thực dục)
+据说|đ|nghe nói (theo lời kể) (cứ thuyết)
+压抑|t|bị đè nén (áp ức)
+明亮|t|sáng sủa (minh lượng)
+效率|d|hiệu suất (hiệu suất)|xiào lǜ
+疲劳|t|mệt mỏi (bì lao)
+减少|đ|giảm bớt (giảm thiểu)
+和谐|t|hài hòa (hòa hài)
+色彩|d|màu sắc (sắc thái)
+美化|đ|làm đẹp (mỹ hóa)
+皇帝|d|hoàng đế (hoàng đế)
+禁止|đ|cấm (cấm chỉ)|jìn zhǐ
+绿化|đ|phủ xanh (lục hóa)
+象征|dđ|tượng trưng (tượng trưng)
+勇敢|t|dũng cảm (dũng cảm)
+G 听说 và 据说|听说: nghe (ai đó) nói, có chủ ngữ được · 据说: theo lời kể, không có chủ ngữ
+> 我听说…; <s>我据说…</s> (sai).
+据说，红色能让人兴奋。|Người ta nói màu đỏ làm con người phấn khích.
+G 反正|反正 + kết luận không đổi
+> "Đằng nào thì, dù sao". Hay đi với 不管, 无论.
+不管你去不去，反正我要去。|Dù bạn đi hay không, đằng nào tôi cũng đi.
+G 意味着|A + 意味着 + B
+> "Có nghĩa là, đồng nghĩa với".
+失败并不意味着结束。|Thất bại không có nghĩa là kết thúc.
+G 舒服 và 舒适|舒服: cảm giác cơ thể hoặc tinh thần, khẩu ngữ, lặp được (舒舒服服) · 舒适: môi trường tiện nghi, văn viết
+> 今天我不舒服 (người khó chịu); 舒适的房间.
+这个房间很舒适。|Căn phòng này rất tiện nghi, dễ chịu.
+R Bạn thích màu gì
+每个人都有自己喜欢的颜色。据说，从颜色可以看出一个人的性格。|Ai cũng có màu mình thích. Người ta nói từ màu sắc có thể thấy tính cách một người.
+喜欢红色的人往往性格活跃，热情而勇敢；喜欢黄色的人比较乐观。|Người thích màu đỏ thường tính cách sôi nổi, nhiệt tình và dũng cảm; người thích màu vàng khá lạc quan.
+偏爱蓝色的人喜欢宁静，做事认真；喜欢淡绿色的人温和，容易交往。|Người chuộng màu xanh lam thích yên bình, làm việc nghiêm túc; người thích xanh lá nhạt thì ôn hòa, dễ kết giao.
+喜欢灰色的人比较沉静，有点儿害羞，但这并不意味着他们悲观。|Người thích màu xám khá trầm lặng, hơi nhút nhát, nhưng điều đó không có nghĩa là họ bi quan.
+颜色还会影响人的身体和心情。|Màu sắc còn ảnh hưởng đến cơ thể và tâm trạng.
+绿色和蓝色让人感到清凉、舒适，所以医院的墙壁多数不是白色就是淡绿色，好让病人放松。|Xanh lá và xanh lam khiến người ta thấy mát mẻ, dễ chịu, nên tường bệnh viện phần lớn không trắng thì xanh nhạt để bệnh nhân thư giãn.
+橙色能增加食欲，因此很多饭馆喜欢用这种颜色。|Màu cam làm tăng cảm giác thèm ăn, vì thế nhiều quán ăn thích dùng màu này.
+据说，国外有一座黑色的桥，常常有人在那儿自杀，后来人们把它漆成绿色，这样的事就减少了。|Người ta kể ở nước ngoài có một cây cầu màu đen, hay có người tự tử ở đó, sau người ta sơn nó thành màu xanh lá thì chuyện ấy giảm đi.
+在工厂里，明亮的色彩可以提高效率，让工人不容易疲劳。|Trong nhà máy, màu sắc sáng sủa có thể nâng cao hiệu suất, khiến công nhân ít mệt.
+在中国，黄色曾经是皇帝专用的颜色，普通人禁止使用。|Ở Trung Quốc, màu vàng từng là màu dành riêng cho hoàng đế, dân thường bị cấm dùng.
+红色象征喜庆，结婚、过年都离不开它。|Màu đỏ tượng trưng cho niềm vui, cưới hỏi, năm mới đều không thể thiếu.
+不管你喜欢什么颜色，反正生活里不能没有色彩。让我们一起美化生活吧！|Dù bạn thích màu gì, đằng nào cuộc sống cũng không thể thiếu màu sắc. Chúng ta hãy cùng làm đẹp cuộc sống!
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Người thích màu xanh lam thường thế nào?|sôi nổi|*thích yên bình, làm việc nghiêm túc|bi quan
+?@R1|Vì sao nhiều quán ăn dùng màu cam?|rẻ|sáng|*làm tăng cảm giác thèm ăn
+?@R1|Màu nào từng chỉ dành cho hoàng đế?|đỏ|*vàng|tím
+X read|Chọn từ thích hợp
+?|___这座桥已经有五百年的历史了。|我据说|*据说|反正
+?|不用着急，___时间还早。|据说|*反正|意味着
+?|买了车___以后要花更多的钱。|反正|据说|*意味着
+?|我今天有点儿不___，想早点儿回家。|舒适|*舒服|宁静
+E Bạn thích màu gì? Màu ấy nói gì về bạn và có ý nghĩa gì trong văn hóa Việt Nam? (12 câu)|我最喜欢绿色。据说，喜欢绿色的人性格温和，容易跟别人交往，我觉得这话有一定的道理。我房间的墙壁是淡绿色的，每天下班回家，看到这种颜色，我就会放松下来，一天的疲劳好像都没有了。夏天，绿色还让人感到清凉。绿色象征生命和希望，所以人们把种树叫做“绿化”。在越南文化里，最重要的颜色是红色和黄色，它们象征幸福和富贵。过年的时候，街上到处是红色的对联和黄色的梅花，非常热闹。人们参加葬礼的时候多半穿白色或者黑色的衣服，所以过年送礼物最好别用这两种颜色。不管喜欢什么颜色，反正有了色彩，生活才更美好。|Tôi thích nhất màu xanh lá. Người ta nói người thích xanh lá tính ôn hòa, dễ kết giao, tôi thấy câu này có phần có lý. Tường phòng tôi màu xanh nhạt, mỗi ngày đi làm về, nhìn thấy màu này tôi liền thư giãn, mệt mỏi cả ngày như tan biến. Mùa hè, màu xanh còn làm người ta thấy mát. Màu xanh lá tượng trưng cho sự sống và hy vọng, nên người ta gọi trồng cây là "phủ xanh". Trong văn hóa Việt Nam, màu quan trọng nhất là đỏ và vàng, chúng tượng trưng cho hạnh phúc và phú quý. Dịp Tết, phố xá đầy câu đối đỏ và hoa mai vàng, rất náo nhiệt. Khi dự đám tang người ta phần nhiều mặc đồ trắng hoặc đen, nên quà Tết tốt nhất đừng dùng hai màu này. Dù thích màu gì, đằng nào có màu sắc thì cuộc sống mới đẹp hơn.

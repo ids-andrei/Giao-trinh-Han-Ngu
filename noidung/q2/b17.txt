@@ -1,0 +1,68 @@
+# 17|他在做什么呢|Anh ấy đang làm gì thế
+s: Hành động đang diễn ra; câu hai tân ngữ; 怎么 hỏi cách thức
+g: Nói việc đang làm với 在 / 正在 / 呢
+g: Dùng câu hai tân ngữ với 教, 给, 问
+g: Hỏi đi bằng gì, làm thế nào
+V
+出来|đ|đi ra (xuất lai)
+正在|p|đang (chính tại)
+在|p|đang
+音乐|d|âm nhạc (âm nhạc)
+录音|dđ|bản ghi âm; ghi âm (lục âm)
+事|d|việc, chuyện (sự)
+书店|d|hiệu sách (thư điếm)
+想|nn|muốn; nhớ (tưởng)
+坐|đ|đi (tàu, xe); ngồi (tọa)
+挤|t|chật chội, chen chúc (tễ)
+行|t|được, ổn (hành)
+门|l|môn (học) (môn)
+课|d|bài, tiết học (khóa)
+综合|t|tổng hợp (tổng hợp)
+口语|d|khẩu ngữ, môn nói (khẩu ngữ)
+听力|d|nghe hiểu (thính lực)
+阅读|đ|đọc hiểu (duyệt độc)
+文化|d|văn hóa (văn hóa)
+体育|d|thể dục, thể thao (thể dục)
+教|đ|dạy (giáo)
+打电话|c|gọi điện thoại
+火车|d|tàu hỏa (hỏa xa)
+走路|lh|đi bộ (tẩu lộ)
+G Hành động đang diễn ra|正在 / 在 / 正 + động từ + (呢)
+> Có thể chỉ dùng 呢 ở cuối câu. Phủ định: 没(有) + 在 + động từ. Trả lời ngắn: 没有.
+他正在听音乐呢。|Anh ấy đang nghe nhạc.
+妈妈在做饭呢。|Mẹ đang nấu cơm.
+我没在看电视，我在做练习。|Tôi không xem ti vi, tôi đang làm bài tập.
+G Câu hai tân ngữ|Chủ ngữ + 教 / 给 / 借 / 问 + ai + cái gì
+> Người đứng trước, vật đứng sau.
+林老师教我们口语。|Cô Lâm dạy chúng tôi môn nói.
+我问老师一个问题。|Tôi hỏi thầy một câu hỏi.
+G 怎么 hỏi cách thức|怎么 + động từ？
+> Hỏi làm bằng cách nào. Trả lời bằng cụm 坐车, 骑车, 走路…
+咱们怎么去？|Chúng ta đi bằng gì?
+这个字怎么写？|Chữ này viết thế nào?
+D Gọi cửa phòng bạn|A Minh đến ký túc xá tìm David.
+阿明|安娜，大卫在宿舍吗？|Anna, David có ở ký túc xá không?
+安娜|在，他正在听音乐呢。你找他有事吗？|Có, anh ấy đang nghe nhạc. Bạn tìm anh ấy có việc gì à?
+阿明|我想跟他一起去书店。你在做什么呢？|Mình muốn cùng anh ấy đi hiệu sách. Bạn đang làm gì thế?
+安娜|我在写汉字呢。你们怎么去？|Mình đang viết chữ Hán. Các bạn đi bằng gì?
+阿明|坐车去吧。|Chắc đi xe buýt.
+安娜|今天星期六，坐车太挤了，骑车去吧。|Hôm nay thứ bảy, đi xe chật lắm, đạp xe đi.
+阿明|行，就骑车去。|Được, đạp xe đi vậy.
+D Học những môn gì
+朋友|你们有几门课？|Các bạn có mấy môn?
+阿兰|有四门课：综合课、口语课、听力课和阅读课。|Có bốn môn: tổng hợp, nói, nghe và đọc.
+朋友|有没有文化课和体育课？|Có môn văn hóa và thể dục không?
+阿兰|没有文化课，也没有体育课。|Không có môn văn hóa, cũng không có môn thể dục.
+朋友|谁教你们听力？|Ai dạy các bạn môn nghe?
+阿兰|王老师教我们听力，林老师教我们口语。|Thầy Vương dạy bọn mình môn nghe, cô Lâm dạy môn nói.
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|David đang làm gì?|viết chữ Hán|*nghe nhạc|gọi điện thoại
+?@D1|Cuối cùng họ đi bằng gì?|xe buýt|đi bộ|*xe đạp
+?@D2|Lớp A Lan có mấy môn?|ba|*bốn|năm
+?@D2|Ai dạy môn nghe?|*thầy Vương|cô Lâm|A Lan
+X read|Chọn câu đúng
+?|Anh ấy đang gọi điện thoại.|他打电话在呢。|*他在打电话呢。|他呢在打电话。
+?|Thầy Vương dạy chúng tôi tiếng Hán.|王老师教汉语我们。|*王老师教我们汉语。|王老师给汉语教我们。
+?|Tôi không đang nghe nhạc.|我听音乐没在。|*我没在听音乐。|我没听在音乐。
+?|Chữ này đọc thế nào?|*这个字怎么读？|这个字怎么读吗？|怎么这个字读？
+E Viết 5 câu: bây giờ mọi người trong nhà bạn đang làm gì.|现在是晚上，我们都在家。爸爸正在看电视呢，妈妈在给奶奶打电话。姐姐在听音乐，我在写练习呢。弟弟没在学习，他在休息。|Bây giờ là buổi tối, chúng tôi đều ở nhà. Bố đang xem ti vi, mẹ đang gọi điện cho bà nội. Chị gái đang nghe nhạc, tôi đang làm bài tập. Em trai không học, em đang nghỉ.

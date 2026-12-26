@@ -1,0 +1,81 @@
+# 16|山这么高，你爬得上去吗|Núi cao thế này, bạn leo lên nổi không
+s: Bổ ngữ khả năng (2): 得动, 得好, 得住; 只要…就…
+g: Nói đủ sức hay không đủ sức
+g: Phân biệt bổ ngữ khả năng và bổ ngữ trạng thái
+g: Nêu điều kiện đủ với 只要…就…
+V
+相信|đ|tin tưởng (tương tín)
+缆车|d|cáp treo (lãm xa)
+喘气|lh|thở dốc (suyễn khí)
+动|đ|động đậy, cử động (động)
+到底|p|rốt cuộc; đến cùng (đáo để)
+胜利|đ|thắng lợi (thắng lợi)
+加油|lh|cố lên (gia du)
+汗|d|mồ hôi (hãn)
+身|d|thân mình (thân)
+接着|p|tiếp đó (tiếp trước)
+危险|t|nguy hiểm (nguy hiểm)
+积极|t|tích cực (tích cực)
+相声|d|tấu hài (tướng thanh)|xiàng sheng
+台词|d|lời thoại (đài từ)
+背|đ|học thuộc (bội)|bèi
+话剧|d|kịch nói (thoại kịch)
+排练|đ|diễn tập (bài luyện)
+受伤|lh|bị thương (thụ thương)
+纠正|đ|sửa (lỗi) (củ chính)
+无|đ|không có (vô)
+自信|t|tự tin (tự tín)
+争取|đ|cố giành được (tranh thủ)
+恐怕|p|e rằng (khủng phạ)
+画蛇添足|tn|vẽ rắn thêm chân, làm việc thừa (họa xà thiêm túc)
+蛇|d|rắn (xà)
+添|đ|thêm (thiêm)
+壶|l|bình, ấm (hồ)
+同意|đ|đồng ý (đồng ý)
+得意|t|đắc ý (đắc ý)
+只要|n|chỉ cần (chỉ yếu)
+G Động từ + 得动 / 不动|Còn sức hay hết sức để làm
+> 走不动: không đi nổi nữa; 拿得动: xách nổi.
+我累极了，走不动了。|Tôi mệt lắm rồi, không đi nổi nữa.
+这个箱子你拿得动吗？|Cái vali này bạn xách nổi không?
+G Động từ + 得好 / 得住 / 得上去|好: làm tốt · 住: giữ chắc, giữ lại
+> 记不住: không nhớ được; 停不住: không dừng được; 爬得上去: leo lên được.
+生词太多，我记不住。|Từ mới nhiều quá, tôi không nhớ nổi.
+山这么高，你爬得上去吗？|Núi cao thế này, bạn leo lên nổi không?
+G Bổ ngữ khả năng và bổ ngữ trạng thái|说得好 (khả năng) · 说得很好 (trạng thái)
+> Phủ định khác nhau: khả năng 说<b>不</b>好 (nói không tốt được); trạng thái 说得<b>不</b>好 (nói dở). Bổ ngữ trạng thái có thể thêm 很; bổ ngữ khả năng thì không.
+他唱得不好，可是喜欢唱。|Anh ấy hát dở nhưng thích hát.
+没有老师，我一个人学不好。|Không có thầy, một mình tôi học không tốt được.
+G 只要…就…|只要 + điều kiện đủ，就 + kết quả
+> "Chỉ cần … là …".
+只要努力，就一定能学好。|Chỉ cần cố gắng thì nhất định học tốt.
+D Leo núi
+阿兰|山这么高，你爬得上去吗？|Núi cao thế này, bạn leo lên nổi không?
+小雨|怎么爬不上去？只要慢慢爬，就一定能爬到山顶。|Sao lại không? Chỉ cần leo từ từ thì nhất định lên đến đỉnh.
+阿兰|我怕我不行，咱们坐缆车上去吧。|Mình sợ không được, chúng mình đi cáp treo lên đi.
+小雨|坐缆车多没意思！要相信自己，加油！|Đi cáp treo thì chán lắm! Phải tin vào mình, cố lên!
+阿兰|……等等我，我爬不动了，一身汗，气都喘不过来了。|… Đợi mình với, mình leo không nổi nữa, người đầy mồ hôi, thở không ra hơi rồi.
+小雨|休息一会儿再接着爬。你看，前边就是山顶了。|Nghỉ một lát rồi leo tiếp. Bạn xem, phía trước là đỉnh núi rồi.
+阿兰|好，坚持到底就是胜利！|Được, kiên trì đến cùng là thắng lợi!
+R Vẽ rắn thêm chân
+古时候，有几个人得到一壶酒，可是酒太少，不够大家喝。|Ngày xưa, mấy người được một bình rượu, nhưng rượu ít quá, không đủ cho mọi người uống.
+有人说：“咱们每个人在地上画一条蛇，谁先画完，谁就喝这壶酒。”大家都同意了。|Có người nói: "Mỗi người vẽ một con rắn trên đất, ai xong trước thì uống bình rượu này." Mọi người đều đồng ý.
+有一个人画得很快，一会儿就画好了。|Có một người vẽ rất nhanh, một lát đã xong.
+他看别人还没画完，就得意地说：“你们画得太慢了，我还能给蛇添上脚呢！”|Anh ta thấy người khác chưa xong, bèn đắc ý nói: "Các anh vẽ chậm quá, tôi còn vẽ thêm chân cho rắn được đấy!"
+他还没添完，另一个人也画完了，把酒拿过去说：“蛇没有脚，你画的不是蛇。”|Anh ta chưa vẽ thêm xong, một người khác đã vẽ xong, cầm lấy rượu nói: "Rắn không có chân, cái anh vẽ không phải là rắn."
+那个人后悔也来不及了。|Người kia hối hận cũng không kịp nữa.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|A Lan lúc đầu muốn lên núi bằng cách nào?|đi bộ|*cáp treo|đi xe
+?@D1|Tiểu Vũ khuyên A Lan điều gì?|*nghỉ rồi leo tiếp|đi về|gọi xe
+?@R1|Vì sao người vẽ nhanh nhất không được uống rượu?|vẽ xấu|*vẽ thêm chân cho rắn|đến muộn
+X read|Chọn đáp án đúng
+?|Tôi mệt quá, chạy ___ nữa.|*不动了|不住了|不下了
+?|他的电话号码太长，我记___。|*不住|不动|不下
+?|"Anh ấy viết chữ không đẹp" (nhận xét chữ viết)|他写不好看。|*他写得不好看。|他不写得好看。
+?|"Một mình tôi không học tốt được" (khả năng)|*我一个人学不好。|我一个人学得不好了吗。|我一个人不学好。
+X write|Điền từ
+___要你来，我就高兴。|只
+_这张桌子太大，我一个人搬不___。(không khiêng nổi)|动
+_别画蛇添___了。|足
+E Kể một lần bạn cố gắng vượt qua khó khăn (7–8 câu, dùng bổ ngữ khả năng và 只要…就…).|去年夏天，我和朋友一起去爬山。山很高，我爬到一半就爬不动了，出了一身汗，气也喘不过来。我想坐缆车上去，可是朋友说：“只要坚持，就一定爬得上去。”我们休息了一会儿，又接着往上爬。两个小时以后，我们终于到了山顶，风景美极了。我明白了，只要相信自己，就能胜利。|Mùa hè năm ngoái, tôi và bạn đi leo núi. Núi rất cao, tôi leo đến nửa đường thì không leo nổi nữa, mồ hôi đầy mình, thở không ra hơi. Tôi muốn đi cáp treo lên, nhưng bạn nói: "Chỉ cần kiên trì là nhất định leo lên được." Chúng tôi nghỉ một lát rồi leo tiếp. Hai tiếng sau, cuối cùng chúng tôi đến đỉnh, phong cảnh đẹp vô cùng. Tôi hiểu ra: chỉ cần tin vào mình là có thể chiến thắng.
+C <p>Vẽ rắn thêm chân (<b>画蛇添足</b>) là truyện trong sách Chiến Quốc Sách, dùng để chỉ việc làm thừa khiến hỏng việc.</p>

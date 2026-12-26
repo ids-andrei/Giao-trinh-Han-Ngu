@@ -1,0 +1,77 @@
+# 15|你们公司有多少职员|Công ty của ông có bao nhiêu nhân viên
+s: Gia đình và nghề nghiệp; câu chữ 有; 几 và 多少; đọc số
+p: 137–151
+g: Giới thiệu gia đình, nghề nghiệp
+g: Hỏi số lượng với 几, 多少
+g: Đọc số đến vạn, dùng 多 chỉ "hơn"
+V
+全|t|cả, toàn bộ (toàn)
+照片|d|bức ảnh (chiếu phiến)
+看|đ|xem, nhìn (khán)
+姐姐|d|chị gái (thư thư)
+只|p|chỉ (chỉ)
+做|đ|làm (tố)
+医院|d|bệnh viện (y viện)
+公司|d|công ty (công ty)
+商店|d|cửa hàng (thương điếm)
+外贸|d|ngoại thương (ngoại mậu)
+小|t|nhỏ (tiểu)
+大概|p|khoảng chừng (đại khái)
+多|s|hơn, trên (đứng sau số)
+外国|d|nước ngoài (ngoại quốc)
+口|l|người (đếm nhân khẩu trong nhà)
+画报|d|báo ảnh, họa báo
+世界|d|thế giới (thế giới)
+家务|d|việc nhà (gia vụ)
+高兴|t|vui mừng (cao hứng)
+G Câu chữ 有|A + 有 + B · A + 没有 + B · A + 有没有 + B？
+> 有 chỉ sở hữu hoặc tồn tại. Phủ định luôn là <b>没有</b>, không bao giờ nói <s>不有</s>.
+我有两个姐姐。|Tôi có hai chị gái.
+我没有哥哥。|Tôi không có anh trai.
+你有没有全家的照片？|Bạn có ảnh cả nhà không?
+G 几 và 多少|几 + lượng từ + danh từ · 多少 + (lượng từ) + danh từ
+> 几 khi đoán số nhỏ (1 đến 10), bắt buộc có lượng từ. 多少 cho số lớn hoặc không đoán được, có thể bỏ lượng từ.
+你家有几口人？|Nhà bạn có mấy người?
+你们班有多少学生？|Lớp các bạn có bao nhiêu học sinh?
+G Số + 多 = "hơn"|一百多个 · 二十多岁
+> 多 đặt sau số tròn (chục, trăm, nghìn), trước lượng từ.
+公司有一百多个职员。|Công ty có hơn một trăm nhân viên.
+我们学校有三千多个学生。|Trường chúng tôi có hơn ba nghìn học sinh.
+G Đọc số có số 0 ở giữa|105 = 一百零五 · 1.018 = 一千零一十八 · 1.005 = 一千零五
+> Một hay nhiều số 0 liền nhau ở giữa chỉ đọc một lần 零. Trong số có hàng trăm, 10–19 đọc 一十…: 118 = 一百一十八.
+这本书有三百零八页。|Quyển sách này có 308 trang.
+D Ảnh gia đình|Anna và A Minh xem ảnh.
+安娜|你家有几口人？|Nhà bạn có mấy người?
+阿明|我家有四口人，爸爸、妈妈、姐姐和我。|Nhà mình có bốn người: bố, mẹ, chị gái và mình.
+安娜|你有没有全家的照片？|Bạn có ảnh cả nhà không?
+阿明|有，你看，这是我姐姐。|Có, bạn xem này, đây là chị gái mình.
+安娜|你姐姐做什么工作？|Chị bạn làm nghề gì?
+阿明|她是大夫，在医院工作。你有哥哥姐姐吗？|Chị ấy là bác sĩ, làm ở bệnh viện. Bạn có anh chị không?
+安娜|没有，我只有一个弟弟。|Không, mình chỉ có một em trai.
+D Công ty có bao nhiêu người
+王老师|你们是一家什么公司？|Các anh là công ty gì?
+关经理|是一家外贸公司。|Là một công ty ngoại thương.
+王老师|你们公司有多少职员？|Công ty anh có bao nhiêu nhân viên?
+关经理|大概有两百多个。|Khoảng hơn hai trăm.
+王老师|都是中国职员吗？|Đều là nhân viên Trung Quốc à?
+关经理|不都是，也有外国职员。|Không phải tất cả, cũng có nhân viên nước ngoài.
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|Nhà A Minh có mấy người?|ba|*bốn|năm
+?@D1|Chị gái A Minh làm nghề gì?|luật sư|y tá|*bác sĩ
+?@D2|Công ty có khoảng bao nhiêu nhân viên?|hơn 100|*hơn 200|hơn 2.000
+?@D2|Nhân viên công ty|đều là người Trung Quốc|đều là người nước ngoài|*có cả người Trung Quốc và người nước ngoài
+X read|Chọn 几 hay 多少
+?|你家有___口人？|*几|多少
+?|你们大学有___学生？|几|*多少
+?|你要___个包子？ (một vài cái)|*几|多少
+?|你的电话号码是___？|几|*多少
+X write|Viết số bằng chữ Hán
+_105 → ___|一百零五
+_1.200 → ___|一千二百;一千两百
+_318 → ___|三百一十八
+_10.000 → ___|一万
+X write|Sắp xếp thành câu
+~我/没有/哥哥/和/姐姐|Tôi không có anh trai và chị gái
+~你们/班/有/多少/学生|Lớp các bạn có bao nhiêu học sinh
+~我/爸爸/在/一家/公司/工作|Bố tôi làm việc ở một công ty
+E Giới thiệu gia đình bạn: có mấy người, từng người làm gì, ở đâu.|我家有五口人，爸爸、妈妈、两个姐姐和我。爸爸是一家公司的经理，工作很忙。妈妈在医院工作，是护士。姐姐们都在银行工作。我是学生，我在大学学习汉语。|Nhà tôi có năm người: bố, mẹ, hai chị gái và tôi. Bố là giám đốc một công ty, công việc rất bận. Mẹ làm ở bệnh viện, là y tá. Các chị đều làm ở ngân hàng. Tôi là sinh viên, tôi học tiếng Hán ở đại học.

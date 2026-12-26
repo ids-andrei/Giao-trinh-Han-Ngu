@@ -1,0 +1,78 @@
+# 12|为什么把“福”字倒着贴在门上呢|Vì sao dán ngược chữ Phúc lên cửa
+s: Câu chữ 把 (1): thay đổi vị trí, trạng thái của vật
+g: Nói xử lý một vật cụ thể với 把
+g: Phong tục dán câu đối, chữ Phúc
+V
+把|g|(giới từ đưa tân ngữ lên trước động từ) (bả)
+椅子|d|ghế (ỷ tử)
+倒|đ|lộn ngược; đổ (đảo)|dào
+特色|d|đặc sắc (đặc sắc)
+亲手|p|tự tay (thân thủ)
+布置|đ|bài trí (bố trí)
+会场|d|hội trường (hội trường)
+告诉|đ|bảo, nói cho biết (cáo tố)
+打扫|đ|quét dọn (đả tảo)
+窗户|d|cửa sổ (song hộ)
+擦|đ|lau (sát)
+圆圈|d|vòng tròn (viên khuyên)
+黑板|d|bảng đen (hắc bản)
+音响|d|dàn âm thanh (âm hưởng)
+彩带|d|dây màu (thái đới)
+宾馆|d|khách sạn (tân quán)
+幅|l|bức (phúc)
+福|d|phúc (phúc)
+对联|d|câu đối (đối liên)
+新春|d|mùa xuân mới (tân xuân)
+吉祥|t|tốt lành (cát tường)
+可不是|c|đúng thế còn gì
+仔细|t|kỹ càng (tử tế)
+声音|d|âm thanh, giọng (thanh âm)
+幸福|t|hạnh phúc (hạnh phúc)
+沙发|d|ghế sô pha
+冰箱|d|tủ lạnh (băng tương)
+洗衣机|d|máy giặt (tẩy y cơ)
+空调|d|điều hòa (không điều)
+悄悄|p|khẽ, lặng lẽ (tiễu tiễu)
+G Câu chữ 把|Chủ ngữ + 把 + tân ngữ (xác định) + động từ + thành phần khác
+> Nói chủ ngữ tác động lên vật làm nó <b>đổi vị trí, trạng thái</b>. Tân ngữ phải xác định; động từ không đứng một mình.
+请把椅子搬过来。|Hãy chuyển cái ghế qua đây.
+我把窗户擦干净了。|Tôi đã lau sạch cửa sổ.
+! Sai: <s>我把一本书看</s>.
+G 把 bắt buộc|把 + vật + động từ + 在 / 到 / 给 / 成 + …
+> Khi động từ có bổ ngữ 在, 到, 给, 成 kèm nơi chốn hoặc đối tượng, tiếng Hán <b>phải</b> dùng 把.
+他们把“福”字贴在门上。|Họ dán chữ Phúc lên cửa.
+阿明把桌子搬到外边去了。|A Minh chuyển cái bàn ra ngoài rồi.
+G Phủ định và phó từ|没 / 不 / 别 / 已经 + 把 …
+> Phủ định, phó từ, động từ năng nguyện đều đứng <b>trước 把</b>.
+我还没把作业写完。|Tôi vẫn chưa làm xong bài tập.
+你应该把这件事告诉他。|Bạn nên nói chuyện này cho anh ấy biết.
+D Chữ Phúc dán ngược
+安娜|这家宾馆的门上贴着红对联，真漂亮！|Cửa khách sạn này dán câu đối đỏ, đẹp thật!
+小雨|那是春联。新春的时候，人们把吉祥话写在红纸上，贴在门的两边。|Đó là câu đối xuân. Dịp năm mới, người ta viết lời cát tường lên giấy đỏ, dán hai bên cửa.
+安娜|哎，你看，他们把“福”字贴倒了！|Ơ, bạn xem, họ dán ngược chữ "Phúc" rồi!
+小雨|没贴错，就应该倒着贴。|Không dán sai đâu, phải dán ngược như thế.
+安娜|为什么把“福”字倒着贴在门上呢？|Vì sao lại dán ngược chữ "Phúc" lên cửa?
+小雨|你念一念：“福倒了”，听起来跟“福到了”一样。|Bạn đọc thử xem: "phúc đảo rồi" nghe giống hệt "phúc đến rồi".
+安娜|哦，“福到了”，幸福来了！真有意思，我也要买一张贴在宿舍门上。|À, "phúc đến rồi", hạnh phúc đến rồi! Hay thật, mình cũng phải mua một tờ dán ở cửa ký túc xá.
+R Trang trí phòng học
+明天我们班要开新年联欢会，今天下午大家一起布置教室。|Ngày mai lớp tôi tổ chức liên hoan năm mới, chiều nay mọi người cùng trang trí lớp học.
+我们先把教室打扫干净，阿兰把窗户擦得很亮。|Trước tiên chúng tôi quét dọn lớp sạch sẽ, A Lan lau cửa sổ sáng bóng.
+大卫和小龙把桌子摆成一个大圆圈，把音响搬到黑板旁边。|David và Tiểu Long xếp bàn thành một vòng tròn lớn, chuyển dàn âm thanh đến cạnh bảng đen.
+安娜把彩带挂在墙上，又把自己画的一幅画儿贴在门上。|Anna treo dây màu lên tường, lại dán bức tranh mình vẽ lên cửa.
+林老师说她要亲手做几个有特色的菜。|Cô Lâm nói cô sẽ tự tay làm mấy món đặc sắc.
+大家把水果和饮料都放好，才高高兴兴地离开教室。|Mọi người bày xong hoa quả và đồ uống rồi mới vui vẻ rời lớp.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Vì sao người ta dán ngược chữ Phúc?|dán nhầm|*vì 倒 đọc giống 到 (đến)|vì cửa thấp
+?@R1|Ai xếp bàn thành vòng tròn?|Anna và A Lan|*David và Tiểu Long|cô Lâm
+?@R1|Dàn âm thanh được đặt ở đâu?|*cạnh bảng đen|ngoài cửa|cạnh cửa sổ
+X read|Chọn câu đúng
+?|Hãy treo bức tranh lên tường.|请挂画儿把墙上。|*请把画儿挂在墙上。|请把画儿在墙上挂了着。
+?|Tôi chưa mang từ điển đến.|我把词典没带来。|*我没把词典带来。|我把没词典带来。
+?|Hãy đóng cửa lại.|*请把门关上。|请把门关。|请门把关上。
+?|Anh ấy đã uống hết chỗ cà phê.|他把咖啡喝。|*他把咖啡喝完了。|他喝完把咖啡了。
+X write|Đổi sang câu 把
+_我擦干净黑板了。→ 我___擦干净了。|把黑板
+_你放好护照。→ 你___放好。|把护照
+_他搬走了沙发。→ 他___搬走了。|把沙发
+E Kể bạn dọn nhà đón Tết thế nào (7 câu, dùng ít nhất 5 câu 把).|春节快到了，我们全家一起打扫房子。爸爸把窗户擦干净，把沙发搬到外边去打扫。妈妈把衣服放进洗衣机里洗，又把冰箱里的东西拿出来看了看。我和弟弟把红对联贴在门的两边，把“福”字倒着贴在门上。最后我们把花摆在桌子上，屋子里又干净又漂亮。|Sắp Tết, cả nhà tôi cùng dọn nhà. Bố lau sạch cửa sổ, chuyển ghế sô pha ra ngoài quét dọn. Mẹ cho quần áo vào máy giặt, lại lấy đồ trong tủ lạnh ra xem. Tôi và em trai dán câu đối đỏ hai bên cửa, dán ngược chữ "Phúc" lên cửa. Cuối cùng chúng tôi bày hoa lên bàn, trong nhà vừa sạch vừa đẹp.
+C <p>Chữ 福 dán ngược dựa trên đồng âm: <b>倒</b> (dào, lộn ngược) và <b>到</b> (dào, đến). Ở cổng chính nhiều nhà vẫn dán xuôi, dán ngược phổ biến hơn ở cửa trong và đồ đựng.</p>

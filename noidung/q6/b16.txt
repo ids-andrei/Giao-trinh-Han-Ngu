@@ -1,0 +1,72 @@
+# 16|话说“慢点儿”|Bàn về chuyện "chậm một chút"
+s: 后来 / 以后, 幸亏 / 好在, 好容易, 难道…吗, 不仅…而且…
+g: Bàn luận về một cách nói, một thói quen
+g: Dùng 难道 để phản vấn, 幸亏…要不…
+V
+话说|đ|nói về chuyện
+年龄|d|tuổi tác (niên linh)
+关系|d|quan hệ (quan hệ)
+催|đ|giục (thôi)
+口头禅|d|câu cửa miệng (khẩu đầu thiền)|kǒu tóu chán
+相反|t|ngược lại (tương phản)
+理解|đ|hiểu, thông cảm (lý giải)
+懒|t|lười (lãn)
+看法|d|cách nhìn (khán pháp)
+幸亏|p|may nhờ (hạnh khuy)
+手表|d|đồng hồ đeo tay (thủ biểu)
+一口气|p|một mạch, một hơi
+不得了|t|ghê gớm; … vô cùng|bù dé liǎo
+好容易|p|mãi mới, vất vả lắm mới
+工具|d|công cụ (công cụ)
+泡|đ|pha, ngâm (phao)
+叹气|lh|thở dài (thán khí)
+漏|đ|rò rỉ (lậu)
+慢腾腾|t|chậm rì rì|màn tēng tēng
+难道|p|lẽ nào (nan đạo)
+生气|lh|tức giận (sinh khí)
+打发|đ|sai đi; cho qua (đả phát)|dǎ fa
+腔调|d|giọng điệu (khang điệu)|qiāng diào
+偷懒|lh|lười biếng, trốn việc (thâu lãn)
+明明|p|rõ ràng (minh minh)
+不仅|n|không những (bất cận)
+包含|đ|bao hàm (bao hàm)
+爱护|đ|yêu thương, giữ gìn (ái hộ)
+G 后来 và 以后|后来: chỉ việc quá khứ, đứng riêng · 以后: quá khứ hoặc tương lai, đứng sau cụm từ được
+> 毕业以后 (được), <s>毕业后来</s> (sai). Tương lai chỉ dùng 以后.
+他先去了上海，后来又去了北京。|Anh ấy đến Thượng Hải trước, sau đó đến Bắc Kinh.
+以后你要多注意身体。|Sau này bạn phải chú ý sức khỏe hơn.
+G 幸亏 và 好在|幸亏 + điều may，(才 / 要不 …) · 好在 + điều kiện thuận lợi có sẵn
+> 幸亏 nhấn mạnh nhờ đó tránh được điều xấu.
+幸亏你提醒我，要不我就忘了。|May nhờ bạn nhắc, không thì tôi quên mất.
+G 好容易 = 好不容易|好(不)容易 + 才 + động từ
+> Cả hai đều nghĩa là "mãi mới, khó khăn lắm mới".
+我好容易才买到这张票。|Tôi vất vả lắm mới mua được tấm vé này.
+G 难道…吗？|难道 + câu + 吗 / 不成
+> "Lẽ nào … sao?".
+难道你不相信我吗？|Lẽ nào bạn không tin tôi sao?
+R Bàn về chuyện "chậm một chút"
+刚来中国的时候，我最常听到的一句话是“慢点儿”。|Lúc mới đến Trung Quốc, câu tôi hay nghe nhất là "chậm một chút".
+出门的时候，朋友说：“慢走！”吃饭的时候，主人说：“慢慢吃！”骑车的时候，看门的大爷也喊：“慢点儿骑！”|Lúc ra về, bạn nói: "Đi chậm nhé!" Lúc ăn cơm, chủ nhà nói: "Ăn từ từ nhé!" Lúc đạp xe, bác bảo vệ cũng gọi: "Đạp chậm thôi!"
+我觉得很奇怪：难道中国人都喜欢慢吗？|Tôi thấy lạ: lẽ nào người Trung Quốc ai cũng thích chậm?
+在我们国家，人们的口头禅正好相反，是“快点儿”。|Ở nước tôi, câu cửa miệng lại ngược hẳn: "nhanh lên".
+有一次，我的自行车坏了，请楼下的师傅修理。|Có lần xe đạp của tôi hỏng, nhờ bác thợ dưới lầu sửa.
+我急得不得了，一个劲儿地催他：“师傅，能不能快一点儿？我要上课！”|Tôi sốt ruột vô cùng, cứ giục bác: "Bác ơi, nhanh hơn được không ạ? Cháu phải đi học!"
+他却慢腾腾地拿出工具，一边修一边说：“别急，慢工出细活儿。”|Bác lại chậm rì rì lấy đồ nghề, vừa sửa vừa nói: "Đừng vội, làm chậm mới ra việc khéo."
+好容易修好了，我骑上车就走，只听见他在后边喊：“姑娘，慢点儿！下雪路滑！”|Mãi mới sửa xong, tôi lên xe đi ngay, chỉ nghe bác gọi với theo: "Cháu gái, chậm thôi! Tuyết rơi đường trơn!"
+话还没说完，我就看见前边有人摔倒了，幸亏我听了他的话，骑得不快。|Bác chưa nói hết câu, tôi đã thấy phía trước có người ngã, may mà tôi nghe lời bác, đạp không nhanh.
+后来我慢慢理解了，“慢点儿”不仅不是让人偷懒，而且包含着关心和爱护。|Về sau tôi dần hiểu ra, "chậm một chút" không những không phải bảo người ta lười biếng mà còn chứa đựng sự quan tâm, yêu thương.
+现在，它也成了我的口头禅。|Bây giờ nó cũng trở thành câu cửa miệng của tôi.
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Câu cửa miệng ở nước của tác giả là gì?|chậm một chút|*nhanh lên|không sao
+?@R1|Bác thợ sửa xe làm việc thế nào?|nhanh và ẩu|*từ tốn, cẩn thận|vừa làm vừa than
+?@R1|"慢点儿" thực ra chứa đựng điều gì?|sự lười biếng|*sự quan tâm|sự tức giận
+X read|Chọn từ thích hợp
+?|___你带了伞，要不我们都要淋雨了。|*幸亏|难道|不仅
+?|___你忘了今天是我的生日吗？|幸亏|*难道|后来
+?|我找了一个下午，___才找到这本书。|不仅|后来|*好容易
+?|小时候他住在农村，___搬到了城市。|以后的|*后来|难道
+X write|Điền từ
+_他不仅会说汉语，___会说日语。|而且;还;而且还
+_这件事明___是你错了，为什么还生气？|明
+_孩子们高兴得不得___。|了
+E Bàn về một câu cửa miệng của người Việt và ý nghĩa của nó (10 câu).|越南人见面的时候常常问：“你吃饭了吗？”刚来越南的外国朋友觉得很奇怪：难道他们都想请我吃饭吗？其实，这句话跟吃饭的关系不大，它是一种打招呼的方法。以前生活很困难，好容易才能吃上一顿饱饭，所以人们见面先关心对方吃了没有。后来，生活好了，这句口头禅却留了下来。它不仅表示客气，而且包含着关心和爱护。有一次我生病了，邻居奶奶敲开门，第一句话就是：“孩子，吃饭了吗？”那时候我顿时觉得心里很温暖。幸亏有这样的邻居，我在外地才不觉得孤独。|Người Việt gặp nhau hay hỏi: "Ăn cơm chưa?" Bạn nước ngoài mới đến thấy lạ: lẽ nào họ đều muốn mời tôi ăn cơm? Thực ra câu này không liên quan mấy đến chuyện ăn, nó là một cách chào. Ngày trước cuộc sống khó khăn, vất vả lắm mới được bữa no, nên gặp nhau người ta quan tâm trước hết là đã ăn chưa. Về sau đời sống khá lên, câu cửa miệng ấy vẫn còn. Nó không chỉ là phép lịch sự mà còn chứa đựng sự quan tâm. Có lần tôi ốm, bà hàng xóm gõ cửa, câu đầu tiên là: "Cháu ơi, ăn cơm chưa?" Lúc ấy lòng tôi bỗng thấy ấm áp. May có hàng xóm như vậy, ở xa nhà tôi mới không thấy cô đơn.

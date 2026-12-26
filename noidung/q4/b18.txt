@@ -1,0 +1,75 @@
+# 18|寒假你打算去哪儿旅行|Nghỉ đông bạn định đi du lịch ở đâu
+s: Đại từ nghi vấn dùng linh hoạt; 先…再…然后…最后…; 除了…以外
+g: Dùng 谁, 什么, 哪儿, 怎么 với nghĩa "ai cũng, gì cũng"
+g: Lập kế hoạch du lịch
+V
+饿|t|đói (ngạ)
+渴|t|khát (khát)
+好吃|t|ngon (hảo ngật)
+放假|lh|nghỉ lễ, nghỉ học (phóng giả)
+寒假|d|nghỉ đông (hàn giả)
+外地|d|nơi khác, tỉnh khác (ngoại địa)
+零下|d|âm (độ) (linh hạ)
+冰灯|d|đèn băng (băng đăng)
+冰雕|d|tượng băng (băng điêu)
+开玩笑|lh|nói đùa
+计划|dđ|kế hoạch (kế hoạch)
+船|d|thuyền, tàu (thuyền)
+游览|đ|tham quan du lịch (du lãm)
+天堂|d|thiên đường (thiên đường)
+山水|d|sơn thủy (sơn thủy)
+天下|d|thiên hạ (thiên hạ)
+少数民族|d|dân tộc thiểu số (thiểu số dân tộc)
+风俗|d|phong tục (phong tục)
+路线|d|lộ trình, tuyến đường (lộ tuyến)
+考察|đ|khảo sát (khảo sát)
+长江|r|Trường Giang
+苏州|r|Tô Châu
+杭州|r|Hàng Châu
+云南|r|Vân Nam
+桂林|r|Quế Lâm
+哈尔滨|r|Cáp Nhĩ Tân
+G Đại từ nghi vấn chỉ "tất cả"|谁 / 什么 / 哪儿 / 怎么 + 都 / 也 + …
+> "Ai cũng, gì cũng, đâu cũng". Dạng phủ định: …都不 / …也没.
+春节的时候，哪儿都很热闹。|Dịp Tết, đâu cũng náo nhiệt.
+我什么都不想吃。|Tôi chẳng muốn ăn gì cả.
+G Đại từ nghi vấn lặp lại|Vế 1: 谁 / 什么 / 哪儿…，(就) vế 2: 谁 / 什么 / 哪儿…
+> Hai đại từ giống nhau chỉ cùng một người, vật, nơi: "… gì thì … nấy".
+你想去哪儿就去哪儿。|Bạn muốn đi đâu thì đi đó.
+什么好吃吃什么。|Cái gì ngon thì ăn cái đó.
+G Trình tự nhiều bước|先…，再 / 又…，然后…，最后…
+> 再 dùng cho việc chưa xảy ra, 又 dùng cho việc đã xảy ra.
+我们先去苏州，再去杭州，然后去云南，最后回北京。|Chúng tôi đi Tô Châu trước, rồi đến Hàng Châu, sau đó đi Vân Nam, cuối cùng về Bắc Kinh.
+D Đi ăn
+大卫|我又饿又渴，咱们去哪儿吃饭？|Mình vừa đói vừa khát, chúng mình đi ăn ở đâu?
+小雨|哪儿近就去哪儿吧，学校旁边那家怎么样？|Chỗ nào gần thì đến chỗ đó, quán cạnh trường thế nào?
+大卫|行。你想吃什么？|Được. Bạn muốn ăn gì?
+小雨|随便，你点什么，我就吃什么。|Gì cũng được, bạn gọi món gì mình ăn món đó.
+大卫|那我可点最辣的了！开玩笑，我点几个你爱吃的。|Thế mình gọi món cay nhất nhé! Đùa thôi, mình gọi mấy món bạn thích.
+D Kế hoạch nghỉ đông
+阿兰|快放寒假了，你打算去哪儿旅行？|Sắp nghỉ đông rồi, bạn định đi du lịch ở đâu?
+安娜|我想去哈尔滨看冰灯。你呢？|Mình muốn đi Cáp Nhĩ Tân xem đèn băng. Còn bạn?
+阿兰|那儿零下二三十度，我可受不了！我怕冷，想去南方。|Ở đó âm hai ba mươi độ, mình không chịu nổi! Mình sợ lạnh, muốn đi miền Nam.
+安娜|你计划走什么路线？|Bạn dự định đi tuyến nào?
+阿兰|先坐船游览长江，再去桂林，然后去云南，看看少数民族的风俗，最后从那儿坐飞机回来。|Trước tiên đi thuyền ngắm Trường Giang, rồi đến Quế Lâm, sau đó đi Vân Nam xem phong tục dân tộc thiểu số, cuối cùng bay từ đó về.
+安娜|听起来真不错！|Nghe hay thật!
+R Du lịch ở Trung Quốc
+中国很大，什么季节都有好玩儿的地方。|Trung Quốc rất rộng, mùa nào cũng có nơi thú vị.
+冬天，北方的哈尔滨有冰灯和冰雕，晚上美极了，谁看了谁都说好。|Mùa đông, Cáp Nhĩ Tân ở miền Bắc có đèn băng và tượng băng, buổi tối đẹp vô cùng, ai xem cũng khen.
+春天可以去苏州和杭州，人们常说：“上有天堂，下有苏杭。”|Mùa xuân có thể đến Tô Châu và Hàng Châu, người ta hay nói: "Trên có thiên đường, dưới có Tô Hàng."
+桂林的山水也非常有名，人们说：“桂林山水甲天下。”|Sơn thủy Quế Lâm cũng rất nổi tiếng, người ta nói: "Sơn thủy Quế Lâm nhất thiên hạ."
+要是对少数民族的风俗感兴趣，可以去云南。|Nếu hứng thú với phong tục dân tộc thiểu số thì có thể đi Vân Nam.
+你喜欢什么地方，就去什么地方，不过最好先做一个计划。|Bạn thích nơi nào thì đến nơi đó, nhưng tốt nhất nên lập kế hoạch trước.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D2|Vì sao A Lan không đi Cáp Nhĩ Tân?|quá xa|*sợ lạnh|quá đắt
+?@D2|Điểm cuối cùng trong chuyến đi của A Lan là đâu?|Trường Giang|Quế Lâm|*Vân Nam
+?@R1|"Trên có thiên đường, dưới có …"|Quế Lâm|*Tô Châu, Hàng Châu|Vân Nam
+X read|Chọn câu đúng
+?|Ai cũng thích anh ấy.|*谁都喜欢他。|都谁喜欢他。|谁喜欢都他。
+?|Bạn thích cái nào thì mua cái đó.|你喜欢哪个买。|*你喜欢哪个就买哪个。|你哪个喜欢就买那个哪。
+?|Tôi chẳng đi đâu cả.|我都不去哪儿。|*我哪儿都不去。|我不去都哪儿。
+X write|Điền từ
+_我们先去上海，___去杭州，最后回北京。|再;然后
+_谁知道___回答。|谁
+_你想怎么做就___做。|怎么
+E Lập kế hoạch du lịch 7 ngày và viết lại (8 câu, dùng 先…再…然后…最后…).|今年寒假我打算去旅行一个星期。我先坐火车去顺化，在那儿玩儿两天，参观古代的建筑。再从顺化坐汽车去会安，听说那儿的晚上到处都挂着灯笼，非常漂亮。然后我想去岘港看海，在那儿休息两天，哪儿好玩儿就去哪儿。最后从岘港坐飞机回河内。这条路线不太远，也不太贵。你想跟我一起去吗？|Nghỉ đông năm nay tôi định đi du lịch một tuần. Trước tiên tôi đi tàu hỏa đến Huế, chơi hai ngày, tham quan kiến trúc cổ. Rồi từ Huế đi ô tô đến Hội An, nghe nói buổi tối ở đó đâu đâu cũng treo đèn lồng, rất đẹp. Sau đó tôi muốn đến Đà Nẵng ngắm biển, nghỉ hai ngày, chỗ nào vui thì đến chỗ đó. Cuối cùng bay từ Đà Nẵng về Hà Nội. Tuyến này không xa lắm, cũng không đắt lắm. Bạn có muốn đi cùng tôi không?

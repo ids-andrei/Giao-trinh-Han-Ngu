@@ -1,0 +1,82 @@
+# 24|我想学太极拳|Tôi muốn học Thái cực quyền
+s: Động từ năng nguyện 会, 能, 可以, 想, 要; xin nghỉ học
+g: Phân biệt 会, 能, 可以
+g: Đăng ký lớp học, xin nghỉ ốm
+g: Hỏi nguyên nhân với 怎么
+V
+会|nn|biết (nhờ học); sẽ (hội)
+能|nn|có thể, có khả năng (năng)
+要|nn|phải, muốn (yếu)
+太极拳|d|Thái cực quyền (thái cực quyền)
+打|đ|đánh, chơi (đả)
+下|d|sau, tới (hạ)
+报名|lh|đăng ký, ghi danh (báo danh)
+开始|đ|bắt đầu (khai thủy)
+再|p|lại, nữa (tái)
+遍|l|lần, lượt (từ đầu đến cuối) (biến)
+懂|đ|hiểu (đổng)
+舒服|t|dễ chịu (thư phục)
+意思|d|ý nghĩa (ý tứ)
+次|l|lần (thứ)
+小时|d|tiếng đồng hồ (tiểu thời)
+请假|lh|xin nghỉ (thỉnh giả)
+头疼|t|đau đầu (đầu đông)
+头|d|đầu (đầu)
+疼|t|đau (đông)
+发烧|lh|sốt (phát thiêu)
+可能|p|có lẽ, có thể (khả năng)
+咳嗽|đ|ho (khái thấu)
+感冒|dđ|cảm cúm (cảm mạo)
+看病|lh|khám bệnh (khán bệnh)
+病|dđ|bệnh; bị ốm (bệnh)
+开车|lh|lái xe (khai xa)
+游泳|lh|bơi (du vịnh)
+停车|lh|đỗ xe (đình xa)
+抽烟|lh|hút thuốc (trừu yên)
+G 会, 能, 可以|会 (học mà biết) · 能 (đủ khả năng, điều kiện) · 可以 (được phép)
+> 会: kỹ năng học được. 能: khả năng, điều kiện, mức độ cụ thể. 可以: cho phép; cũng dùng cho khả năng. Không được phép: 不能 / 不可以.
+我会游泳。|Tôi biết bơi.
+他一个小时能写两百个汉字。|Một tiếng anh ấy viết được 200 chữ Hán.
+这儿可以停车吗？|Ở đây đỗ xe được không?
+这儿不能抽烟。|Ở đây không được hút thuốc.
+G 想 và 要|想 (muốn, ý định) · 要 (muốn mạnh, cần phải)
+> Phủ định của cả hai khi nghĩa là "muốn" đều là <b>不想</b>. 不要 = đừng.
+我想学太极拳。|Tôi muốn học Thái cực quyền.
+我要去医院看病。|Tôi phải đi bệnh viện khám.
+G 怎么 hỏi nguyên nhân|怎么 + 没 / 不 + động từ？
+> "Sao lại …?", tỏ ý ngạc nhiên. Khác 怎么 + động từ (hỏi cách làm).
+你怎么没来上课？|Sao bạn không đến lớp?
+大卫怎么不说话？|Sao David không nói gì?
+G 再 + động từ + số lần|再 + động từ + 一遍 / 一次
+> 再 chỉ hành động lặp lại trong tương lai.
+请您再说一遍。|Xin thầy nói lại một lần nữa.
+D Đăng ký học Thái cực quyền
+大卫|听说你会打太极拳，是吗？|Nghe nói bạn biết đánh Thái cực quyền, phải không?
+小雨|会一点儿。你想学吗？|Biết một chút. Bạn muốn học à?
+大卫|想学。学校有太极拳班吗？|Muốn chứ. Trường có lớp Thái cực quyền không?
+小雨|有，下星期一开始上课。你可以去报名。|Có, thứ hai tuần sau bắt đầu học. Bạn có thể đi đăng ký.
+大卫|老师，现在可以报名吗？|Thưa thầy, bây giờ đăng ký được không ạ?
+老师|可以。每星期一、三、五下午上课，一次一个小时。|Được. Chiều thứ hai, tư, sáu hằng tuần học, mỗi lần một tiếng.
+大卫|对不起，我没听懂，您能再说一遍吗？|Xin lỗi, em nghe chưa hiểu, thầy nói lại một lần nữa được không ạ?
+D Xin nghỉ
+老师|阿兰怎么没来上课？|Sao A Lan không đi học?
+小雨|老师，她让我给她请假。她今天有点儿不舒服，不能来上课。|Thưa thầy, bạn ấy nhờ em xin nghỉ. Hôm nay bạn ấy hơi khó chịu, không đi học được.
+老师|她怎么了？|Em ấy làm sao?
+小雨|她头疼、发烧，还咳嗽，可能感冒了。|Bạn ấy đau đầu, sốt, còn ho nữa, có lẽ bị cảm.
+老师|让她去医院看病吧。|Bảo em ấy đi bệnh viện khám đi.
+小雨|好，下课以后我跟她一起去。|Vâng, tan học em sẽ đi cùng bạn ấy.
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|Lớp Thái cực quyền học khi nào?|sáng thứ hai, tư, sáu|*chiều thứ hai, tư, sáu|chiều thứ ba, năm
+?@D1|Mỗi buổi học bao lâu?|nửa tiếng|*một tiếng|hai tiếng
+?@D2|Vì sao A Lan nghỉ học?|đi du lịch|*bị ốm|ngủ dậy muộn
+?@D2|Ai xin nghỉ giúp A Lan?|*Tiểu Vũ|David|mẹ
+X read|Chọn 会 / 能 / 可以
+?|我不___开车，我没学过。|*会|可以|能
+?|请问，我___坐这儿吗？|会|*可以|要
+?|他病了，今天不___来上课。|会|*能|想
+?|你___说英语吗？ (đã học chưa)|*会|可以|要
+X read|怎么 trong câu hỏi gì?
+?|你怎么没吃饭？|*nguyên nhân|cách thức
+?|这个菜怎么做？|nguyên nhân|*cách thức
+?|他怎么不高兴？|*nguyên nhân|cách thức
+E Viết một tờ giấy xin nghỉ học vì ốm (4–5 câu).|王老师：您好！我今天头疼、发烧，还有点儿咳嗽，可能感冒了。我要去医院看病，不能去上课，想请一天假。谢谢老师！学生：阿兰|Thầy Vương: Em chào thầy! Hôm nay em đau đầu, sốt, còn hơi ho, có lẽ bị cảm. Em phải đi bệnh viện khám, không đi học được, xin phép nghỉ một ngày. Cảm ơn thầy! Học sinh: A Lan

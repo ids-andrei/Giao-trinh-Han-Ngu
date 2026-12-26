@@ -1,0 +1,75 @@
+# 5|回头再说|Để rồi hãy nói sau
+s: 再说, 其实, 实在, 至于, 用得着 / 用不着; khẩu ngữ khách sáo
+g: Hiểu lời nói khách sáo của người Trung Quốc
+g: Dùng 其实, 实在, 至于
+V
+回头|p|lát nữa, sau này (hồi đầu)
+再说|n|hãy hay; vả lại (tái thuyết)
+其实|p|thực ra (kỳ thực)
+地道|t|chuẩn, chính gốc (địa đạo)|dì dao
+名片|d|danh thiếp (danh phiến)
+几乎|p|hầu như (cơ hồ)
+实在|p|quả thực (thực tại)
+太太|d|vợ, bà (thái thái)
+付|đ|trả (tiền) (phó)
+价钱|d|giá tiền (giá tiền)
+至于|g|còn về (chí ư)
+推辞|đ|từ chối khéo (thôi từ)
+温暖|t|ấm áp (ôn noãn)
+等待|đ|chờ đợi (đẳng đãi)
+熟悉|t|quen thuộc (thục tất)|shú xi
+主动|t|chủ động (chủ động)
+打招呼|lh|chào hỏi
+理|đ|để ý đến (lý)
+犹豫|t|do dự (do dự)
+打交道|lh|giao thiệp
+顺路|t|tiện đường (thuận lộ)
+没准儿|p|có khi, không chừng
+愣|đ|ngẩn người (lăng)|lèng
+日子|d|ngày tháng (nhật tử)
+奇怪|t|kỳ lạ (kỳ quái)
+珍惜|đ|trân trọng (trân tích)
+用不着|c|không cần|yòng bu zháo
+客气|t|khách sáo (khách khí)
+G 再说|① để … rồi hãy tính · ② vả lại
+> Cuối câu: tạm gác lại. Đầu vế: bổ sung thêm lý do.
+这件事不着急，回头再说吧。|Việc này không gấp, để sau hãy nói.
+太晚了，别去了，再说你也累了。|Muộn quá rồi, đừng đi nữa, vả lại bạn cũng mệt rồi.
+G 其实 và 实在|其实: thực ra (sự thật khác điều tưởng) · 实在: quả thực (nhấn mạnh mức độ)
+> 其实 nêu sự thật; 实在 tăng cường khẳng định.
+看起来他很年轻，其实已经四十多岁了。|Trông anh ấy rất trẻ, thực ra đã hơn bốn mươi.
+对不起，我实在没有时间。|Xin lỗi, tôi quả thực không có thời gian.
+G 至于|至于 + chủ đề mới，…
+> "Còn về …", chuyển sang khía cạnh khác của câu chuyện.
+我们决定去旅行，至于去哪儿，还没商量好。|Chúng tôi quyết định đi du lịch, còn đi đâu thì chưa bàn xong.
+G 用得着 / 用不着|用不着 + động từ
+> "Cần / không cần". Khẩu ngữ, gần với 不用.
+这么近，用不着坐车。|Gần thế này, không cần đi xe.
+R Để rồi hãy nói sau
+刚来中国的时候，我常常误会中国人的客气话。|Lúc mới đến Trung Quốc, tôi hay hiểu lầm lời khách sáo của người Trung Quốc.
+有一次，我在路上遇到了熟悉的张先生，他主动跟我打招呼：“去哪儿啊？”|Có lần tôi gặp ông Trương quen biết trên đường, ông chủ động chào: "Đi đâu đấy?"
+我觉得很奇怪：我去哪儿跟他有什么关系？其实，这只是打招呼的一种说法。|Tôi thấy lạ: tôi đi đâu thì liên quan gì đến ông? Thực ra đó chỉ là một cách chào.
+还有一次，我在饭馆遇到一位新认识的朋友，他说：“有空儿到我家来玩儿吧！”|Lần khác, tôi gặp một người bạn mới quen ở quán ăn, anh nói: "Rảnh đến nhà tôi chơi nhé!"
+我马上问：“好啊，几点去？”他愣了一下，说：“这……回头再说吧。”|Tôi hỏi ngay: "Hay quá, mấy giờ đến?" Anh ngẩn ra một lúc rồi nói: "Cái này… để sau hãy nói."
+等了很多日子，他也没给我打电话。|Đợi nhiều ngày, anh ấy cũng không gọi cho tôi.
+后来，一位老师告诉我：“‘回头再说’多半是客气话，用不着一直等。”|Về sau một thầy giáo bảo tôi: "'Để sau hãy nói' phần nhiều là lời khách sáo, không cần đợi mãi."
+至于那位张先生，后来几乎成了我最好的中国朋友。|Còn về ông Trương, sau này gần như trở thành người bạn Trung Quốc thân nhất của tôi.
+上个月我生病了，他和太太顺路来看我，还带来了热汤，我实在很感动。|Tháng trước tôi ốm, ông cùng vợ tiện đường đến thăm, còn mang canh nóng, tôi thật sự rất cảm động.
+跟人打交道，语言很重要，更重要的是那颗温暖的心。|Giao thiệp với người khác, ngôn ngữ rất quan trọng, quan trọng hơn là tấm lòng ấm áp.
+D Ai trả tiền
+张先生|今天我请客，你别推辞。|Hôm nay tôi mời, anh đừng từ chối.
+大卫|那怎么行？上次就是您付的钱。|Thế sao được? Lần trước là ông trả tiền rồi.
+张先生|别客气，下次再说。|Đừng khách sáo, lần sau hãy tính.
+大卫|这儿的菜实在太好吃了，味道很地道。|Món ở đây quả thực ngon quá, vị rất chuẩn.
+张先生|没准儿你比我还了解中国菜呢！|Không chừng anh còn hiểu món Trung Quốc hơn tôi đấy!
+X listen|Nghe bài đọc và hội thoại, chọn đáp án
+?@R1|"去哪儿啊？" trong bài thực ra là gì?|câu hỏi tò mò|*một cách chào hỏi|lời mời
+?@R1|"回头再说" phần nhiều có nghĩa gì?|*lời khách sáo, không hẹn cụ thể|quay đầu lại nói|sẽ gọi điện ngay
+?@R1|Ông Trương làm gì khi tác giả ốm?|gọi điện|*đến thăm, mang canh nóng|đưa đi viện
+?@D1|Lần trước ai trả tiền?|David|*ông Trương|mỗi người một nửa
+X read|Chọn từ thích hợp
+?|大家都说这个菜辣，___一点儿也不辣。|*其实|实在|至于
+?|对不起，我___想不起来了。|其实|*实在|至于
+?|他会来的，___什么时候来，我不知道。|其实|再说|*至于
+?|别买了，太贵，___我们也不需要。|*再说|至于|回头
+E Kể một lần bạn hiểu lầm lời nói của người khác vì khác văn hóa (8–10 câu).|刚开始跟中国朋友打交道的时候，我常常误会他们的意思。有一次，我穿了一件新衣服，中国同学说：“真漂亮！哪儿买的？多少钱？”我愣了一下，觉得很奇怪，心想：她为什么问价钱？其实，她只是想跟我聊聊天儿。还有一次，我夸她汉字写得好，她却说：“哪里，哪里。”我以为她问我哪里写得好，就认真地说：“这里，这里！”大家都笑了，我实在不好意思。至于现在，我已经很熟悉这些说法了，再也不会误会了。|Lúc mới giao thiệp với bạn Trung Quốc, tôi hay hiểu lầm ý họ. Có lần tôi mặc áo mới, bạn Trung Quốc nói: "Đẹp quá! Mua ở đâu? Bao nhiêu tiền?" Tôi ngẩn ra, thấy lạ, nghĩ: sao lại hỏi giá? Thực ra bạn ấy chỉ muốn trò chuyện. Lần khác, tôi khen bạn viết chữ đẹp, bạn lại nói: "哪里，哪里 (đâu có)." Tôi tưởng bạn hỏi đẹp ở chỗ nào, bèn nghiêm túc nói: "Chỗ này, chỗ này!" Mọi người đều cười, tôi thật sự ngượng. Còn bây giờ tôi đã rất quen những cách nói này, không hiểu lầm nữa.

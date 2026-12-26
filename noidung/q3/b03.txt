@@ -1,0 +1,80 @@
+# 3|冬天快要到了|Mùa đông sắp đến rồi
+s: 了 chỉ sự thay đổi; 要…了, 快要…了, 就要…了
+g: Nói tình huống đã khác trước
+g: Nói việc sắp xảy ra
+V
+滑冰|lh|trượt băng (hoạt băng)
+滑雪|lh|trượt tuyết (hoạt tuyết)
+爱|đ|yêu, thích (ái)
+家乡|d|quê hương (gia hương)
+有名|t|nổi tiếng (hữu danh)
+风景|d|phong cảnh (phong cảnh)
+区|d|khu, vùng (khu)
+旅游|dđ|du lịch (lữ du)
+尤其|p|nhất là, đặc biệt là (vưu kỳ)
+凉快|t|mát mẻ (lương khoái)
+避暑|lh|nghỉ mát, tránh nóng (tị thử)
+靠|đ|dựa vào (kháo)
+经营|đ|kinh doanh (kinh doanh)
+发财|lh|phát tài (phát tài)
+树|d|cây (thụ)
+树叶|d|lá cây (thụ diệp)
+落|đ|rơi, rụng (lạc)|luò
+红叶|d|lá đỏ (hồng diệp)
+捡|đ|nhặt (kiểm)
+着急|t|sốt ruột, lo lắng (trước cấp)|zháo jí
+表|d|đồng hồ (biểu)
+坏|t|hỏng, xấu (hoại)
+停|đ|dừng (đình)
+电池|d|pin (điện trì)
+该|nn|nên, đến lượt (cai)
+迟到|đ|đến muộn (trì đáo)
+好事|d|việc tốt (hảo sự)
+母亲|d|mẹ (mẫu thân)
+父亲|d|bố (phụ thân)
+结婚|lh|kết hôn (kết hôn)
+离婚|lh|ly hôn (ly hôn)
+未婚妻|d|vợ chưa cưới (vị hôn thê)
+将来|d|tương lai (tương lai)
+G 了 chỉ sự thay đổi|Tính từ / danh từ / 不 + động từ … + 了
+> 了 cuối câu báo tình huống <b>đã khác trước</b>: trước chưa thế, nay đã thế.
+天气冷了，树叶红了。|Trời đã lạnh, lá cây đã đỏ.
+我二十岁了。|Tôi 20 tuổi rồi.
+他不去滑冰了。|Anh ấy không đi trượt băng nữa.
+G Sắp xảy ra|要 / 快要 / 就要 + động từ + 了
+> "Sắp … rồi". Có thời gian cụ thể đứng trước thì chỉ dùng <b>就要…了</b>, không dùng 快要.
+冬天快要到了。|Mùa đông sắp đến rồi.
+我哥哥下个月就要结婚了。|Tháng sau anh trai tôi kết hôn rồi.
+要下雨了，快走吧。|Sắp mưa rồi, đi nhanh thôi.
+G 该…了|该 + (người) + động từ + 了
+> "Đến lúc phải …", "đến lượt …".
+十一点了，该睡觉了。|11 giờ rồi, đến lúc đi ngủ rồi.
+D Lá đỏ|Trên đồi cuối thu.
+安娜|你看，树叶都红了，真漂亮！|Bạn xem, lá cây đỏ hết rồi, đẹp quá!
+阿明|是啊，秋天来了，冬天快要到了。|Ừ, mùa thu đến rồi, mùa đông sắp tới rồi.
+安娜|我喜欢冬天，冬天可以滑冰、滑雪。|Mình thích mùa đông, mùa đông được trượt băng, trượt tuyết.
+阿明|我不会滑冰，我更喜欢秋天。来，咱们捡几片红叶吧。|Mình không biết trượt băng, mình thích mùa thu hơn. Nào, chúng mình nhặt vài chiếc lá đỏ đi.
+安娜|哎呀，几点了？我的表停了。|Ôi, mấy giờ rồi? Đồng hồ của mình chết rồi.
+阿明|快五点了。是不是电池没电了？|Gần 5 giờ rồi. Có phải hết pin không?
+安娜|可能。该回去了，我五点半有课，别迟到了。|Có lẽ thế. Phải về thôi, 5 rưỡi mình có tiết, đừng để đến muộn.
+R Quê hương thay đổi
+小龙的家乡在南方，那儿的风景非常有名。|Quê Tiểu Long ở miền Nam, phong cảnh ở đó rất nổi tiếng.
+以前那儿的人很穷，现在那儿成了旅游区，生活好了。|Trước đây người ở đó rất nghèo, bây giờ nơi đó thành khu du lịch, đời sống khá lên rồi.
+尤其是夏天，山上很凉快，来避暑的人特别多。|Nhất là mùa hè, trên núi rất mát, người đến nghỉ mát đặc biệt đông.
+有的人家靠经营小旅馆发财了。|Có nhà nhờ kinh doanh nhà nghỉ nhỏ mà phát tài.
+小龙的哥哥也有一个旅馆，明年春天他就要结婚了。|Anh trai Tiểu Long cũng có một nhà nghỉ, mùa xuân sang năm anh ấy sẽ kết hôn.
+父亲和母亲都很高兴，也不为他的将来着急了。|Bố và mẹ đều rất vui, cũng không còn lo cho tương lai của anh ấy nữa.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Đồng hồ của Anna bị sao?|chạy nhanh|*chết, có lẽ hết pin|bị mất
+?@D1|A Minh thích mùa nào hơn?|*mùa thu|mùa đông|mùa hè
+?@R1|Khi nào anh trai Tiểu Long kết hôn?|mùa hè năm nay|*mùa xuân sang năm|tháng sau
+X read|Chọn câu đúng
+?|Ngày mai anh ấy về nước rồi.|他明天快要回国了。|*他明天就要回国了。|他明天要了回国。
+?|Tôi không hút thuốc nữa.|我没抽烟了。|*我不抽烟了。|我不了抽烟。
+?|Đến lúc dậy rồi.|*该起床了。|起床该了。|该了起床。
+?|Trời lạnh rồi (trước đó chưa lạnh).|天气冷。|*天气冷了。|天气是冷。
+X write|Điền từ
+_火车快___开了，快上车！|要
+_他下星期___要考试了。|就
+_十二点了，___吃午饭了。|该
+E Kể những thay đổi của bạn hoặc quê bạn trong mấy năm gần đây (6 câu, dùng 了).|我的家乡变化很大。以前那儿没有大路，现在有了；以前很少有人去旅游，现在每年夏天人都很多。父亲和母亲老了，不工作了。我也二十岁了，明年就要大学毕业了。将来我想回家乡工作。|Quê tôi thay đổi rất nhiều. Trước đây ở đó không có đường lớn, nay có rồi; trước ít người đến du lịch, nay hè nào cũng đông. Bố mẹ già rồi, không làm việc nữa. Tôi cũng 20 tuổi rồi, sang năm sẽ tốt nghiệp đại học. Sau này tôi muốn về quê làm việc.

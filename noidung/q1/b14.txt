@@ -1,0 +1,79 @@
+# 14|你的车是新的还是旧的|Xe của bạn mới hay cũ
+s: Câu vị ngữ chủ vị; câu hỏi lựa chọn 还是; câu hỏi tỉnh lược 呢
+p: 124–136
+g: Hỏi thăm sức khỏe, công việc gần đây
+g: Đặt câu hỏi lựa chọn với 还是
+g: Phân biệt 还是 và 有点儿 / 一点儿
+V
+好久|d|đã lâu (hảo cửu)
+马马虎虎|t|tàm tạm, bình thường
+最近|d|gần đây (tối cận)
+刚|p|vừa, mới (cương)
+开学|lh|khai giảng (khai học)
+开|đ|mở, bắt đầu (khai)
+有点儿|p|hơi, có chút (không vừa ý)
+点儿|l|một chút
+还是|n|hay là (hoàn thị)
+咖啡|d|cà phê
+杯|l|cốc, ly (bôi)
+车|d|xe (xa)
+自行车|d|xe đạp (tự hành xa)
+汽车|d|ô tô (khí xa)
+摩托车|d|xe máy
+出租车|d|xe taxi
+颜色|d|màu sắc (nhan sắc)
+蓝|t|xanh lam (lam)
+辆|l|chiếc (xe) (lượng)
+啊|th|à, ồ
+累|t|mệt (lụy)
+饿|t|đói (ngạ)
+渴|t|khát (khát)
+冷|t|lạnh (lãnh)
+绿|t|xanh lá (lục)
+黄|t|vàng (hoàng)
+骑|đ|cưỡi, đi (xe đạp, xe máy) (kỵ)
+G Câu vị ngữ chủ vị|A + (B + tính từ)
+> "A thì B thế nào": chủ ngữ lớn + cụm chủ vị. Rất hay dùng để nói về sức khỏe, công việc.
+我身体很好。|Tôi sức khỏe rất tốt.
+他最近工作很忙。|Dạo này anh ấy công việc rất bận.
+G Câu hỏi lựa chọn 还是|A + 还是 + B？
+> "A hay B?" dùng trong <b>câu hỏi</b>, không thêm 吗. Với câu 是, lặp lại 是: 是新的还是旧的.
+你喝茶还是喝咖啡？|Bạn uống trà hay uống cà phê?
+你的车是新的还是旧的？|Xe của bạn mới hay cũ?
+G Câu hỏi tỉnh lược 呢|Danh từ + 呢？
+> (1) Không có ngữ cảnh: hỏi "ở đâu". (2) Có ngữ cảnh: "còn … thì sao".
+我的笔呢？|Bút của tôi đâu rồi?
+我很忙，你呢？|Tôi rất bận, còn bạn?
+G 有点儿 + tính từ|有点儿 + tính từ (ý không hài lòng)
+> 有点儿 đứng <b>trước</b> tính từ. Đừng nhầm với (一)点儿 đứng sau động từ: 喝点儿茶 (uống chút trà).
+我有点儿累。|Tôi hơi mệt.
+这个箱子有点儿重。|Cái va li này hơi nặng.
+你喝点儿什么？|Bạn uống chút gì?
+D Lâu rồi không gặp|Giám đốc Quan đến thăm thầy Vương.
+关经理|王老师，好久不见了！您身体好吗？|Thầy Vương, lâu quá không gặp! Thầy có khỏe không?
+王老师|很好，谢谢！您最近工作忙不忙？|Rất khỏe, cảm ơn! Dạo này công việc của anh có bận không?
+关经理|有点儿忙。您呢？|Hơi bận. Còn thầy?
+王老师|刚开学，不太忙。您喝茶还是喝咖啡？|Mới khai giảng, không bận lắm. Anh uống trà hay cà phê?
+关经理|喝杯茶吧。|Cho tôi cốc trà nhé.
+D Xe của mình đâu rồi|Sau giờ học, dưới sân có rất nhiều xe đạp.
+阿兰|我的车呢？|Xe của mình đâu rồi?
+小龙|你的车是什么颜色的？|Xe của bạn màu gì?
+阿兰|绿的。|Màu xanh lá.
+小龙|是新的还是旧的？|Mới hay cũ?
+阿兰|旧的。|Cũ.
+小龙|那辆绿的是不是你的？|Chiếc xanh lá kia có phải của bạn không?
+阿兰|啊{à}，是我的，谢谢你！|A, đúng là của mình rồi, cảm ơn bạn!
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|Giám đốc Quan dạo này thế nào?|không bận|*hơi bận|rất mệt
+?@D1|Giám đốc Quan uống gì?|*trà|cà phê|nước
+?@D2|Xe của A Lan thế nào?|xanh lam, mới|xanh lá, mới|*xanh lá, cũ
+X read|Chọn câu đúng
+?|Bạn là học sinh hay thầy giáo?|你是学生还是老师吗？|*你是学生还是老师？|你是学生和老师？
+?|Tôi hơi đói.|我饿有点儿。|*我有点儿饿。|我一点儿饿。
+?|Mẹ tôi sức khỏe rất tốt.|我妈妈是很好身体。|*我妈妈身体很好。|很好身体我妈妈。
+?|Sách của tôi đâu?|*我的书呢？|我的书吗？|呢我的书？
+X write|Dùng 还是 đặt câu hỏi
+_去银行 / 去邮局 → 你去银行___去邮局？|还是
+_红的 / 蓝的 → 你的车是红的___蓝的？|还是是;还是
+_米饭 / 面条儿 → 你吃___？|米饭还是面条儿;米饭还是吃面条儿;米饭还是面条
+E Tả chiếc xe của bạn (màu gì, mới hay cũ, đi đâu bằng xe đó).|我有一辆自行车，是蓝的。我的车不新，有点儿旧，但是很好骑。我骑车去学校。我哥哥有一辆摩托车，他的车是新的。|Tôi có một chiếc xe đạp, màu xanh lam. Xe của tôi không mới, hơi cũ, nhưng rất dễ đi. Tôi đi xe đến trường. Anh trai tôi có một chiếc xe máy, xe của anh ấy mới.

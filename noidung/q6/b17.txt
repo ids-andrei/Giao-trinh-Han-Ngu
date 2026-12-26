@@ -1,0 +1,71 @@
+# 17|再试一次|Thử thêm một lần nữa
+s: 一向 / 一直, 与其…不如…, 否则, 或…或…; câu chuyện về lòng tự tin
+g: Kể một lần vượt qua nỗi sợ
+g: Dùng 与其…不如…, 否则
+V
+一向|p|trước nay vẫn (nhất hướng)
+沉重|t|nặng nề (trầm trọng)
+打击|dđ|đả kích, cú sốc (đả kích)
+证书|d|chứng chỉ (chứng thư)
+招聘|đ|tuyển dụng (chiêu sính)
+广告|d|quảng cáo (quảng cáo)
+学历|d|học lực, bằng cấp (học lịch)
+何况|n|huống hồ (hà huống)
+教案|d|giáo án (giáo án)
+目光|d|ánh mắt (mục quang)
+集中|đ|tập trung (tập trung)
+充分|t|đầy đủ (sung phận)
+紧张|t|căng thẳng (khẩn trương)
+讲台|d|bục giảng (giảng đài)
+开场白|d|lời mở đầu (khai trường bạch)
+转变|đ|chuyển biến (chuyển biến)|zhuǎn biàn
+慌忙|t|vội vàng, hoảng hốt (hoảng mang)
+打退堂鼓|c|rút lui, bỏ cuộc
+与其|n|thà … (còn hơn) (dữ kỳ)
+不如|đ|không bằng (bất như)
+趁早|p|nhân lúc còn sớm (sấn tảo)
+耽误|đ|làm lỡ (đam ngộ)|dān wu
+逃|đ|trốn (đào)
+点头|lh|gật đầu (điểm đầu)
+真诚|t|chân thành (chân thành)
+暖流|d|luồng ấm (noãn lưu)
+否则|n|nếu không thì (phủ tắc)
+面对|đ|đối mặt (diện đối)
+掌声|d|tiếng vỗ tay (chưởng thanh)
+受益|đ|được lợi (thụ ích)
+G 一向 và 一直|一向: thói quen, tính chất từ trước tới nay · 一直: liên tục không ngừng, hoặc "thẳng"
+> 他一向很认真 (tính vốn thế); 我一直等到十点 (chờ suốt).
+他工作一向很认真。|Anh ấy làm việc trước nay rất nghiêm túc.
+我一直等到十点。|Tôi đợi mãi đến 10 giờ.
+G 与其…不如…|与其 + A，不如 + B
+> "Thà B còn hơn A": chọn B.
+与其在家等，不如自己去找。|Thà tự đi tìm còn hơn ngồi nhà đợi.
+G 否则|Yêu cầu / điều kiện，否则 + hậu quả
+> "Nếu không thì …", trang trọng hơn 要不.
+快走吧，否则要迟到了。|Đi nhanh thôi, nếu không sẽ muộn.
+G 何况|A 都 / 也…，何况 + B 呢？
+> "Huống hồ là …".
+老师都不会，何况学生呢？|Thầy còn không biết, huống hồ học sinh?
+R Thử thêm một lần nữa
+我一向是个缺少自信的人，尤其害怕在很多人面前讲话。|Trước nay tôi là người thiếu tự tin, đặc biệt sợ nói trước đông người.
+大学毕业那年，我丢了工作，这对我是一个沉重的打击。|Năm tốt nghiệp đại học tôi mất việc, đó là cú sốc nặng nề với tôi.
+后来，我在报纸上看到一则招聘广告：一所中学招英语老师。|Về sau, tôi thấy trên báo một quảng cáo tuyển dụng: một trường trung học tuyển giáo viên tiếng Anh.
+我有学历，也有教师证书，可是从来没上过讲台，何况要面对五十多个学生！|Tôi có bằng cấp, cũng có chứng chỉ giáo viên, nhưng chưa từng đứng lớp, huống hồ phải đối mặt với hơn năm mươi học sinh!
+试讲那天，我虽然准备得很充分，把教案都背下来了，还是紧张得不得了。|Hôm dạy thử, tuy chuẩn bị rất đầy đủ, thuộc cả giáo án, tôi vẫn căng thẳng vô cùng.
+我走上讲台，几十双眼睛的目光都集中在我身上，我一下子把开场白忘得干干净净。|Tôi bước lên bục giảng, mấy chục đôi mắt đều dồn vào tôi, tôi quên sạch lời mở đầu.
+我心里打起了退堂鼓：与其在这儿出丑，不如趁早逃走，免得耽误学生的时间。|Trong lòng tôi muốn bỏ cuộc: thà trốn sớm còn hơn bẽ mặt ở đây, kẻo lỡ thời gian của học sinh.
+我慌忙说了一声“对不起”，就往门口走。|Tôi vội nói một tiếng "xin lỗi" rồi đi ra cửa.
+“老师，请您再试一次吧！”一个坐在前边的女孩儿站起来，真诚地看着我。|"Thưa thầy, xin thầy thử thêm một lần nữa ạ!" một cô bé ngồi phía trước đứng dậy, chân thành nhìn tôi.
+其他学生也都点着头，教室里响起了热烈的掌声。|Các học sinh khác cũng gật đầu, trong lớp vang lên tiếng vỗ tay nồng nhiệt.
+我感到一股暖流流过全身，重新走上了讲台。那节课，我讲得很成功。|Tôi cảm thấy một luồng ấm chảy khắp người, lại bước lên bục giảng. Tiết học ấy tôi dạy rất thành công.
+如今我已经当了二十年老师，“再试一次”这句话让我一生受益。|Nay tôi đã làm thầy giáo hai mươi năm, câu "thử thêm một lần nữa" khiến tôi được lợi cả đời.
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Tác giả xin làm nghề gì?|phóng viên|*giáo viên tiếng Anh|phiên dịch
+?@R1|Khi lên bục giảng chuyện gì xảy ra?|bị ngã|*quên lời mở đầu|mất giáo án
+?@R1|Điều gì khiến tác giả quay lại?|hiệu trưởng gọi|*lời khích lệ của học sinh|sợ mất lương
+X read|Chọn từ thích hợp
+?|___坐车去，不如走路去。|否则|*与其|何况
+?|你要多穿衣服，___会感冒的。|*否则|何况|与其
+?|这个字中国人都不认识，___我呢？|否则|与其|*何况
+?|从早上到现在，他___在工作。|一向是|*一直|否则
+E Kể một lần bạn suýt bỏ cuộc nhưng đã thử lại (10–12 câu).|我一向很怕水，所以到了二十岁还不会游泳。去年夏天，朋友们劝我去学，我好容易才鼓起勇气报了名。第一天，教练让我们把头放进水里，我紧张得不得了，喝了好几口水。我心里打起了退堂鼓：与其这么痛苦，不如趁早放弃。我刚要走，教练叫住我，真诚地说：“你现在走，以后会更怕水。再试一次吧，否则你会后悔的。”我听了他的话，又回到了水里。一个星期以后，我居然能游二十米了！朋友们都为我鼓掌。从此，每当遇到困难，我都会对自己说：再试一次。连水都不怕了，何况别的事呢？|Trước nay tôi rất sợ nước, nên hai mươi tuổi vẫn chưa biết bơi. Hè năm ngoái, bạn bè khuyên tôi đi học, vất vả lắm tôi mới lấy hết can đảm đăng ký. Ngày đầu, huấn luyện viên bảo chúng tôi úp đầu xuống nước, tôi căng thẳng vô cùng, uống mấy ngụm nước. Trong lòng tôi muốn bỏ cuộc: khổ thế này thà bỏ sớm còn hơn. Tôi vừa định đi thì huấn luyện viên gọi lại, chân thành nói: "Giờ em đi thì sau này càng sợ nước. Thử thêm một lần nữa đi, nếu không em sẽ hối hận." Tôi nghe lời, quay lại xuống nước. Một tuần sau, tôi bơi được hai mươi mét! Bạn bè đều vỗ tay. Từ đó, mỗi khi gặp khó khăn tôi đều tự nhủ: thử thêm một lần nữa. Đến nước còn không sợ, huống hồ chuyện khác?

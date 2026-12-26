@@ -1,0 +1,83 @@
+# 13|请把护照和机票给我|Xin đưa hộ chiếu và vé máy bay cho tôi
+s: Câu chữ 把 (2); thủ tục ở sân bay
+g: Làm thủ tục lên máy bay
+g: Biết khi nào dùng và không dùng 把
+V
+国外|d|nước ngoài (quốc ngoại)
+乘|đ|đi (phương tiện) (thừa)
+办理|đ|làm (thủ tục) (biện lý)
+登机|lh|lên máy bay (đăng cơ)
+手续|d|thủ tục (thủ tục)
+行李|d|hành lý (hành lý)
+托运|đ|ký gửi (thác vận)
+机票|d|vé máy bay (cơ phiếu)
+登机牌|d|thẻ lên máy bay (đăng cơ bài)
+通过|đ|đi qua, thông qua (thông quá)
+安全|t|an toàn (an toàn)
+装|đ|đựng, lắp (trang)
+硬币|d|tiền xu (ngạnh tệ)
+掏|đ|móc ra (đào)
+开关|d|công tắc (khai quan)
+扶手|d|tay vịn (phù thủ)
+空姐|d|tiếp viên hàng không (không thư)
+起飞|đ|cất cánh (khởi phi)
+系|đ|thắt, cài (hệ)|jì
+安全带|d|dây an toàn (an toàn đới)
+插头|d|phích cắm, chốt cài (sáp đầu)
+小心|t|cẩn thận (tiểu tâm)
+杯子|d|cốc (bôi tử)
+洒|đ|đổ, vương vãi (sái)
+称|đ|cân (xưng)|chēng
+零钱|d|tiền lẻ (linh tiền)
+塞|đ|nhét (tắc)|sāi
+感激|đ|cảm kích (cảm kích)
+轻松|t|nhẹ nhõm (khinh tùng)
+G 把 với 给|把 + vật + (động từ) 给 + người
+> Đưa vật cho ai. Có thể nói tắt 把 … 给我.
+请把护照和机票给我。|Xin đưa hộ chiếu và vé máy bay cho tôi.
+他把钱包还给那位老人了。|Anh ấy trả lại ví cho ông cụ rồi.
+G Thành phần sau động từ trong câu 把|了 · bổ ngữ kết quả · bổ ngữ xu hướng · động từ lặp lại · tân ngữ thứ hai
+> Không dùng bổ ngữ khả năng (看得完) hay 过 sau động từ trong câu 把.
+别把杯子里的水洒了。|Đừng làm đổ nước trong cốc.
+你把安全带系上。|Bạn thắt dây an toàn vào.
+G Khi nào không dùng 把|Động từ không tác động: 有, 是, 在, 知道, 觉得, 喜欢, 来, 去, 进, 回…
+> Các động từ này không làm thay đổi vật nên không dùng trong câu 把.
+我知道这件事了。|Tôi biết chuyện này rồi.
+! Sai: <s>我把这件事知道了</s>.
+D Ở quầy thủ tục
+工作人员|您好，请把护照和机票给我。|Xin chào, xin đưa hộ chiếu và vé máy bay cho tôi.
+阿明|给您。我有两件行李要托运。|Đây ạ. Tôi có hai kiện hành lý cần ký gửi.
+工作人员|请把行李放上来称一称。……这是您的登机牌，请拿好。|Xin đặt hành lý lên cân. … Đây là thẻ lên máy bay của anh, xin cầm cẩn thận.
+阿明|请问，从哪儿登机？|Xin hỏi, lên máy bay ở đâu?
+工作人员|先通过安全检查，然后到八号门。|Trước tiên qua kiểm tra an ninh, sau đó đến cửa số 8.
+D Kiểm tra an ninh
+安检员|请把口袋里的东西都掏出来，放在这个盒子里。|Xin lấy hết đồ trong túi ra, đặt vào hộp này.
+阿明|硬币和钥匙也要掏出来吗？|Tiền xu và chìa khóa cũng phải lấy ra ạ?
+安检员|对。请把包打开，这个杯子里装的是什么？|Đúng. Xin mở túi ra, trong cốc này đựng gì?
+阿明|是咖啡，我把它喝了吧。|Cà phê ạ, để tôi uống hết.
+安检员|好，小心别洒了。可以了，把东西收好，请进。|Được, cẩn thận đừng làm đổ. Xong rồi, cất đồ cẩn thận, mời vào.
+R Lần đầu đi máy bay
+第一次乘飞机去国外，奶奶有点儿紧张。|Lần đầu đi máy bay ra nước ngoài, bà hơi căng thẳng.
+上飞机以后，我帮她把行李放好，又把安全带给她系上。|Lên máy bay, tôi giúp bà cất hành lý, rồi thắt dây an toàn cho bà.
+飞机起飞的时候，奶奶紧紧地抓着扶手，把眼睛也闭上了。|Lúc máy bay cất cánh, bà nắm chặt tay vịn, nhắm cả mắt lại.
+一位空姐看见了，走过来，把一杯热水送到她手里，还跟她聊了一会儿。|Một cô tiếp viên nhìn thấy, đi tới, đưa một cốc nước ấm tận tay bà, còn trò chuyện với bà một lúc.
+奶奶慢慢轻松下来，后来还把看书的灯打开，看起报纸来。|Bà dần dần thư giãn, về sau còn bật đèn đọc sách lên, đọc báo.
+下飞机的时候，奶奶拉着空姐的手，感激地说：“谢谢你，姑娘！”|Lúc xuống máy bay, bà nắm tay cô tiếp viên, cảm kích nói: "Cảm ơn cháu, cô gái!"
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|A Minh lên máy bay ở cửa số mấy?|số 2|số 6|*số 8
+?@D2|Trong cốc của A Minh có gì?|nước|*cà phê|trà
+?@R1|Cô tiếp viên đưa cho bà cái gì?|tờ báo|*cốc nước ấm|chăn
+X read|Dùng 把 được hay không?
+?|喜欢 (thích)|dùng được|*không dùng được
+?|关上 (đóng lại)|*dùng được|không dùng được
+?|知道 (biết)|dùng được|*không dùng được
+?|送给 (tặng cho)|*dùng được|không dùng được
+X read|Chọn câu đúng
+?|Hãy đưa thẻ lên máy bay cho tôi xem.|*请把登机牌给我看看。|请给把登机牌我看看。|请登机牌把给我看看。
+?|Anh ấy để vali ở nhà rồi.|他把行李家里放了在。|*他把行李放在家里了。|他放把行李在家里了。
+?|Tôi không tìm thấy hộ chiếu.|我不把护照找到。|*我没找到护照。|我把护照找不到。
+X write|Điền từ
+_我把书___他了。(trả lại cho)|还给
+_请___安全带系上。|把
+_别把水___在衣服上。(làm đổ)|洒
+E Hướng dẫn một người lần đầu đi máy bay các bước ở sân bay (7–8 câu, dùng 把).|第一次坐飞机，不用紧张。到机场以后，先去办理登机手续，把护照和机票给工作人员，把大行李托运了。拿到登机牌以后，要通过安全检查，请把口袋里的手机、钥匙、硬币都掏出来，把包放在机器上。然后找到登机门，准时登机。上飞机以后，把行李放好，把安全带系上，把手机关了，就可以休息了。|Lần đầu đi máy bay không cần căng thẳng. Đến sân bay, trước hết làm thủ tục, đưa hộ chiếu và vé cho nhân viên, ký gửi hành lý lớn. Lấy thẻ lên máy bay rồi thì qua kiểm tra an ninh, lấy hết điện thoại, chìa khóa, tiền xu trong túi ra, đặt túi lên máy. Sau đó tìm cửa ra máy bay, lên máy bay đúng giờ. Lên rồi thì cất hành lý, thắt dây an toàn, tắt điện thoại là có thể nghỉ ngơi.

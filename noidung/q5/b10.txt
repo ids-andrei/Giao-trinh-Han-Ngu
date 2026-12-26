@@ -1,0 +1,71 @@
+# 10|提高自己|Nâng cao bản thân
+s: 弄, 甚至, 从此, 偶然, 却, 即使…也…; chuyện công sở
+g: Nói về công việc, năng lực, thái độ
+g: Dùng 甚至, 即使…也…, 从此
+V
+贸易|d|thương mại (mậu dịch)
+愤怒|t|phẫn nộ (phẫn nộ)
+头儿|d|sếp, người đứng đầu
+弄|đ|làm (nói chung) (lộng)|nòng
+技巧|d|kỹ xảo (kỹ xảo)
+反问|đ|hỏi vặn lại (phản vấn)
+报仇|lh|báo thù (báo thù)
+文件|d|văn bản, hồ sơ (văn kiện)
+熟练|t|thành thạo (thục luyện)
+操作|đ|thao tác (thao tác)
+程序|d|trình tự, chương trình (trình tự)
+甚至|n|thậm chí (thậm chí)
+修理|đ|sửa chữa (tu lý)
+打印机|d|máy in (đả ấn cơ)
+复印机|d|máy photocopy (phức ấn cơ)
+毛病|d|trục trặc, tật (mao bệnh)|máo bìng
+免费|lh|miễn phí (miễn phí)
+出气|lh|trút giận (xuất khí)
+从此|p|từ đó (tòng thử)
+刻苦|t|khắc khổ, chăm chỉ (khắc khổ)
+加班|lh|tăng ca (gia ban)
+偶然|t|ngẫu nhiên (ngẫu nhiên)
+刮目相看|tn|nhìn bằng con mắt khác|guā mù xiāng kàn
+重任|d|trọng trách (trọng nhiệm)
+重视|đ|coi trọng (trọng thị)
+能力|d|năng lực (năng lực)
+态度|d|thái độ (thái độ)
+抱歉|t|xin lỗi (bão khiểm)
+即使|n|dù cho (tức sử)
+G 甚至|A，甚至 + B (mức cao hơn)
+> "Thậm chí", hay đi với 都, 也.
+他忙得很，甚至周末也要加班。|Anh ấy rất bận, thậm chí cuối tuần cũng phải tăng ca.
+G 即使…也…|即使 + giả thiết，也 + kết quả không đổi
+> "Dù có … cũng …". Khác 虽然 (sự thật đã xảy ra).
+即使明天下雨，我们也要去。|Dù mai mưa chúng tôi cũng đi.
+G 从此|Sự việc，从此 + thay đổi lâu dài
+> "Từ đó về sau", luôn nói về quá khứ hoặc bước ngoặt.
+他病了一场，从此开始注意身体了。|Anh ấy ốm một trận, từ đó bắt đầu chú ý sức khỏe.
+G 弄|弄 + bổ ngữ (坏, 好, 清楚, 丢…)
+> Động từ chung trong khẩu ngữ, thay cho động từ cụ thể.
+谁把打印机弄坏了？|Ai làm hỏng máy in rồi?
+R Nâng cao bản thân
+小张在一家贸易公司工作了两年，老板从来不重视他。|Tiểu Trương làm ở một công ty thương mại hai năm, ông chủ chưa bao giờ coi trọng anh.
+一天，他愤怒地对朋友说：“我们头儿一点儿也不把我放在眼里，我要辞职，还要跟他拍桌子！”|Một hôm anh giận dữ nói với bạn: "Sếp tôi chẳng coi tôi ra gì, tôi sẽ xin nghỉ, còn đập bàn với ông ta!"
+朋友反问他：“公司的业务你完全弄清楚了吗？国际贸易的技巧你都学会了吗？”|Người bạn hỏi vặn: "Nghiệp vụ công ty cậu nắm rõ hết chưa? Kỹ năng thương mại quốc tế cậu học hết chưa?"
+“没有。”小张不好意思地说。|"Chưa." Tiểu Trương ngượng ngùng nói.
+“君子报仇，十年不晚。你应该把公司的文件和程序都学会，甚至连怎么修理复印机也学会，然后再辞职。|"Quân tử báo thù, mười năm chưa muộn. Cậu nên học hết hồ sơ và quy trình của công ty, thậm chí cả cách sửa máy photocopy, rồi hãy xin nghỉ.
+你把公司当成免费学习的地方，既出了气，又学到了东西，多好！”|Cậu coi công ty là chỗ học miễn phí, vừa hả giận vừa học được nhiều thứ, tốt biết mấy!"
+小张听从了朋友的建议，从此刻苦学习，即使下班了，也留在办公室里练习。|Tiểu Trương nghe theo lời bạn, từ đó chăm chỉ học, dù tan làm cũng ở lại văn phòng luyện tập.
+一年以后，他们偶然见了面。朋友问：“现在可以拍桌子辞职了吧？”|Một năm sau họ tình cờ gặp nhau. Người bạn hỏi: "Giờ đập bàn xin nghỉ được rồi chứ?"
+小张却笑着说：“最近半年，老板对我刮目相看，不但给我加了工资，还让我担当重任，我已经成了公司的红人了！”|Tiểu Trương lại cười nói: "Nửa năm nay ông chủ nhìn mình bằng con mắt khác, không chỉ tăng lương mà còn giao trọng trách, mình thành người được trọng dụng của công ty rồi!"
+“这我早就想到了，”朋友说，“当初老板不重视你，是因为你能力不足，又不努力学习。”|"Chuyện này mình đoán trước rồi," người bạn nói, "lúc đầu ông chủ không coi trọng cậu là vì năng lực cậu chưa đủ mà lại không chịu học."
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Lúc đầu Tiểu Trương muốn làm gì?|xin tăng lương|*đập bàn xin nghỉ việc|đổi phòng làm việc
+?@R1|Người bạn khuyên thế nào?|nghỉ ngay|xin lỗi sếp|*học hết mọi việc ở công ty rồi hãy nghỉ
+?@R1|Vì sao cuối cùng ông chủ coi trọng Tiểu Trương?|vì anh đập bàn|*vì năng lực anh nâng cao|vì bạn anh nói giúp
+X read|Chọn từ thích hợp
+?|他的手受伤了，___连笔都拿不住。|即使|*甚至|从此
+?|___你不说，我也知道。|*即使|从此|甚至于是
+?|他们吵了一架，___再也没见过面。|即使|偶然|*从此
+?|我是___听到这个消息的。|*偶然|从此|甚至
+X write|Điền từ
+_即使再忙，他___坚持学习汉语。|也;都
+_是谁把我的眼镜___坏了？|弄;摔
+_他的态度很好，老板很重___他。|视
+E Bạn đã hoặc sẽ nâng cao bản thân thế nào trong công việc, học tập? (10 câu)|刚参加工作的时候，我的能力不足，常常把事情弄错，甚至连复印机都不会用。老板虽然没有批评我，但是也不重视我。那时候我很着急，有时候还埋怨公司太累。后来，一位同事对我说：“与其埋怨，不如提高自己。”这句话让我明白了很多。从此，我每天提前半个小时到办公室，学习公司的业务。即使周末，我也去上英语课和电脑课。一年以后，我的工作越来越熟练，老板对我刮目相看，还让我参加了一个重要的计划。我知道，机会不是偶然的，它总是留给努力的人。|Lúc mới đi làm, năng lực tôi chưa đủ, hay làm sai việc, thậm chí máy photocopy cũng không biết dùng. Ông chủ tuy không phê bình nhưng cũng không coi trọng tôi. Hồi đó tôi rất sốt ruột, có lúc còn oán công ty vất vả. Sau, một đồng nghiệp nói: "Thà nâng cao bản thân còn hơn oán trách." Câu ấy khiến tôi hiểu ra nhiều điều. Từ đó, mỗi ngày tôi đến văn phòng sớm nửa tiếng để học nghiệp vụ. Dù cuối tuần tôi cũng đi học tiếng Anh và tin học. Một năm sau, công việc của tôi ngày càng thành thạo, ông chủ nhìn tôi bằng con mắt khác, còn cho tôi tham gia một kế hoạch quan trọng. Tôi biết cơ hội không phải ngẫu nhiên, nó luôn dành cho người cố gắng.

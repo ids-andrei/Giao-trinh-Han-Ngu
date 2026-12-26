@@ -1,0 +1,69 @@
+# 2|汉语不太难|Tiếng Hán không khó lắm
+s: Vận mẫu an en ang eng ong; thanh nhẹ; nửa thanh 3; câu hỏi 吗
+p: 13–18
+g: Phân biệt vần mũi trước (an, en) và mũi sau (ang, eng, ong)
+g: Đọc thanh nhẹ và nửa thanh 3
+g: Hỏi và trả lời với 吗, 很, 不太
+S 🔤 Ngữ âm: vần mũi, thanh nhẹ, nửa thanh 3
+<h3>Vận mẫu mũi</h3>
+<table class="grid-table cmp"><tr><td>an – ang</td><td>[[难 nán]] / [[忙 máng]]; an: đầu lưỡi chạm răng trên; ang: cuống lưỡi nâng lên</td></tr><tr><td>en – eng</td><td>[[很 hěn]] / [[冷 lěng]]; en gần "ân", eng gần "âng"</td></tr><tr><td>ong</td><td>gần "ung": [[红 hóng]] [[东 dōng]]</td></tr></table>
+<h3>Thanh nhẹ</h3>
+<p>Âm tiết đọc nhẹ và ngắn, không ghi dấu: [[妈妈 māma]] [[哥哥 gēge]] [[弟弟 dìdi]] [[好吗 hǎo ma]]</p>
+<h3>Nửa thanh 3</h3>
+<p>Thanh 3 đứng trước thanh 1, 2, 4 hoặc thanh nhẹ chỉ đọc nửa đầu (đi xuống thấp, không lên lại): [[很忙 hěn máng]] [[很大 hěn dà]] [[好吗 hǎo ma]]</p>
+V
+忙|t|bận (mang)
+吗|tr|không? (trợ từ nghi vấn)
+很|p|rất (ngận)
+汉语|d|tiếng Hán, tiếng Trung (Hán ngữ)
+难|t|khó (nan)
+太|p|quá, lắm (thái)
+爸爸|d|bố
+妈妈|d|mẹ
+他|đt|anh ấy, ông ấy (tha)
+她|đt|cô ấy, bà ấy
+男|t|nam (nam)
+哥哥|d|anh trai (ca ca)
+弟弟|d|em trai (đệ đệ)
+妹妹|d|em gái (muội muội)
+G Câu hỏi với 吗|Câu trần thuật + 吗？
+> Thêm 吗 vào cuối câu trần thuật là thành câu hỏi có/không, <b>không đổi trật tự từ</b>.
+你忙吗？|Bạn có bận không?
+汉语难吗？|Tiếng Hán có khó không?
+你爸爸好吗？|Bố bạn khỏe không?
+G Tính từ làm vị ngữ|Chủ ngữ + 很 / 不 / 不太 + tính từ
+> Không dùng 是 trước tính từ. Câu khẳng định thường có 很 (nhiều khi không nhấn mạnh "rất"). 不太 = không … lắm.
+我妈妈很好。|Mẹ tôi rất khỏe.
+哥哥很忙。|Anh trai rất bận.
+汉语不太难。|Tiếng Hán không khó lắm.
+! Sai: <s>他是忙</s>. Đúng: 他很忙。
+D Hỏi thăm|Hai người bạn gặp nhau ở sân trường.
+A|你好！你忙吗？|Chào bạn! Bạn có bận không?
+B|很忙。|Rất bận.
+A|汉语难吗？|Tiếng Hán có khó không?
+B|汉语不难。|Tiếng Hán không khó.
+D Gia đình có khỏe không
+A|你爸爸妈妈好吗？|Bố mẹ bạn khỏe không?
+B|他们很好。|Bố mẹ tôi rất khỏe.
+A|你哥哥忙吗？|Anh trai bạn có bận không?
+B|不太忙。|Không bận lắm.
+X listen|Nghe và chọn âm đúng: n hay ng?
+?难||*nán|náng
+?忙||mán|*máng
+?很||*hěn|hěng
+?冷||lěn|*lěng
+?红||hén|*hóng|háng
+X listen|Nghe hội thoại 2, chọn đáp án
+?@D2|Bố mẹ của B thế nào?|*rất khỏe|rất bận|không khỏe
+?@D2|Anh trai của B thế nào?|rất bận|*không bận lắm|rất khỏe
+X read|Chọn câu đúng
+?|Bạn có bận không?|吗你忙？|*你忙吗？|你吗忙？
+?|Mẹ tôi rất khỏe.|我妈妈是好。|*我妈妈很好。|很好我妈妈。
+?|Không khó lắm.|*不太难。|太不难。|很不太难。
+X write|Điền chữ Hán
+_你忙___？|吗|trợ từ nghi vấn
+_汉语___太难。|不|không … lắm
+_哥哥___忙。|很|rất
+X write|Viết câu trả lời hoặc câu hỏi còn thiếu
+_A: ___ B: 我很忙。|你忙吗|Bạn có bận không?
+_A: 汉语难吗？ B: ___|不太难;汉语不太难|Không khó lắm.

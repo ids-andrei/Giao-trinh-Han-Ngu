@@ -1,0 +1,70 @@
+# 23|网络学校|Trường học trên mạng
+s: 有关 / 关于, 不是…而是…, 通过, 为…而…, 以及; văn thuyết minh
+g: Giới thiệu một phương thức học mới
+g: Dùng 通过, 不是…而是…, 关于
+V
+网络|d|mạng (võng lạc)
+时代|d|thời đại (thời đại)
+网站|d|trang web (võng trạm)
+屏幕|d|màn hình (bình mạc)
+电子邮件|d|thư điện tử (điện tử bưu kiện)
+信息|d|thông tin (tín tức)
+主任|d|chủ nhiệm (chủ nhiệm)
+讨论|đ|thảo luận (thảo luận)
+有关|đ|có liên quan (hữu quan)
+多媒体|d|đa phương tiện (đa môi thể)
+化学|d|hóa học (hóa học)
+物理|d|vật lý (vật lý)
+动画片|d|phim hoạt hình (động họa phiến)|dòng huà piàn
+远程教育|d|giáo dục từ xa (viễn trình giáo dục)
+技能|d|kỹ năng (kỹ năng)
+训练|đ|huấn luyện (huấn luyện)
+包括|đ|bao gồm (bao quát)
+制作|đ|chế tác, làm ra (chế tác)
+软件|d|phần mềm (nhuyễn kiện)
+以及|n|cùng với, và (dĩ cập)
+应有尽有|tn|cần gì có nấy
+随心所欲|tn|tùy theo ý thích
+鼠标|d|chuột máy tính (thử tiêu)
+从事|đ|làm (nghề) (tòng sự)
+自豪|t|tự hào (tự hào)
+经验|d|kinh nghiệm (kinh nghiệm)
+游戏|d|trò chơi (du hí)
+方式|d|phương thức (phương thức)
+增进|đ|tăng thêm (tăng tiến)
+之间|d|giữa (chi gian)
+G 关于 và 有关|关于 + danh từ: đứng đầu câu hoặc làm định ngữ · 有关: định ngữ, vị ngữ (跟…有关)
+> 关于网络的书; 这件事跟你有关.
+关于这个问题，我们明天再讨论。|Về vấn đề này, mai chúng ta bàn tiếp.
+他的工作跟电脑有关。|Công việc của anh ấy liên quan đến máy tính.
+G 不是…而是…|不是 + A，而是 + B
+> "Không phải A mà là B".
+他不是不想来，而是没有时间。|Anh ấy không phải không muốn đến mà là không có thời gian.
+G 通过|通过 + phương tiện / con đường + động từ
+> "Thông qua".
+我们可以通过网络学习汉语。|Chúng ta có thể học tiếng Hán qua mạng.
+G 为…而…|为 + mục đích / nguyên nhân + 而 + động từ / tính từ
+> "Vì … mà …", văn viết.
+他为实现自己的理想而努力。|Anh ấy nỗ lực vì thực hiện lý tưởng của mình.
+R Trường học trên mạng
+在今天这个网络时代，学校不一定要有教室和黑板。|Trong thời đại mạng ngày nay, trường học không nhất thiết phải có lớp và bảng đen.
+有一所特别的学校，它的教室不在大楼里，而是在电脑屏幕上，这就是网络学校。|Có một ngôi trường đặc biệt, lớp học của nó không ở trong tòa nhà mà ở trên màn hình máy tính, đó là trường học trên mạng.
+早晨，教师打开网站，先查看学生们发来的电子邮件，回答有关学习的问题。|Buổi sáng, giáo viên mở trang web, trước hết xem thư điện tử học sinh gửi đến, trả lời các câu hỏi liên quan đến việc học.
+然后，教务主任通过网络跟教师们讨论新的课程。|Sau đó, chủ nhiệm giáo vụ thảo luận chương trình mới với giáo viên qua mạng.
+网络学校的多媒体课非常有意思。|Giờ học đa phương tiện của trường rất thú vị.
+比如化学课，看不见的原子变成了动画片，学生只要点一下鼠标，就能看到它们怎么运动。|Ví dụ giờ hóa, những nguyên tử không nhìn thấy được biến thành phim hoạt hình, học sinh chỉ cần bấm chuột là thấy chúng chuyển động thế nào.
+学校的内容包括语言、数学、物理，以及各种技能训练，应有尽有。|Nội dung của trường bao gồm ngôn ngữ, toán, vật lý và các loại huấn luyện kỹ năng, cần gì có nấy.
+学生可以根据自己的水平制订计划，随心所欲地选择学习时间。|Học sinh có thể tùy trình độ lập kế hoạch, thoải mái chọn thời gian học.
+有人担心，天天面对电脑，学生会感到孤独。|Có người lo rằng ngày nào cũng đối diện máy tính, học sinh sẽ thấy cô đơn.
+为了增进学生之间的了解，学校每年夏天都组织夏令营，大家一起去海边野营、做游戏。|Để tăng sự hiểu biết giữa các học sinh, mỗi mùa hè trường đều tổ chức trại hè, mọi người cùng ra biển cắm trại, chơi trò chơi.
+一位从事远程教育的老师自豪地说：“我们不是要代替普通学校，而是要为更多的人打开一扇{shàn}门。”|Một thầy giáo làm giáo dục từ xa tự hào nói: "Chúng tôi không phải muốn thay thế trường học bình thường, mà là muốn mở ra một cánh cửa cho nhiều người hơn."
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|"Lớp học" của ngôi trường này ở đâu?|trong tòa nhà|*trên màn hình máy tính|ngoài bãi biển
+?@R1|Buổi sáng giáo viên làm gì trước tiên?|lên lớp|*xem thư điện tử của học sinh|họp phụ huynh
+?@R1|Trường tổ chức gì vào mùa hè?|kỳ thi|*trại hè|triển lãm
+X read|Chọn từ thích hợp
+?|___中国历史，他写过很多书。|*关于|有关的|通过
+?|他___老师，而是学生。|是|*不是|为了
+?|___这次活动，我认识了很多朋友。|以及|*通过|不是
+?|书店里有词典、小说___各种杂志。|而是|关于|*以及
+E Bạn học qua mạng thế nào? Nêu lợi ích và điểm hạn chế (12 câu).|在这个网络时代，学习的方式越来越多了。我现在就通过网络学习汉语。每天晚上，我打开学习网站，先听录音，再做练习，不懂的地方就给老师发电子邮件。关于汉字的写法，网上有很多动画，点一下鼠标就能看，比书上清楚得多。网络学习的好处是方便，不管在家里还是在路上，都可以学。但是它也有不足。首先，学生之间交流的机会比较少，有时候会觉得孤独。其次，电脑里还有游戏和电影，很容易影响学习。所以我认为，重要的不是用什么工具，而是有没有决心。为提高自己的水平而努力的人，在哪儿都能学好。|Trong thời đại mạng này, cách học ngày càng nhiều. Hiện tôi đang học tiếng Hán qua mạng. Mỗi tối, tôi mở trang web học tập, nghe ghi âm trước rồi làm bài, chỗ không hiểu thì gửi thư điện tử cho thầy. Về cách viết chữ Hán, trên mạng có nhiều hình động, bấm chuột là xem được, rõ hơn trong sách nhiều. Lợi ích của học qua mạng là tiện, dù ở nhà hay trên đường đều học được. Nhưng nó cũng có hạn chế. Trước hết, cơ hội giao lưu giữa học viên khá ít, có lúc thấy cô đơn. Thứ hai, trong máy còn có trò chơi và phim, dễ ảnh hưởng việc học. Vì vậy tôi cho rằng điều quan trọng không phải dùng công cụ gì mà là có quyết tâm hay không. Người nỗ lực vì nâng cao trình độ của mình thì ở đâu cũng học tốt được.

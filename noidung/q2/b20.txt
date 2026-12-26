@@ -1,0 +1,87 @@
+# 20|祝你生日快乐|Chúc bạn sinh nhật vui vẻ
+s: Năm tháng ngày; câu vị ngữ danh từ; tuổi, con giáp
+g: Nói ngày tháng năm sinh theo thứ tự năm, tháng, ngày
+g: Hỏi tuổi đúng cách theo đối tượng
+g: Chúc mừng sinh nhật
+V
+年|d|năm (niên)
+月|d|tháng (nguyệt)
+今年|d|năm nay (kim niên)
+明年|d|năm sau (minh niên)
+去年|d|năm ngoái (khứ niên)
+后年|d|năm sau nữa (hậu niên)
+毕业|lh|tốt nghiệp (tất nghiệp)
+多大|c|bao nhiêu tuổi
+岁|l|tuổi (tuế)
+属|đ|cầm tinh (thuộc)
+狗|d|con chó (cẩu)
+生日|d|sinh nhật (sinh nhật)
+正好|p|vừa đúng, vừa hay (chính hảo)
+打算|dđ|dự định (đả toán)
+过|đ|đón, trải qua (quá)
+准备|đ|chuẩn bị (chuẩn bị)
+举行|đ|tổ chức (cử hành)
+晚会|d|dạ hội, tiệc tối (vãn hội)
+参加|đ|tham gia (tham gia)
+时间|d|thời gian (thời gian)
+点|l|giờ (điểm)
+就|p|chính là, ngay (tựu)
+一定|p|nhất định (nhất định)
+祝|đ|chúc (chúc)
+快乐|t|vui vẻ (khoái lạc)
+新年|d|năm mới (tân niên)
+健康|t|khỏe mạnh (kiện khang)
+礼物|d|quà tặng (lễ vật)
+有意思|t|thú vị
+出生|đ|sinh ra (xuất sinh)
+唱歌|lh|hát (xướng ca)
+蛋糕|d|bánh ga tô (đản cao)
+G Câu vị ngữ danh từ|Chủ ngữ + (danh từ thời gian, tuổi, giá, quê)
+> Ngày tháng, tuổi, giá tiền làm vị ngữ trực tiếp, thường không cần 是. Phủ định phải dùng 不是.
+今天十月二十号。|Hôm nay ngày 20 tháng 10.
+我今年二十岁。|Năm nay tôi 20 tuổi.
+明天不是星期天。|Ngày mai không phải chủ nhật.
+G Ngày tháng năm|年 → 月 → 号 / 日 → 星期
+> Thứ tự từ lớn đến nhỏ, <b>ngược tiếng Việt</b>. Năm đọc từng chữ số: 2008年 = 二零零八年. 号 dùng khi nói, 日 dùng khi viết.
+我的生日是八月十二号。|Sinh nhật tôi là ngày 12 tháng 8.
+他二零零六年出生。|Anh ấy sinh năm 2006.
+G Hỏi tuổi|你今年多大？ · 几岁？ · 多大年纪？
+> Trẻ nhỏ: 几岁. Người cùng lứa: 多大. Người lớn tuổi: 您多大年纪.
+你今年多大？|Năm nay bạn bao nhiêu tuổi?
+小朋友，你几岁了？|Bé ơi, cháu mấy tuổi rồi?
+G Lời chúc|祝 + người + lời chúc
+> 祝 đứng đầu câu.
+祝你生日快乐！|Chúc bạn sinh nhật vui vẻ!
+祝您身体健康！|Chúc ông mạnh khỏe!
+D Năm nào tốt nghiệp
+朋友|你哪一年大学毕业？|Bạn tốt nghiệp đại học năm nào?
+阿兰|明年。你呢？|Năm sau. Còn bạn?
+朋友|我后年毕业。你今年多大？|Năm sau nữa mình mới tốt nghiệp. Bạn năm nay bao nhiêu tuổi?
+阿兰|我二十岁，属狗。|Mình 20 tuổi, tuổi Tuất.
+D Tiệc sinh nhật
+小雨|阿兰，你的生日是几月几号？|A Lan, sinh nhật bạn ngày mấy tháng mấy?
+阿兰|十月十八号，正好是星期六。|Ngày 18 tháng 10, đúng vào thứ bảy.
+小雨|你打算怎么过？|Bạn định đón thế nào?
+阿兰|我准备举行一个生日晚会。你也来参加，好吗？|Mình định tổ chức tiệc sinh nhật. Bạn cũng đến dự nhé?
+小雨|几点开始？在哪儿？|Mấy giờ bắt đầu? Ở đâu?
+阿兰|晚上七点，就在我的房间。|Bảy giờ tối, ngay tại phòng mình.
+小雨|我一定去。祝你生日快乐！|Mình nhất định đến. Chúc bạn sinh nhật vui vẻ!
+阿兰|谢谢！|Cảm ơn bạn!
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|A Lan tuổi con gì?|*con chó|con ngựa|con gà
+?@D2|Sinh nhật A Lan là ngày nào?|10/8|*18/10|8/10
+?@D2|Tiệc bắt đầu lúc mấy giờ?|sáu giờ|*bảy giờ|tám giờ
+X listen|Nghe và chọn ngày đúng
+?三月二十一号|Ngày nào?|*21/3|12/3|3/12
+?二零一九年九月一号|Ngày nào?|*1/9/2019|9/1/2019|1/9/2009
+?十二月二十五号|Ngày nào?|15/12|*25/12|12/5
+X read|Chọn câu đúng
+?|ngày 2 tháng 9 năm 2025|二号九月二零二五年|*二零二五年九月二号|九月二号二零二五年
+?|Hỏi tuổi một em bé|您多大年纪？|*你几岁了？|你多少岁数？
+?|Hôm nay không phải thứ hai.|今天不星期一。|*今天不是星期一。|今天没星期一。
+X write|Viết ngày tháng bằng chữ Hán
+_5/1 → ___|一月五号;一月五日
+_30/4 → ___|四月三十号;四月三十日
+_2/9 → ___|九月二号;九月二日
+E Viết 5–6 câu về sinh nhật của bạn.|我的生日是五月十八号，今年的生日正好是星期天。我打算举行一个生日晚会，请朋友们来我家。晚上我们一起吃蛋糕、唱歌、聊天儿。朋友们说：祝你生日快乐！我很高兴。|Sinh nhật tôi là ngày 18 tháng 5, sinh nhật năm nay đúng vào chủ nhật. Tôi định tổ chức tiệc sinh nhật, mời bạn bè đến nhà. Buổi tối chúng tôi cùng ăn bánh, hát, trò chuyện. Các bạn nói: Chúc bạn sinh nhật vui vẻ! Tôi rất vui.
+C <p>Mười hai con giáp Trung Quốc gần giống Việt Nam nhưng có <b>thỏ (兔)</b> thay cho mèo, và 牛 chỉ chung trâu bò: 鼠牛虎兔龙蛇马羊猴鸡狗猪.</p>

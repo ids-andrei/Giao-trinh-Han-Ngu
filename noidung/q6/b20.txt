@@ -1,0 +1,78 @@
+# 20|什么最重要|Điều gì quan trọng nhất
+s: 何必 / 不必, 凭 / 靠, 然而, 从而, 假如, V + 不起
+g: Tranh luận về giá trị sống
+g: Dùng 何必, 凭, 然而, 从而, 假如
+V
+面试|đ|phỏng vấn (diện thí)
+朴素|t|giản dị (phác tố)
+首饰|d|đồ trang sức (thủ sức)
+贵族|d|quý tộc (quý tộc)
+接受|đ|chấp nhận, tiếp nhận (tiếp thụ)
+良好|t|tốt (lương hảo)
+何必|p|hà tất (hà tất)
+凭|g|dựa vào, căn cứ (bằng)
+知识|d|kiến thức (tri thức)
+才能|d|tài năng (tài năng)
+然而|n|thế nhưng (nhiên nhi)
+争论|đ|tranh luận (tranh luận)
+心理|d|tâm lý (tâm lý)
+实验|dđ|thí nghiệm (thực nghiệm)
+方案|d|phương án (phương án)
+指出|đ|chỉ ra (chỉ xuất)
+成熟|t|chín chắn, trưởng thành (thành thục)|chéng shú
+反对|đ|phản đối (phản đối)
+导师|d|thầy hướng dẫn (đạo sư)
+目的|d|mục đích (mục đích)|mù dì
+从而|n|từ đó, do đó (tòng nhi)
+权利|d|quyền lợi (quyền lợi)
+学费|d|học phí (học phí)
+批评|đ|phê bình (phê bình)
+违心|đ|trái lương tâm (vi tâm)
+假如|n|giả như (giả như)
+欺骗|đ|lừa dối (khi phiến)
+观点|d|quan điểm (quan điểm)
+良心|d|lương tâm (lương tâm)
+真理|d|chân lý (chân lý)
+宣布|đ|tuyên bố (tuyên bố)
+资格|d|tư cách (tư cách)
+坦白|t|thẳng thắn (thản bạch)
+证明|dđ|chứng minh (chứng minh)
+G 何必|何必 + động từ + 呢？
+> "Hà tất phải …", ý không cần. 不必 = không cần (trần thuật).
+路这么近，何必坐车呢？|Đường gần thế, hà tất phải đi xe?
+G 凭 và 靠|凭 + căn cứ, năng lực, giấy tờ · 靠 + chỗ dựa, người, sức
+> 凭票进场 (có vé mới vào); 靠父母生活 (sống nhờ bố mẹ).
+他是凭自己的才能得到这份工作的。|Anh ấy có được công việc này nhờ tài năng của mình.
+G 然而 và 从而|然而: "thế nhưng" (văn viết) · 从而: "từ đó mà" (kết quả, cùng chủ ngữ)
+> Cả hai nối vế câu trong văn viết.
+他失败了很多次，然而从来没有放弃。|Anh ấy thất bại nhiều lần, thế nhưng chưa bao giờ bỏ cuộc.
+学校改变了教学方法，从而提高了学生的水平。|Nhà trường đổi cách dạy, từ đó nâng cao trình độ học sinh.
+G 假如…就… và V + 不起|假如 + giả thiết，就… · 买不起, 付不起
+> V + 不起: không đủ tiền (hoặc tư cách) để làm.
+假如没有奖学金，我就付不起学费。|Giả như không có học bổng, tôi không trả nổi học phí.
+R Điều gì quan trọng nhất
+我家不富，假如没有奖学金，我根本付不起那所有名大学的学费。|Nhà tôi không giàu, giả như không có học bổng, tôi hoàn toàn không trả nổi học phí của trường đại học danh tiếng ấy.
+面试那天，我想借朋友的首饰和名牌衣服，好让自己看起来像个“贵族”。|Hôm phỏng vấn, tôi muốn mượn trang sức và quần áo hàng hiệu của bạn để trông cho giống "quý tộc".
+母亲说：“何必呢？你要凭自己的知识和才能，不是凭衣服。老老实实地做你自己，这最重要。”|Mẹ nói: "Hà tất phải thế? Con phải dựa vào kiến thức và tài năng của mình, không phải dựa vào quần áo. Cứ thật thà là chính mình, đó mới là quan trọng nhất."
+我穿着朴素的衣服去了，给老师们留下了良好的印象，得到了奖学金。|Tôi mặc quần áo giản dị đi, để lại ấn tượng tốt cho các thầy cô và được học bổng.
+到了大学，我选了心理学。有一次做实验，我发现导师的方案有问题。|Vào đại học, tôi chọn ngành tâm lý học. Có lần làm thí nghiệm, tôi phát hiện phương án của thầy hướng dẫn có vấn đề.
+同学们都劝我别说：“他是有名的教授，你反对他，还想不想毕业？”|Bạn bè đều khuyên tôi đừng nói: "Thầy là giáo sư nổi tiếng, cậu phản đối thầy thì còn muốn tốt nghiệp không?"
+我犹豫了很久。然而，欺骗别人容易，欺骗自己的良心却很难。|Tôi do dự rất lâu. Thế nhưng, lừa người khác thì dễ, lừa lương tâm mình lại rất khó.
+我终于坦白地指出了他的错误，我们争论了整整一个下午。|Cuối cùng tôi thẳng thắn chỉ ra sai lầm của thầy, chúng tôi tranh luận suốt một buổi chiều.
+我以为自己会失去奖学金的资格，不料在年底的大会上，导师当众宣布，今年的优秀奖给我。|Tôi tưởng mình sẽ mất tư cách nhận học bổng, không ngờ trong đại hội cuối năm, thầy tuyên bố trước mọi người trao giải xuất sắc năm nay cho tôi.
+他说：“实验证明，她的观点是正确的。她让我修正了错误，从而避免了更大的损失。|Thầy nói: "Thí nghiệm chứng minh quan điểm của em ấy là đúng. Em ấy giúp tôi sửa sai, từ đó tránh được tổn thất lớn hơn.
+做学问的人可以没有钱，但是不能不说真话。对我们来说，真理最重要。”|Người làm học vấn có thể không có tiền, nhưng không thể không nói thật. Đối với chúng ta, chân lý là quan trọng nhất."
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Mẹ khuyên con đi phỏng vấn thế nào?|mượn trang sức|*thật thà là chính mình|mua quần áo mới
+?@R1|Tác giả phát hiện điều gì?|bạn gian lận|*phương án của thầy có vấn đề|mất học bổng
+?@R1|Theo thầy hướng dẫn, điều gì quan trọng nhất?|tiền bạc|danh tiếng|*chân lý
+X read|Chọn từ thích hợp
+?|这点儿小事，___生气呢？|*何必|从而|假如
+?|他___什么这么说？有证明吗？|假如|*凭|从而
+?|大家都以为他会成功，___他失败了。|从而|何必|*然而
+?|他每天锻炼，___增强了体质。|*从而|然而|假如
+X write|Điền từ
+_这么贵的车，我买不___。(không đủ tiền)|起
+___如我是你，我就不会去。(giả như)|假
+_要实事求是，不能说违___的话。|心
+E Theo bạn điều gì quan trọng nhất trong cuộc sống? Nêu ý kiến và một ví dụ (12 câu).|什么最重要？有人说是钱，有人说是地位。我认为，诚实最重要。上大学的时候，我参加过一次很难的考试。有一位同学悄悄地把答案递给我，说：“何必那么老实呢？”我犹豫了一下，没有接受。结果我考得不太好，没有得到奖学金，然而我心里很轻松，因为我没有欺骗老师，也没有欺骗自己。后来，我去一家公司面试，经理问我最大的失败是什么，我坦白地讲了这次考试。他听了以后说：“凭你的诚实，我相信你能做好这份工作。”假如那天我接受了答案，也许我会得到奖学金，可是会失去更重要的东西。钱可以再赚，良心失去了，就很难找回来了。|Điều gì quan trọng nhất? Có người nói là tiền, có người nói là địa vị. Tôi cho rằng trung thực là quan trọng nhất. Hồi đại học, tôi dự một kỳ thi rất khó. Một bạn lén đưa đáp án cho tôi, nói: "Hà tất phải thật thà thế?" Tôi do dự một chút rồi không nhận. Kết quả tôi thi không tốt lắm, không được học bổng, thế nhưng lòng tôi rất nhẹ nhõm, vì tôi không lừa thầy, cũng không lừa mình. Về sau, tôi đi phỏng vấn ở một công ty, giám đốc hỏi thất bại lớn nhất của tôi là gì, tôi thẳng thắn kể về kỳ thi ấy. Ông nghe xong nói: "Dựa vào sự trung thực của bạn, tôi tin bạn làm tốt công việc này." Giả như hôm đó tôi nhận đáp án, có lẽ tôi được học bổng nhưng sẽ mất điều quan trọng hơn. Tiền có thể kiếm lại, lương tâm mất rồi thì rất khó tìm về.

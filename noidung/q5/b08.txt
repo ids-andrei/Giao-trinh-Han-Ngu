@@ -1,0 +1,71 @@
+# 8|恋爱故事|Chuyện tình yêu
+s: 任何, 尽量, 立刻, 仍然, 一连; kể chuyện tình cảm
+g: Kể một câu chuyện có mở đầu, diễn biến, kết thúc
+g: Dùng 任何…都…, 仍然, 一连
+V
+主动|t|chủ động (chủ động)
+聪明|t|thông minh (thông minh)
+大方|t|rộng rãi, tự nhiên (đại phương)|dà fang
+开朗|t|cởi mở (khai lãng)
+任何|đt|bất cứ (nhậm hà)
+秘密|d|bí mật (bí mật)
+滋味|d|mùi vị (tư vị)
+自然|t|tự nhiên (tự nhiên)
+尽量|p|cố gắng hết mức (tận lượng)|jǐn liàng
+无聊|t|buồn chán (vô liêu)
+敲|đ|gõ (xao)
+捧|đ|bưng, ôm bằng hai tay (phủng)
+束|l|bó (thúc)
+亲切|t|thân thiết (thân thiết)
+问候|đ|hỏi thăm (vấn hậu)
+微笑|đ|mỉm cười (vi tiếu)
+整个|t|toàn bộ (chỉnh cá)
+不知不觉|tn|lúc nào không hay|bù zhī bù jué
+电子信箱|d|hộp thư điện tử (điện tử tín tương)
+普通|t|bình thường (phổ thông)
+立刻|p|lập tức (lập khắc)
+一连|p|liên tiếp (nhất liên)
+翻来覆去|tn|trằn trọc|fān lái fù qù
+失恋|lh|thất tình (thất luyến)
+默默|p|lặng lẽ (mặc mặc)
+消息|d|tin tức (tiêu tức)
+公开|t|công khai (công khai)
+仍然|p|vẫn (nhưng nhiên)
+随和|t|dễ gần (tùy hòa)|suí he
+G 任何|任何 + danh từ + 都 / 也
+> "Bất cứ … nào cũng". Danh từ chỉ người phải thêm 人: 任何人.
+任何人都有自己的秘密。|Bất cứ ai cũng có bí mật riêng.
+G 尽量|尽量 + động từ
+> "Cố gắng hết mức có thể".
+明天我尽量早点儿来。|Ngày mai tôi cố đến sớm nhất có thể.
+G 仍然|Chủ ngữ + 仍然 + động từ / tính từ
+> "Vẫn như cũ". Khẩu ngữ dùng 还是, 还.
+已经十二点了，他仍然在学习。|Đã 12 giờ, anh ấy vẫn đang học.
+G 一连|一连 + động từ + (了) + số lượng
+> "Liên tiếp", bắt buộc có số lượng.
+他一连三天没来上课。|Anh ấy liên tiếp ba ngày không đến lớp.
+R Hộp thư của cô ấy
+李明是一个性格开朗的小伙子，跟任何人都谈得来。|Lý Minh là một chàng trai tính tình cởi mở, nói chuyện hợp với bất cứ ai.
+可是最近他有了一个秘密：他爱上了图书馆的一位姑娘。|Nhưng gần đây anh có một bí mật: anh đem lòng yêu một cô gái ở thư viện.
+那位姑娘聪明、大方，对每一个来借书的人都亲切地微笑。|Cô gái ấy thông minh, tự nhiên, với ai đến mượn sách cũng mỉm cười thân thiết.
+李明一连半个月天天去借书，却没有勇气主动跟她说话，晚上躺在床上翻来覆去睡不着{zháo}。|Suốt nửa tháng liền Lý Minh ngày nào cũng đến mượn sách, nhưng không có can đảm chủ động nói chuyện với cô, tối nằm trên giường trằn trọc không ngủ được.
+有一天，他在还{huán}的书里放了一张纸，上边写着自己的电子信箱。|Một hôm, anh để vào cuốn sách trả một tờ giấy, trên đó viết hộp thư điện tử của mình.
+不知不觉一个月过去了，他每天打开信箱，仍然没有任何消息。|Thấm thoắt một tháng trôi qua, ngày nào anh cũng mở hộp thư mà vẫn không có tin tức gì.
+李明想：“这大概就是失恋的滋味吧。”|Lý Minh nghĩ: "Có lẽ đây chính là mùi vị thất tình."
+一个普通的下午，有人敲门。他打开门一看，立刻愣住了。|Một buổi chiều bình thường, có người gõ cửa. Anh mở cửa nhìn, lập tức sững người.
+那位姑娘捧着一束花站在门口，微笑着说：“对不起，那本书今天才有人借走，我刚刚看到你的信。”|Cô gái ấy ôm một bó hoa đứng ở cửa, mỉm cười nói: "Xin lỗi, cuốn sách ấy hôm nay mới có người mượn, em vừa mới thấy thư của anh."
+后来，他们恋爱了，整个图书馆的人都知道了这个公开的秘密。|Về sau họ yêu nhau, cả thư viện đều biết bí mật công khai này.
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Cô gái làm việc ở đâu?|hiệu hoa|*thư viện|trường học
+?@R1|Lý Minh cho cô ấy biết hộp thư bằng cách nào?|gọi điện|nhờ bạn|*để tờ giấy trong sách trả
+?@R1|Vì sao cô gái trả lời muộn?|không thích anh|*hôm nay cô mới thấy tờ giấy|bị ốm
+X read|Chọn từ thích hợp
+?|___困难都不能让他停下来。|*任何|仍然|一连
+?|他___喝了三杯水。|任何|立刻是|*一连
+?|我们已经十年没见了，她___那么年轻。|尽量|*仍然|任何
+?|作业太多，我___今天写完。|*尽量|仍然|一连
+X write|Điền từ
+_听到这个好消息，他___给妈妈打了电话。(lập tức)|立刻;马上;立即
+_别客气，有___问题都可以问我。(bất cứ)|任何
+_跟他聊天儿，不知不___过了两个小时。|觉
+E Kể một câu chuyện tình yêu có thật hoặc tưởng tượng (10 câu).|我的爷爷和奶奶是在火车上认识的。那时候爷爷是一个普通的老师，性格很开朗，奶奶是医生，又聪明又大方。他们坐在一起，不知不觉聊了一路。下车的时候，爷爷主动把地址写给奶奶。回家以后，他一连写了五封信，都没有收到回信，默默地难过了很久。原来奶奶搬家了，根本没收到信。半年以后，他们竟然在医院里又见面了。爷爷立刻认出了奶奶。如今他们已经结婚五十年了，奶奶生日的时候，爷爷仍然会送她一束花。|Ông bà tôi quen nhau trên tàu hỏa. Hồi đó ông là một giáo viên bình thường, tính rất cởi mở, bà là bác sĩ, vừa thông minh vừa tự nhiên. Họ ngồi cạnh nhau, trò chuyện suốt đường lúc nào không hay. Lúc xuống tàu, ông chủ động viết địa chỉ cho bà. Về nhà, ông viết liền năm bức thư mà không nhận được hồi âm, lặng lẽ buồn rất lâu. Hóa ra bà chuyển nhà, không hề nhận được thư. Nửa năm sau, không ngờ họ gặp lại nhau trong bệnh viện. Ông lập tức nhận ra bà. Giờ họ đã cưới nhau năm mươi năm, sinh nhật bà, ông vẫn tặng bà một bó hoa.

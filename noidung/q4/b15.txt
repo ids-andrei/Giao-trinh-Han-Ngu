@@ -1,0 +1,79 @@
+# 15|京剧我看得懂，但是听不懂|Kinh kịch tôi xem hiểu nhưng nghe không hiểu
+s: Bổ ngữ khả năng (1): động từ + 得 / 不 + bổ ngữ; 得了 / 不了; 得下 / 不下
+g: Nói có làm được việc gì đến kết quả hay không
+g: Nói về Kinh kịch, vở diễn
+V
+演员|d|diễn viên (diễn viên)
+动作|d|động tác (động tác)
+精彩|t|đặc sắc, hay (tinh thái)
+脸谱|d|mặt nạ vẽ (tuồng) (liễm phổ)
+表现|dđ|thể hiện (biểu hiện)
+人物|d|nhân vật (nhân vật)
+社会|d|xã hội (xã hội)
+地位|d|địa vị (địa vị)
+性格|d|tính cách (tính cách)
+十分|p|rất, vô cùng (thập phân)
+有趣|t|thú vị (hữu thú)
+服装|d|trang phục (phục trang)
+影响|dđ|ảnh hưởng (ảnh hưởng)
+传统|td|truyền thống (truyền thống)
+艺术|d|nghệ thuật (nghệ thuật)
+了解|đ|hiểu rõ (liễu giải)|liǎo jiě
+约|đ|hẹn (ước)
+了|đ|xong, hết (liễu)|liǎo
+决定|dđ|quyết định (quyết định)
+担心|lh|lo lắng (đảm tâm)
+肯定|p|chắc chắn (khẳng định)
+估计|đ|đoán, ước tính (cổ kế)
+开演|đ|bắt đầu diễn (khai diễn)
+满|t|đầy, kín (mãn)
+说明书|d|tờ giới thiệu, hướng dẫn (thuyết minh thư)
+古代|d|cổ đại (cổ đại)
+神话|d|thần thoại (thần thoại)
+仙女|d|tiên nữ (tiên nữ)
+羡慕|đ|ngưỡng mộ, ghen tị (tiện mộ)
+内容|d|nội dung (nội dung)
+技术|d|kỹ thuật (kỹ thuật)
+道理|d|đạo lý, lý lẽ (đạo lý)
+继续|đ|tiếp tục (kế tục)
+G Bổ ngữ khả năng|Động từ + 得 / 不 + bổ ngữ kết quả / xu hướng
+> 听得懂: nghe hiểu được; 听不懂: nghe không hiểu được. Thực tế dạng <b>phủ định</b> dùng nhiều hơn. Câu hỏi: 听得懂听不懂？ / 听得懂吗？
+京剧我看得懂，但是听不懂。|Kinh kịch tôi xem hiểu nhưng nghe không hiểu.
+黑板上的字你看得见吗？|Chữ trên bảng bạn nhìn thấy không?
+这本书今天看不完。|Quyển sách này hôm nay đọc không xong.
+! Không dùng 能 phủ định thay cho dạng này: <s>我不能听懂</s> nên nói 我听不懂.
+G Động từ + 得了 / 不了|了 (liǎo): xong, hết; hoặc "có thể làm được"
+> 去不了: không đi được; 吃不了: ăn không hết.
+明天我有事，去不了。|Ngày mai tôi có việc, không đi được.
+这么多菜，我们吃不了。|Nhiều món thế này, chúng ta ăn không hết.
+G Động từ + 得下 / 不下|下: có đủ chỗ chứa
+> 坐得下: đủ chỗ ngồi; 放不下: không để vừa.
+这个教室坐得下五十个人。|Phòng học này ngồi được 50 người.
+D Hẹn đi xem Kinh kịch
+小雨|今天晚上有京剧演出，我们一起去看吧。|Tối nay có diễn Kinh kịch, chúng mình cùng đi xem nhé.
+大卫|几点开演？作业这么多，我估计六点以前做不完。|Mấy giờ diễn? Bài tập nhiều thế này, mình đoán trước 6 giờ làm không xong.
+小雨|七点一刻才开演，来得及。|7 giờ 15 mới diễn, kịp mà.
+大卫|好，那我去。安娜去得了去不了？|Được, thế mình đi. Anna đi được không?
+小雨|她去不了，已经约了别人。|Bạn ấy không đi được, đã hẹn người khác rồi.
+大卫|我担心听不懂。|Mình lo nghe không hiểu.
+小雨|没关系，有说明书，看了就知道内容。演员的动作很精彩，你肯定看得懂。|Không sao, có tờ giới thiệu, đọc là biết nội dung. Động tác của diễn viên rất đặc sắc, bạn chắc chắn xem hiểu.
+R Mặt nạ Kinh kịch
+昨天剧场里坐满了人，大卫第一次看了京剧。|Hôm qua nhà hát kín chỗ, David lần đầu xem Kinh kịch.
+演的是一个古代神话：天上的仙女羡慕人间的生活，偷偷来到人间。|Vở diễn là một thần thoại cổ: nàng tiên trên trời ngưỡng mộ cuộc sống nhân gian, lén xuống trần.
+大卫虽然听不懂唱的是什么，但是看得懂动作，觉得十分有趣。|Tuy David nghe không hiểu hát gì nhưng xem hiểu động tác, thấy vô cùng thú vị.
+他最喜欢的是演员的服装和脸谱。|Cậu thích nhất trang phục và mặt nạ vẽ của diễn viên.
+小雨告诉他，脸谱的颜色能表现人物的性格：红脸的是好人，白脸的多半是坏人。|Tiểu Vũ bảo cậu, màu mặt nạ thể hiện tính cách nhân vật: mặt đỏ là người tốt, mặt trắng phần nhiều là kẻ xấu.
+看完以后，大卫决定继续了解这种传统艺术。|Xem xong, David quyết định tiếp tục tìm hiểu loại hình nghệ thuật truyền thống này.
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Vì sao Anna không đi?|chưa làm xong bài|*đã hẹn người khác|không thích Kinh kịch
+?@D1|Mấy giờ vở diễn bắt đầu?|6 giờ|7 giờ|*7 giờ 15
+?@R1|Trong Kinh kịch, mặt đỏ thường là người thế nào?|*người tốt|kẻ xấu|tiên nữ
+X read|Chọn bổ ngữ khả năng đúng
+?|他说得太快，我听___。|*不懂|不完|得见
+?|菜太多了，我们两个人吃___。|不懂|*不了|不见
+?|这个包太小，放___这么多书。|*不下|不懂|得了
+?|你坐在后边，看___黑板上的字吗？|*得见|不完|得完
+X read|Chọn câu đúng
+?|Hôm nay tôi làm không xong.|我今天不做完。|*我今天做不完。|我今天做完不了得。
+?|Bạn nghe có hiểu không?|*你听得懂听不懂？|你听不听得懂不？|你得听懂吗？
+E Kể một lần xem biểu diễn (kịch, ca nhạc, chèo, cải lương), dùng bổ ngữ khả năng (7 câu).|上个月，我和朋友去看了一次越南传统艺术演出。那天人很多，剧场里都坐不下了，有的人只好站着看。开始的时候，我听不懂他们唱的是什么，后来看了说明书，才看得懂内容。演员的服装很漂亮，动作也非常精彩。时间太晚了，我们没看完就回家了，真遗憾。下次我一定早一点儿去。|Tháng trước, tôi và bạn đi xem một buổi diễn nghệ thuật truyền thống Việt Nam. Hôm đó rất đông, nhà hát không đủ chỗ ngồi, có người đành đứng xem. Lúc đầu tôi nghe không hiểu họ hát gì, sau đọc tờ giới thiệu mới hiểu nội dung. Trang phục diễn viên rất đẹp, động tác cũng rất đặc sắc. Muộn quá nên chúng tôi chưa xem hết đã về, thật tiếc. Lần sau nhất định tôi sẽ đi sớm hơn.

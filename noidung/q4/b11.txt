@@ -1,0 +1,76 @@
+# 11|前边开过来一辆空车|Phía trước có chiếc xe trống chạy tới
+s: Câu tồn hiện (xuất hiện, biến mất); 越来越…, 越…越…
+g: Tả người, vật xuất hiện hoặc biến mất
+g: Nói sự việc tăng dần theo thời gian
+V
+春节|d|Tết Nguyên đán (xuân tiết)
+做客|lh|đến chơi nhà, làm khách (tác khách)
+越来越|p|ngày càng
+越|p|càng (việt)
+空|t|trống, rỗng (không)|kōng
+四合院|d|tứ hợp viện (nhà cổ Bắc Kinh)
+院子|d|sân (viện tử)
+种|đ|trồng (chủng)|zhòng
+棵|l|cây (khỏa)
+枣|d|táo tàu (táo)
+结|đ|kết (quả), ra quả (kết)|jiē
+尝|đ|nếm (thường)
+盖|đ|xây; đậy (cái)
+住宅|d|nhà ở (trụ trạch)
+小区|d|khu dân cư (tiểu khu)
+建|đ|xây dựng (kiến)
+搬|đ|chuyển, dọn (ban)
+遗憾|t|đáng tiếc (di hám)
+舍不得|đ|không nỡ|shě bu de
+离开|đ|rời khỏi (ly khai)
+现代化|t|hiện đại hóa (hiện đại hóa)
+意见|d|ý kiến (ý kiến)
+建议|dđ|đề nghị, kiến nghị (kiến nghị)
+丰富|t|phong phú (phong phú)
+装饰|dđ|trang trí (trang sức)
+欢乐|t|vui tươi (hoan lạc)
+节日|d|ngày lễ (tiết nhật)
+联欢会|d|buổi liên hoan (liên hoan hội)
+G Câu tồn hiện|Nơi chốn / thời gian + động từ + (bổ ngữ xu hướng / 了) + số lượng + người / vật
+> Nói ở đâu <b>xuất hiện</b> hoặc <b>biến mất</b> người, vật nào. Danh từ sau động từ là thứ <b>chưa xác định</b> nên phải có số lượng từ. Không thêm 在 ở đầu.
+前边开过来一辆空车。|Phía trước có chiếc xe trống chạy tới.
+楼里搬走了两家人。|Trong tòa nhà có hai hộ dọn đi.
+昨天来了一位客人。|Hôm qua có một vị khách đến.
+G 越来越…|越来越 + tính từ / động từ tâm lý (+ 了)
+> "Ngày càng …". Không dùng 很, 非常 nữa.
+天气越来越冷了。|Trời ngày càng lạnh.
+G 越…越…|越 + A + 越 + B
+> "Càng … càng …".
+雨越下越大。|Mưa càng lúc càng to.
+G 舍不得|舍不得 + động từ / danh từ
+> "Không nỡ, tiếc". Khẳng định: 舍得.
+奶奶舍不得离开这个院子。|Bà không nỡ rời cái sân này.
+D Bắt taxi đi chơi Tết
+阿兰|都六点了，还没有车。我们说好六点半到关经理家的。|6 giờ rồi mà chưa có xe. Chúng mình hẹn 6 rưỡi đến nhà giám đốc Quan mà.
+阿明|别着急，你看，前边开过来一辆空车。|Đừng sốt ruột, bạn xem, phía trước có chiếc xe trống chạy tới kìa.
+阿兰|太好了！师傅，去和平小区。|Tốt quá! Bác tài, đến khu Hòa Bình ạ.
+阿明|春节快到了，街上越来越热闹了。|Sắp Tết rồi, phố xá ngày càng náo nhiệt.
+阿兰|你带的是什么礼物？|Bạn mang quà gì thế?
+阿明|家里寄来的越南咖啡。你提的是什么？|Cà phê Việt Nam nhà mình gửi sang. Bạn xách gì vậy?
+阿兰|水果。经理说随便来玩儿，什么都别带，可是第一次去做客，不带礼物不好意思。|Hoa quả. Giám đốc bảo cứ đến chơi tự nhiên, đừng mang gì, nhưng lần đầu đến nhà mà không mang quà thì ngại.
+R Tứ hợp viện
+我奶奶在一个四合院里住了四十多年。|Bà tôi sống trong một tứ hợp viện hơn bốn mươi năm.
+院子里种着两棵枣树，秋天结{jiē}的枣又大又甜，邻居们都来尝。|Trong sân trồng hai cây táo tàu, mùa thu quả vừa to vừa ngọt, hàng xóm đều sang nếm.
+最近几年，城市越来越现代化，周围盖起来很多高楼。|Mấy năm gần đây, thành phố ngày càng hiện đại, xung quanh mọc lên nhiều nhà cao tầng.
+去年，这里要建一个新的住宅小区，院子里搬走了三家人。|Năm ngoái, ở đây sắp xây khu dân cư mới, trong sân đã có ba nhà dọn đi.
+奶奶也要搬到楼房里去了，她高兴，可是也觉得有点儿遗憾。|Bà cũng sắp chuyển đến ở nhà tầng, bà vui nhưng cũng thấy hơi tiếc.
+她说：“新房子有暖气，生活方便，可是我舍不得离开这两棵枣树。”|Bà nói: "Nhà mới có sưởi, sinh hoạt tiện, nhưng bà không nỡ rời hai cây táo này."
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|Họ hẹn mấy giờ đến nơi?|6 giờ|*6 giờ rưỡi|7 giờ
+?@D1|A Minh mang quà gì?|hoa quả|*cà phê Việt Nam|rượu
+?@R1|Bà tiếc nhất điều gì?|cái giếng|*hai cây táo|đồ đạc cũ
+X read|Chọn câu đúng
+?|Phía trước có một người đi tới.|在前边走来那个人。|*前边走过来一个人。|一个人前边走过来了。
+?|Tiếng Hán của cô ấy ngày càng tốt.|她的汉语越来越很好。|*她的汉语越来越好。|她的汉语越好越来。
+?|Anh ấy càng nói càng nhanh.|*他越说越快。|他越快越说。|他说越来快。
+?|Lớp chúng tôi có một bạn mới đến.|我们班来了那个新同学。|*我们班来了一个新同学。|一个新同学我们班来。
+X write|Điền từ
+_东西___来越贵了。|越
+_我___得离开我的朋友们。(không nỡ)|舍不
+_楼上走___一位老人。(đi xuống)|下来
+E Viết về sự thay đổi của nơi bạn ở (7–8 câu, dùng 越来越, câu tồn hiện).|我家以前住在一个小院子里，院子里种着一棵大树，夏天很凉快。最近几年，这儿盖起来很多高楼，也建了一个大超市，生活越来越方便了。去年，院子里搬走了两家人，今年又搬来了一家新邻居。我们家也快要搬到新小区去了。新房子又大又干净，可是我还是舍不得离开这个院子。|Nhà tôi trước đây ở trong một sân nhỏ, trong sân có một cây to, mùa hè rất mát. Mấy năm gần đây, ở đây mọc lên nhiều nhà cao tầng, cũng xây một siêu thị lớn, cuộc sống ngày càng tiện. Năm ngoái có hai nhà dọn đi, năm nay lại có một nhà mới dọn đến. Nhà tôi cũng sắp chuyển đến khu mới. Nhà mới vừa rộng vừa sạch, nhưng tôi vẫn không nỡ rời cái sân này.

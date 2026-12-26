@@ -1,0 +1,70 @@
+# 21|理发|Cắt tóc
+s: 收拾 / 打扫 / 整理, 经营 / 营业, 免不了, 幸亏 / 多亏, 恍然大悟
+g: Đọc truyện hài đời thường
+g: Phân biệt các cặp từ gần nghĩa; dùng 免不了, 多亏
+V
+记者|d|phóng viên (ký giả)
+理发|lh|cắt tóc (lý phát)|lǐ fà
+开张|lh|khai trương (khai trương)
+明星|d|ngôi sao (nghệ sĩ) (minh tinh)
+不由自主|tn|không tự chủ được
+镜子|d|gương (kính tử)
+收拾|đ|thu dọn; trị (thu thập)|shōu shi
+轻柔|t|nhẹ nhàng (khinh nhu)
+剪刀|d|cái kéo (tiễn đao)
+剪|đ|cắt (tiễn)
+耳朵|d|tai (nhĩ đóa)
+滴|l|giọt; nhỏ giọt (trích)
+布|d|vải (bố)
+手帕|d|khăn tay (thủ phách)
+的确|p|đích xác (đích xác)|dí què
+免不了|đ|khó tránh khỏi|miǎn bu liǎo
+稿子|d|bản thảo (cảo tử)
+十全十美|tn|thập toàn thập mỹ
+总编|d|tổng biên tập (tổng biên)
+错别字|d|chữ sai (thác biệt tự)
+手艺|d|tay nghề (thủ nghệ)
+算账|lh|tính sổ (toán trướng)
+营业|đ|mở cửa kinh doanh (doanh nghiệp)
+赔偿|đ|bồi thường (bồi thường)
+损失|dđ|tổn thất (tổn thất)
+推荐|đ|giới thiệu, tiến cử (suy tiến)
+红火|t|phát đạt|hóng huo
+排队|lh|xếp hàng (bài đội)
+多亏|đ|may nhờ (đa khuy)
+恍然大悟|tn|bỗng vỡ lẽ
+G 收拾, 打扫, 整理|收拾: dọn cho gọn (phòng, hành lý) · 打扫: quét dọn vệ sinh · 整理: sắp xếp có hệ thống (tài liệu, ghi chép)
+> 收拾 còn nghĩa khẩu ngữ "trị, cho một trận".
+他把资料整理好了，又把桌子收拾干净。|Anh ấy sắp xếp xong tài liệu, lại dọn sạch bàn.
+G 免不了|免不了 + (会 / 要) + động từ
+> "Không tránh khỏi", giống 难免.
+刚开始工作，免不了会出错。|Mới bắt đầu làm việc không tránh khỏi sai sót.
+G 幸亏 và 多亏|幸亏: may mà (hoàn cảnh) · 多亏(了): nhờ có (người giúp, mang ý cảm ơn)
+> 多亏 có thể làm vị ngữ: 这次多亏了你.
+多亏了你的帮助，我才找到工作。|Nhờ có bạn giúp tôi mới tìm được việc.
+G 经营 và 营业|经营: quản lý, kinh doanh (có tân ngữ) · 营业: mở cửa phục vụ khách (không có tân ngữ)
+> 经营一家理发店; 商店九点开始营业.
+这家店早上九点开始营业。|Cửa hàng này 9 giờ sáng mở cửa.
+R Cắt tóc
+我是一名报社记者。一天，我路过一家刚开张的理发店，门口挂着很多明星的照片。|Tôi là phóng viên một tòa báo. Một hôm, tôi đi qua một tiệm cắt tóc mới khai trương, trước cửa treo nhiều ảnh ngôi sao.
+我摸了摸自己又长又乱的头发，不由自主地走了进去。|Tôi sờ mái tóc vừa dài vừa rối của mình, bất giác bước vào.
+店里没有别的客人，一个小伙子正在收拾东西，热情地请我坐到镜子前边。|Trong tiệm không có khách nào khác, một chàng trai đang thu dọn đồ, nhiệt tình mời tôi ngồi trước gương.
+他拿起剪刀，剪得很快。忽然，我惊叫了一声：“我的耳朵！”|Cậu cầm kéo lên, cắt rất nhanh. Bỗng tôi kêu lên: "Tai của tôi!"
+一滴血滴在白布上，他慌忙用手帕压住，连声说：“对不起，对不起，我手艺还不行，免不了会有失误。”|Một giọt máu rơi xuống tấm vải trắng, cậu vội lấy khăn tay ấn vào, luôn miệng nói: "Xin lỗi, xin lỗi, tay nghề em còn kém, không tránh khỏi sai sót."
+我很生气，可是想到自己写稿子，也常被总编找出错别字，谁能十全十美呢？就说：“算了，继续剪吧。”|Tôi rất giận, nhưng nghĩ mình viết bài cũng hay bị tổng biên tập tìm ra lỗi chính tả, ai mà thập toàn thập mỹ được? Bèn nói: "Thôi, cắt tiếp đi."
+不料，他又把我另一只耳朵剪破了。|Không ngờ cậu lại cắt xước nốt tai kia của tôi.
+我站起来要找他算账：“你们应该停业整顿，还要赔偿我的损失！”|Tôi đứng dậy định tính sổ: "Các anh phải ngừng kinh doanh mà chấn chỉnh, còn phải bồi thường cho tôi!"
+这时候老板来了，他不但没收我的钱，还给了我两百块“营养费”，再三道歉。|Lúc đó ông chủ đến, không những không lấy tiền mà còn đưa tôi hai trăm tệ "tiền bồi dưỡng", nhiều lần xin lỗi.
+过了一个月，我又路过那里，看见店里生意红火，门口排着长队。|Một tháng sau, tôi lại đi qua đó, thấy tiệm làm ăn phát đạt, trước cửa xếp hàng dài.
+老板一看见我，就拉住我的手说：“多亏了您啊！那个小伙子是我的对手派来的，您走了以后，我马上把他打发走了。”|Ông chủ vừa thấy tôi đã nắm tay nói: "Nhờ có anh đấy! Cậu kia là do đối thủ của tôi cài vào, anh đi rồi tôi lập tức cho nghỉ."
+我恍然大悟：怪不得他的剪刀专找我的耳朵！|Tôi bỗng vỡ lẽ: thảo nào kéo của cậu ta cứ nhằm tai tôi!
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Tác giả làm nghề gì?|thợ cắt tóc|*phóng viên|diễn viên
+?@R1|Vì sao tác giả lúc đầu bỏ qua cho cậu thợ?|cậu ta trả tiền|*nghĩ ai cũng có lúc sai|sợ cậu ta
+?@R1|Cậu thợ thật ra là ai?|em ông chủ|người học việc|*người do đối thủ cài vào
+X read|Chọn từ thích hợp
+?|他正在___笔记，准备考试。|打扫|*整理|营业
+?|银行星期天不___。|经营|*营业|收拾
+?|人在外地，___会想家。|多亏|恍然大悟|*免不了
+?|这次___了你，要不我就迟到了。|*多亏|免不了|的确
+E Kể một chuyện dở khóc dở cười khi đi cắt tóc, mua sắm hoặc ăn quán (12 câu).|去年春节以前，我想换一个新发型。朋友给我推荐了一家刚开张的理发店，说那儿的师傅手艺特别好。我拿着一张明星的照片走进店里，说：“请照这个样子剪。”师傅看了看照片，又看了看我，叹了一口气，就开始剪了。我太累了，不知不觉睡着{zháo}了。等我醒来，看着镜子里的自己，不由自主地叫了起来：我的头发短得像个男孩儿！师傅解释说：“照片上的明星就是短发啊。”我拿出照片一看，恍然大悟：原来我拿错了照片，那是我弟弟喜欢的足球明星！我又好气又好笑，只好付了钱。不过，回到公司以后，同事们都说这个发型很精神。多亏了那张照片，我才发现自己也适合短发。|Trước Tết năm ngoái, tôi muốn đổi kiểu tóc. Bạn giới thiệu cho tôi một tiệm mới khai trương, bảo tay nghề thợ ở đó đặc biệt giỏi. Tôi cầm một tấm ảnh ngôi sao vào tiệm, nói: "Cắt giúp tôi theo kiểu này." Bác thợ nhìn ảnh, lại nhìn tôi, thở dài rồi bắt đầu cắt. Tôi mệt quá, ngủ quên lúc nào không hay. Khi tỉnh dậy, nhìn mình trong gương, tôi bất giác kêu lên: tóc tôi ngắn như con trai! Bác thợ giải thích: "Ngôi sao trong ảnh tóc ngắn mà." Tôi lấy ảnh ra xem, bỗng vỡ lẽ: hóa ra tôi cầm nhầm ảnh, đó là ngôi sao bóng đá em trai tôi thích! Tôi vừa bực vừa buồn cười, đành trả tiền. Nhưng về công ty, đồng nghiệp đều bảo kiểu tóc này trông rất có sức sống. Nhờ tấm ảnh ấy tôi mới phát hiện mình cũng hợp tóc ngắn.

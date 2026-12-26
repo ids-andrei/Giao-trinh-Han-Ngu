@@ -1,0 +1,74 @@
+# 19|可以试试吗|Tôi mặc thử được không
+s: Mua quần áo; động từ lặp lại; 又…又…; 一点儿 và 有点儿
+g: Hỏi thử đồ, mặc cả, chọn màu và cỡ
+g: Lặp động từ để nói nhẹ nhàng
+g: Phân biệt 一点儿 và 有点儿
+V
+毛衣|d|áo len (mao y)
+好看|t|đẹp (hảo khán)
+羽绒服|d|áo lông vũ, áo phao (vũ nhung phục)
+便宜|t|rẻ (tiện nghi)
+长|t|dài (trường)
+短|t|ngắn (đoản)
+深|t|đậm, sâu (thâm)
+浅|t|nhạt, nông (thiển)
+一点儿|s|một chút
+试|đ|thử (thí)
+可以|nn|có thể, được phép (khả dĩ)
+当然|p|đương nhiên (đương nhiên)
+肥|t|rộng (quần áo) (phì)
+胖|t|béo (bàn)
+瘦|t|gầy; chật (sấu)
+合适|t|vừa, phù hợp (hợp thích)
+又|p|vừa…; lại (hựu)
+种|l|loại, kiểu (chủng)
+打折|lh|giảm giá (đả chiết)
+鞋|d|giày (hài)
+双|l|đôi (song)
+冬天|d|mùa đông (đông thiên)
+听说|đ|nghe nói (thính thuyết)
+G Động từ lặp lại|AA · A一A · ABAB
+> Diễn tả hành động ngắn, làm thử, giọng nhẹ. Hai âm tiết lặp theo ABAB: 休息休息. Không dùng cho hành động đang diễn ra.
+我可以试试吗？|Tôi thử được không?
+你看看这件怎么样。|Bạn xem thử cái này thế nào.
+晚上咱们复习复习课文吧。|Tối nay chúng ta ôn lại bài khóa nhé.
+G 又…又…|又 + tính từ/động từ + 又 + tính từ/động từ
+> Hai tính chất cùng tồn tại: "vừa … vừa …". Hai vế cùng tốt hoặc cùng xấu.
+这双鞋又便宜又好看。|Đôi giày này vừa rẻ vừa đẹp.
+那件大衣又长又贵。|Cái áo khoác kia vừa dài vừa đắt.
+G 一点儿 và 有点儿|Tính từ + 一点儿 · 有点儿 + tính từ
+> 有点儿 + tính từ: "hơi …", ý chê. Tính từ + 一点儿: "… hơn một chút", dùng khi so sánh hoặc yêu cầu.
+这件有点儿长，有没有短一点儿的？|Cái này hơi dài, có cái nào ngắn hơn một chút không?
+便宜一点儿吧。|Rẻ hơn một chút đi.
+D Mua áo len|Trong cửa hàng quần áo.
+阿兰|我看看毛衣。|Tôi xem áo len một chút.
+营业员|您看这件怎么样？又好看又便宜。|Chị xem cái này thế nào? Vừa đẹp vừa rẻ.
+阿兰|这件有点儿长。有没有短一点儿的？|Cái này hơi dài. Có cái nào ngắn hơn không?
+营业员|您要深颜色的还是要浅颜色的？|Chị muốn màu đậm hay màu nhạt?
+阿兰|浅一点儿的。我可以试试吗？|Nhạt một chút. Tôi thử được không?
+营业员|当然可以。|Đương nhiên là được.
+阿兰|这件太肥了，有没有瘦一点儿的？|Cái này rộng quá, có cái nào chật hơn chút không?
+营业员|您再试试这件。|Chị thử lại cái này xem.
+阿兰|这件不大不小，很合适，颜色也很好看。|Cái này không to không nhỏ, rất vừa, màu cũng đẹp.
+D Mặc cả
+阿明|这种羽绒服怎么卖？|Loại áo phao này bán thế nào?
+卖衣服的|一件五百八。|580 một cái.
+阿明|太贵了，便宜一点儿吧。|Đắt quá, rẻ một chút đi.
+卖衣服的|冬天的衣服现在打八折，四百六，怎么样？|Đồ mùa đông bây giờ giảm 20%, tính 460, thế nào?
+阿明|四百行不行？|400 được không?
+卖衣服的|行，给你吧。|Được, bán cho bạn.
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|Cái áo len đầu tiên thế nào?|*hơi dài|hơi ngắn|quá đắt
+?@D1|A Lan muốn màu gì?|màu đậm|*màu nhạt|màu đen
+?@D2|Cuối cùng A Minh mua giá bao nhiêu?|580|460|*400
+X read|Chọn 一点儿 hay 有点儿
+?|这件毛衣___贵。|一点儿|*有点儿
+?|便宜___吧。|*一点儿|有点儿
+?|我今天___累。|一点儿|*有点儿
+?|有没有大___的？|*一点儿|有点儿
+X read|Chọn đáp án đúng
+?|打八折 nghĩa là|giảm 80%|*giảm 20%, trả 80% giá|tăng 8%
+?|Cô ấy vừa cao vừa gầy.|她高又瘦又。|*她又高又瘦。|她又高和又瘦。
+?|Để tôi nghỉ một lát.|*我休息休息。|我休休息息。|我休息一休息。
+E Viết hội thoại mua quần áo (hỏi giá, thử, chê, mặc cả).|A：这件毛衣可以试试吗？B：当然可以。A：有点儿瘦，有没有肥一点儿的？B：您试试这件。A：这件很合适。多少钱？B：两百四。A：太贵了，两百吧。B：行。|A: Cái áo len này thử được không? B: Đương nhiên được. A: Hơi chật, có cái nào rộng hơn chút không? B: Chị thử cái này xem. A: Cái này rất vừa. Bao nhiêu tiền? B: 240. A: Đắt quá, 200 nhé. B: Được.
+C <p>Giảm giá trong tiếng Trung tính theo phần <b>còn phải trả</b>: 打九折 là giảm 10%, 打七五折 là giảm 25%.</p>

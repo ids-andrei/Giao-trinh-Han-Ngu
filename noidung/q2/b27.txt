@@ -1,0 +1,75 @@
+# 27|玛丽哭了|Mary khóc rồi
+s: Hoàn thành hành động: động từ + 了; 因为…所以…
+g: Dùng 了 sau động từ với tân ngữ có số lượng
+g: Kể bệnh, hỏi nguyên nhân kết quả
+g: An ủi với 别…了
+V
+肚子|d|bụng (đỗ tử)
+厉害|t|dữ dội, giỏi (lợi hại)
+病人|d|bệnh nhân (bệnh nhân)
+开药|lh|kê đơn thuốc (khai dược)
+片|l|viên, lát (phiến)
+鱼|d|cá (ngư)
+化验|đ|xét nghiệm (hóa nghiệm)
+检查|đ|kiểm tra (kiểm tra)
+结果|d|kết quả (kết quả)
+肠炎|d|viêm ruột (tràng viêm)
+消化|đ|tiêu hóa (tiêu hóa)
+打针|lh|tiêm (đả châm)
+后|d|sau (hậu)
+哭|đ|khóc (khốc)
+寂寞|t|cô đơn (tịch mịch)
+所以|n|cho nên (sở dĩ)
+别|p|đừng (biệt)
+难过|t|buồn (nan quá)
+礼堂|d|hội trường (lễ đường)
+跳舞|lh|nhảy, khiêu vũ (khiêu vũ)
+嗓子|d|cổ họng (tảng tử)
+出汗|lh|ra mồ hôi (xuất hãn)
+G Động từ + 了|Động từ + 了 + số lượng / định ngữ + tân ngữ
+> Nhấn mạnh hành động hoàn thành. Tân ngữ thường có số lượng hoặc định ngữ. Nếu tân ngữ đơn giản, câu cần thêm vế sau hoặc 了 cuối câu. Phủ định: 没 + động từ, bỏ 了.
+我吃了两片药。|Tôi đã uống hai viên thuốc.
+大夫给我开了一些药。|Bác sĩ đã kê cho tôi ít thuốc.
+我没吃早饭。|Tôi chưa ăn sáng.
+! Không dùng 了 với thói quen: <s>我常常去了公园</s>. Đúng: 我常常去公园。
+G 因为…所以…|因为 + nguyên nhân，所以 + kết quả
+> Hai liên từ thường dùng cả đôi, hoặc bỏ một.
+因为他病了，所以没来上课。|Vì anh ấy ốm nên không đi học.
+G 别…了|别 + động từ / tính từ + 了
+> Khuyên dừng việc đang xảy ra.
+别哭了！|Đừng khóc nữa!
+别难过了，我们都在这儿。|Đừng buồn nữa, chúng tôi đều ở đây.
+G 怎么了？|Chủ ngữ + 怎么了？
+> Hỏi có chuyện gì xảy ra với ai.
+你怎么了？哪儿不舒服？|Bạn làm sao thế? Khó chịu ở đâu?
+D Đi khám bệnh
+大夫|你怎么了？|Cháu làm sao?
+阿明|我肚子疼得很厉害。|Cháu đau bụng dữ dội.
+大夫|昨天你吃了什么东西？|Hôm qua cháu ăn gì?
+阿明|我吃了一些鱼，喝了一瓶啤酒。|Cháu ăn một ít cá, uống một chai bia.
+大夫|吃药了没有？|Uống thuốc chưa?
+阿明|吃了两片，但是没有用。|Uống hai viên rồi, nhưng không có tác dụng.
+大夫|你先去化验一下儿吧。|Cháu đi xét nghiệm trước đi.
+阿明|大夫，结果出来了，是不是肠炎？|Bác sĩ, có kết quả rồi, có phải viêm ruột không ạ?
+大夫|不是肠炎，只是消化不好。我给你开点儿药，吃了药就好了。|Không phải viêm ruột, chỉ là tiêu hóa không tốt. Bác kê cho ít thuốc, uống thuốc là khỏi.
+D Đừng buồn nữa
+小雨|安娜，你怎么哭了？病了吗？|Anna, sao bạn khóc? Bị ốm à?
+安娜|没有，我想家了。因为感到寂寞，所以心里很难过。|Không, mình nhớ nhà. Vì thấy cô đơn nên trong lòng rất buồn.
+小雨|别难过了。今天晚上礼堂有舞会，我们一起去跳舞吧。|Đừng buồn nữa. Tối nay hội trường có dạ vũ, chúng mình cùng đi nhảy nhé.
+安娜|好吧，几点去？|Được thôi, mấy giờ đi?
+小雨|七点我来找你。|7 giờ mình đến tìm bạn.
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|A Minh bị làm sao?|đau đầu|*đau bụng|đau họng
+?@D1|Kết quả là gì?|viêm ruột|*tiêu hóa không tốt|cảm cúm
+?@D2|Vì sao Anna khóc?|bị ốm|thi trượt|*nhớ nhà, cô đơn
+X read|Chọn câu đúng
+?|Tôi đã mua ba quyển sách.|我买三本书了的。|*我买了三本书。|我了买三本书。
+?|Tôi chưa uống thuốc.|我没吃了药。|*我没吃药。|我不吃了药。
+?|Đừng nói nữa!|*别说了！|不说别了！|别了说！
+?|Trước đây tôi hay đi công viên.|以前我常常去了公园。|*以前我常常去公园。|以前我去了常常公园。
+X write|Điền từ thích hợp
+_我喝___两杯咖啡。|了
+_昨天我___看电视，在家学习了。|没;没有
+___下雨，所以他们不去爬山了。|因为
+_他病了，___没来上课。|所以
+E Kể một lần bạn bị ốm (5–6 câu).|昨天我病了，头疼，嗓子也疼，还有点儿发烧。所以我没去上课，去医院看病了。大夫给我检查了身体，说我感冒了，给我开了一些药。我吃了药，睡了一个下午。今天好多了。|Hôm qua tôi bị ốm, đau đầu, họng cũng đau, còn hơi sốt. Vì vậy tôi không đi học mà đi bệnh viện khám. Bác sĩ khám cho tôi, nói tôi bị cảm, kê cho tôi ít thuốc. Tôi uống thuốc, ngủ cả buổi chiều. Hôm nay đỡ nhiều rồi.

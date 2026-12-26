@@ -1,0 +1,78 @@
+# 4|快上来吧，要开车了|Nhanh lên, xe sắp chạy rồi
+s: Bổ ngữ xu hướng đơn: động từ + 来 / 去
+g: Chọn 来 hay 去 theo vị trí người nói
+g: Đặt tân ngữ chỉ nơi chốn đúng chỗ
+V
+照相机|d|máy ảnh (chiếu tương cơ)
+照相|lh|chụp ảnh (chiếu tương)
+展览|dđ|triển lãm (triển lãm)
+展览馆|d|nhà triển lãm (triển lãm quán)
+送|đ|tiễn, đưa; tặng (tống)
+开会|lh|họp (khai hội)
+教学|d|giảng dạy (giáo học)|jiào xué
+研讨会|d|hội thảo (nghiên thảo hội)
+经过|đ|đi qua (kinh qua)
+向|g|hướng về, tới (hướng)
+问好|đ|hỏi thăm, gửi lời chào (vấn hảo)
+捎|đ|mang giúp (sao)
+过来|đ|qua đây (quá lai)
+上来|đ|lên đây (thượng lai)
+门口|d|cửa ra vào (môn khẩu)
+辛苦|t|vất vả (tân khổ)
+麻烦|td|phiền phức; làm phiền (ma phiền)
+趟|l|chuyến (thảng)
+爱人|d|vợ hoặc chồng (ái nhân)
+办事|lh|làm việc, giải quyết việc (biện sự)
+马上|p|ngay lập tức (mã thượng)
+慢|t|chậm (mạn)
+座位|d|chỗ ngồi (tọa vị)
+注意|đ|chú ý (chú ý)
+出土|đ|khai quật được (xuất thổ)
+文物|d|hiện vật, di vật (văn vật)
+大约|p|khoảng (đại ước)
+要求|dđ|yêu cầu (yêu cầu)
+声|d|tiếng (thanh)
+清楚|t|rõ ràng (thanh sở)
+师傅|d|bác (thợ, tài xế) (sư phụ)
+大使馆|d|đại sứ quán (đại sứ quán)
+G Bổ ngữ xu hướng đơn|Động từ + 来 / 去
+> 来: hướng <b>về phía</b> người nói; 去: <b>rời xa</b> người nói. Hay đi với 上, 下, 进, 出, 回, 过, 起, 带, 拿, 送…
+外边很冷，快进来吧。|Bên ngoài lạnh lắm, mau vào đi.
+他不在家，出去了。|Anh ấy không có nhà, ra ngoài rồi.
+G Vị trí của tân ngữ|Tân ngữ nơi chốn: 回 + 宿舍 + 去 · Tân ngữ vật: 带来 / 带 + 一本书
+> Tân ngữ chỉ <b>nơi chốn</b> phải đứng giữa động từ và 来/去. Tân ngữ chỉ <b>vật</b> đứng giữa hoặc sau đều được.
+老师进教室来了。|Thầy đã vào lớp.
+我给你带来一本书。|Tôi mang cho bạn một quyển sách.
+! Sai: <s>他回去宿舍了</s>. Đúng: 他回宿舍去了。
+G 向 + người + 问好|向 / 给 / 对
+> 向 chỉ hướng hoặc đối tượng của hành động.
+请代我向你爱人问好。|Cho tôi gửi lời hỏi thăm vợ anh.
+D Đi xem triển lãm|Trước cổng trường.
+大卫|小雨，快上来吧，要开车了！|Tiểu Vũ, lên nhanh đi, xe sắp chạy rồi!
+小雨|等一下儿，阿兰还没下来呢。她回宿舍去拿照相机了。|Đợi một chút, A Lan chưa xuống. Bạn ấy về ký túc xá lấy máy ảnh rồi.
+大卫|你看，她过来了。阿兰，快一点儿！|Bạn xem, bạn ấy qua đây rồi. A Lan, nhanh lên!
+阿兰|对不起，来晚了。师傅，可以开车了。|Xin lỗi, mình đến muộn. Bác tài, chạy được rồi ạ.
+林老师|大家注意，展览馆里有很多出土文物，不能照相。十二点请大家在门口上车。|Mọi người chú ý, trong nhà triển lãm có nhiều hiện vật khai quật, không được chụp ảnh. 12 giờ mời mọi người lên xe ở cổng.
+阿兰|老师，我没听清楚，几点？|Thưa cô, em nghe chưa rõ, mấy giờ ạ?
+林老师|十二点，别迟到。|12 giờ, đừng đến muộn.
+R Mang giúp đồ
+关老师要去上海参加一个教学研讨会，后天出发。|Cô Quan sắp đi Thượng Hải dự một hội thảo giảng dạy, ngày kia xuất phát.
+张老师听说以后，来到她的办公室，请她给自己的妹妹捎一点儿东西去。|Thầy Trương nghe nói xong, đến văn phòng cô, nhờ cô mang giúp ít đồ cho em gái mình.
+张老师说：“真麻烦你了，这么远还让你带去。”|Thầy Trương nói: "Phiền cô quá, xa thế này còn nhờ cô mang đi."
+关老师说：“不麻烦，开会的地方离你妹妹家不远，我办完事就送去。”|Cô Quan nói: "Không phiền đâu, chỗ họp không xa nhà em gái thầy, tôi xong việc sẽ mang đến."
+一个星期以后，关老师回来了，也带来了妹妹送给张老师的礼物。|Một tuần sau, cô Quan trở về, cũng mang về món quà em gái tặng thầy Trương.
+张老师说：“辛苦你了，谢谢！”|Thầy Trương nói: "Cô vất vả rồi, cảm ơn cô!"
+X listen|Nghe hội thoại và bài đọc, chọn đáp án
+?@D1|A Lan về ký túc xá lấy gì?|vé|*máy ảnh|áo khoác
+?@D1|Trong nhà triển lãm không được làm gì?|nói chuyện|*chụp ảnh|ăn uống
+?@R1|Cô Quan đi Thượng Hải để làm gì?|du lịch|thăm em gái|*dự hội thảo
+X read|Chọn 来 hay 去
+?|(Người nói ở trong phòng) 外边冷，快进___吧。|*来|去
+?|(Người nói ở trên tầng) 他在下边，还没上___。|*来|去
+?|(Người nói ở nhà) 妈妈不在，她出___了。|来|*去
+?|你明天来的时候，带___一本词典。|*来|去
+X read|Chọn câu đúng
+?|Anh ấy về nhà rồi (người nói ở nơi khác).|他回去家了。|*他回家去了。|他去回家来了。
+?|Thầy vào lớp rồi (người nói ở trong lớp).|*老师进教室来了。|老师进来教室了。|老师来进教室了。
+?|Gửi lời hỏi thăm bố mẹ bạn.|问好向你爸爸妈妈。|*向你爸爸妈妈问好。|向问好你爸爸妈妈。
+E Kể một chuyến đi tham quan cùng lớp (6 câu, dùng 上来, 下去, 进去, 回来…).|上个星期六，我们班去参观展览馆。早上八点，大家在学校门口上车，阿兰来晚了，老师说：“快上来吧！”到了以后，我们买了票就进去了。里边有很多文物，不能照相。中午我们出来吃饭，下午三点就回学校来了。|Thứ bảy tuần trước, lớp chúng tôi đi tham quan nhà triển lãm. 8 giờ sáng mọi người lên xe ở cổng trường, A Lan đến muộn, cô giáo nói: "Mau lên đây!" Đến nơi, chúng tôi mua vé rồi vào. Bên trong có nhiều hiện vật, không được chụp ảnh. Buổi trưa chúng tôi ra ăn cơm, 3 giờ chiều đã về trường.

@@ -1,0 +1,67 @@
+# 11|我们都是留学生|Chúng tôi đều là lưu học sinh
+s: Giới thiệu người khác; phó từ 也 và 都; câu hỏi 吗
+p: 86–97
+g: Giới thiệu người với 这位是…
+g: Đặt 也, 都 đúng chỗ
+g: Phân biệt 不都 và 都不
+V
+秘书|d|thư ký (bí thư)
+先|p|trước tiên (tiên)
+介绍|đ|giới thiệu (giới thiệu)
+一下儿|c|một chút, một lát
+位|l|vị (lượng từ chỉ người, lịch sự)
+教授|d|giáo sư (giáo thụ)
+校长|d|hiệu trưởng (hiệu trưởng)
+欢迎|đ|hoan nghênh, chào mừng
+留学生|d|lưu học sinh, du học sinh
+也|p|cũng (dã)
+我们|đt|chúng tôi, chúng ta
+你们|đt|các bạn
+他们|đt|họ
+都|p|đều (đô)
+俩|s|hai người, cả hai
+学生|d|học sinh, sinh viên (học sinh)
+没什么|c|không có gì, không sao
+大夫|d|bác sĩ (đại phu)
+护士|d|y tá (hộ sĩ)
+经理|d|giám đốc (kinh lý)
+律师|d|luật sư (luật sư)
+记者|d|phóng viên (ký giả)
+G Phó từ 也 và 都|Chủ ngữ + 也 / 都 + động từ / tính từ
+> Cả hai đứng <b>sau chủ ngữ, trước động từ</b>. Khi dùng cùng nhau: 也 trước 都. Không nói 都我们 hay 也他.
+她也是留学生。|Cô ấy cũng là lưu học sinh.
+我们都学习汉语。|Chúng tôi đều học tiếng Hán.
+他们也都是越南人。|Họ cũng đều là người Việt Nam.
+G 不都 và 都不|不都 = không phải tất cả · 都不 = tất cả đều không
+> Vị trí của 不 làm đổi nghĩa.
+他们不都是学生。|Họ không phải đều là học sinh cả.
+他们都不是学生。|Họ đều không phải là học sinh.
+G Động từ + 一下儿|介绍 / 问 / 等 + 一下儿
+> Làm giọng nhẹ nhàng: "một chút, một lát".
+我先介绍一下儿。|Trước hết tôi xin giới thiệu.
+请等一下儿。|Xin đợi một chút.
+D Giới thiệu khách|Thư ký giới thiệu giáo sư với hiệu trưởng.
+秘书|我先介绍一下儿，这位是林教授，这位是马校长。|Tôi xin giới thiệu trước, vị này là giáo sư Lâm, vị này là hiệu trưởng Mã.
+马校长|欢迎您，林教授！|Chào mừng ông, giáo sư Lâm!
+林教授|谢谢！|Cảm ơn!
+D Bạn cũng là lưu học sinh à
+小雨|你是留学生吗？|Bạn là lưu học sinh à?
+阿兰|是，我是越南留学生。|Vâng, mình là lưu học sinh Việt Nam.
+小雨|他们俩也都是越南人吗？|Hai bạn ấy cũng đều là người Việt Nam à?
+阿兰|不都是。他是越南人，她是韩国人。|Không phải cả hai. Bạn nam là người Việt Nam, bạn nữ là người Hàn Quốc.
+小雨|你们都学习汉语吗？|Các bạn đều học tiếng Hán à?
+阿兰|对，我们都学习汉语。|Đúng, chúng mình đều học tiếng Hán.
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|Người họ Lâm là ai?|hiệu trưởng|*giáo sư|thư ký
+?@D2|A Lan là người nước nào?|Hàn Quốc|*Việt Nam|Trung Quốc
+?@D2|Hai người bạn của A Lan|đều là người Việt|đều là người Hàn|*một người Việt, một người Hàn
+X read|Chọn vị trí đúng
+?|Họ cũng đều là sinh viên.|他们都也是学生。|*他们也都是学生。|也他们都是学生。
+?|Chúng tôi đều rất bận.|都我们很忙。|*我们都很忙。|我们很忙都。
+?|Tất cả họ đều không phải bác sĩ.|他们不都是大夫。|*他们都不是大夫。|都不他们是大夫。
+?|Không phải ai trong số họ cũng là bác sĩ.|*他们不都是大夫。|他们都不是大夫。|不他们都是大夫。
+X write|Dùng 都 gộp hai câu thành một
+_麦克是留学生，玛丽也是留学生。→ 他们___。|都是留学生
+_爸爸是大夫，妈妈也是大夫。→ 他们___。|都是大夫
+_我学习汉语，他也学习汉语。→ 我们___。|都学习汉语
+E Giới thiệu hai người bạn của bạn: tên, nước, nghề hoặc đang học gì (dùng 也, 都).|我先介绍一下儿。这位是大卫，他是美国人。这位是阿兰，她是越南人。他们都是留学生，也都学习汉语。我们都是好朋友。|Mình xin giới thiệu. Đây là David, bạn ấy là người Mỹ. Đây là A Lan, bạn ấy là người Việt Nam. Họ đều là lưu học sinh, cũng đều học tiếng Hán. Chúng mình đều là bạn tốt.

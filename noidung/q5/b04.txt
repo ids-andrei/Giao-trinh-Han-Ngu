@@ -1,0 +1,76 @@
+# 4|理想|Lý tưởng
+s: 一点儿也不 / 没, 不过, 简直, 当然, V着V着, 从
+g: Nói về ước mơ, lý tưởng
+g: Nhấn mạnh phủ định với 一点儿也不
+V
+理想|d|lý tưởng (lý tưởng)
+地图|d|bản đồ (địa đồ)
+专业|d|chuyên ngành (chuyên nghiệp)
+当时|d|lúc đó (đương thời)
+赞成|đ|tán thành (tán thành)
+著名|t|nổi tiếng (trứ danh)
+旅途|d|trên đường đi (lữ đồ)
+对面|d|đối diện (đối diện)
+好像|p|hình như (hảo tượng)
+心事|d|tâm sự (tâm sự)
+交谈|đ|trò chuyện (giao đàm)
+简直|p|quả thực, đúng là (giản trực)
+意义|d|ý nghĩa (ý nghĩa)
+彩虹|d|cầu vồng (thái hồng)
+酸甜苦辣|tn|chua ngọt đắng cay
+段|l|đoạn (đoạn)
+梦|d|giấc mơ (mộng)
+梦见|đ|mơ thấy (mộng kiến)
+亲人|d|người thân (thân nhân)
+失败|đ|thất bại (thất bại)
+失去|đ|mất đi (thất khứ)
+信心|d|lòng tin (tín tâm)
+选择|dđ|lựa chọn (tuyển trạch)
+道路|d|con đường (đạo lộ)
+人生|d|đời người (nhân sinh)
+退缩|đ|lùi bước (thoái súc)
+取得|đ|đạt được (thủ đắc)
+梦想|d|mơ ước (mộng tưởng)
+可笑|t|buồn cười (khả tiếu)
+坚强|t|kiên cường (kiên cường)
+付出|đ|bỏ ra (phó xuất)
+艰苦|t|gian khổ (gian khổ)
+G 一点儿 + 也 / 都 + 不 / 没|Nhấn mạnh phủ định hoàn toàn
+> "Không … chút nào".
+这次考试一点儿也不难。|Kỳ thi này không khó chút nào.
+他说的话我一点儿都没听懂。|Lời anh ấy nói tôi chẳng hiểu chút nào.
+G 简直|简直 + (是 / 像 / 不…)
+> Nhấn mạnh gần như hoàn toàn như thế, hơi khoa trương.
+这儿的风景简直像画儿一样。|Phong cảnh ở đây đúng là như tranh.
+G V着V着|Động từ + 着 + động từ + 着 + 就 / 忽然…
+> Đang làm việc này thì việc khác xảy ra lúc nào không hay.
+他看着看着就睡着{zháo}了。|Anh ấy đang xem thì ngủ thiếp đi.
+G 不过|不过 + vế câu / số lượng
+> ① liên từ "nhưng, có điều"; ② phó từ "chỉ … thôi": 他不过二十岁.
+我去过那儿，不过那是很多年以前的事了。|Tôi từng đến đó, nhưng là chuyện nhiều năm trước rồi.
+R Lý tưởng
+去年暑假，我一个人坐火车去西安旅行。|Nghỉ hè năm ngoái, tôi một mình đi tàu hỏa đến Tây An du lịch.
+旅途中，我认识了坐在对面的一位姑娘，她好像有什么心事，一直看着窗外。|Trên đường, tôi quen một cô gái ngồi đối diện, cô ấy hình như có tâm sự, cứ nhìn ra ngoài cửa sổ.
+我们慢慢地交谈起来。她告诉我，她的理想是当一名演员。|Chúng tôi dần bắt chuyện. Cô ấy kể lý tưởng của mình là làm diễn viên.
+高中毕业的时候，父母一点儿也不赞成她的选择，亲人们也觉得她的梦想很可笑。|Lúc tốt nghiệp cấp ba, bố mẹ không tán thành chút nào lựa chọn của cô, người thân cũng thấy mơ ước ấy buồn cười.
+她连续考了两年著名的电影学院，都失败了，简直失去了信心。|Cô thi hai năm liền vào học viện điện ảnh nổi tiếng đều trượt, gần như mất hết lòng tin.
+“不过，我没有退缩，”她说，“我一边打工一边准备，生活很艰苦，酸甜苦辣什么都尝过。|"Nhưng tôi không lùi bước," cô nói, "tôi vừa làm thuê vừa ôn thi, cuộc sống rất gian khổ, chua ngọt đắng cay gì cũng nếm qua.
+今年我终于考上了，现在就是去学校报到。”|Năm nay cuối cùng tôi đỗ, bây giờ là đang đến trường nhập học."
+说着说着，她笑了，眼睛里却有眼泪。|Nói rồi nói, cô mỉm cười mà trong mắt lại có nước mắt.
+有一句歌词说：“不经历风雨，怎么见彩虹？”|Có một câu hát: "Không trải qua mưa gió, sao thấy được cầu vồng?"
+人生的道路很长，付出了努力，才能取得成功。|Đường đời rất dài, bỏ ra nỗ lực mới giành được thành công.
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Cô gái muốn làm nghề gì?|ca sĩ|*diễn viên|giáo viên
+?@R1|Cô ấy trượt mấy lần?|một|*hai|ba
+?@R1|Bố mẹ cô lúc đầu thế nào?|rất ủng hộ|*không tán thành|không biết
+?@R1|"Cầu vồng" trong bài ví với điều gì?|*thành công|khó khăn|gia đình
+X read|Chọn từ thích hợp
+?|我累得___走不动了。|当然|*简直|好像是
+?|孩子哭___哭着就睡着{zháo}了。|了|*着|过
+?|这个菜一点儿___不辣。|很|*也|才
+?|这件衣服很好看，___太贵了。|*不过|简直|因此
+X write|Dùng 一点儿也 / 都 viết câu nhấn mạnh
+_我不累。→ 我一点儿___累。|也不;都不
+_他没吃。→ 他一点儿___吃。|也没;都没
+_这个故事没有意思。→ 这个故事___也没有。|一点儿意思
+E Viết về lý tưởng của bạn (10 câu, dùng 理想, 一点儿也不, 不过, 简直, 取得).|我的理想是当一名汉语翻译。小时候，我看了一部中国电影，简直爱上了那种好听的语言。当时父母不太赞成，他们希望我学经济专业。不过，我跟他们谈了很多次，他们终于同意了我的选择。刚开始学汉语的时候，我一点儿也不习惯写汉字，写着写着就想睡觉。有一次考试失败了，我差不多失去了信心。老师鼓励我说：“只要不退缩，就一定能取得成功。”现在我每天坚持学习三个小时，进步很快。我相信，付出努力，梦想就会实现。|Lý tưởng của tôi là làm phiên dịch tiếng Hán. Hồi nhỏ, tôi xem một bộ phim Trung Quốc, đúng là yêu luôn thứ ngôn ngữ êm tai ấy. Lúc đó bố mẹ không tán thành lắm, họ muốn tôi học kinh tế. Nhưng tôi nói chuyện với họ nhiều lần, cuối cùng họ đồng ý. Lúc mới học, tôi chẳng quen viết chữ Hán chút nào, viết mãi rồi buồn ngủ. Có lần thi trượt, tôi gần như mất lòng tin. Thầy động viên: "Chỉ cần không lùi bước thì nhất định thành công." Bây giờ mỗi ngày tôi kiên trì học ba tiếng, tiến bộ rất nhanh. Tôi tin rằng bỏ công sức thì ước mơ sẽ thành hiện thực.

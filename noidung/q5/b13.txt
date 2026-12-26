@@ -1,0 +1,76 @@
+# 13|百姓话题|Chuyện của người dân
+s: 总之, 总得, 哪怕…也…, 好在, 反而, 为难
+g: Hiểu lời kể đời thường của nhiều người
+g: Dùng 总之 để tóm lại, 反而 để nêu điều ngược lại
+V
+百姓|d|dân thường (bách tính)
+开办|đ|mở, lập ra (khai biện)
+专栏|d|chuyên mục (chuyên lan)
+讲述|đ|kể lại (giảng thuật)
+反映|đ|phản ánh (phản ánh)
+投稿|lh|gửi bài (đầu cảo)
+性别|d|giới tính (tính biệt)
+职业|d|nghề nghiệp (chức nghiệp)
+老大|d|con cả (lão đại)
+种地|lh|làm ruộng (chủng địa)|zhòng dì
+高中|d|cấp ba (cao trung)
+照顾|đ|chăm sóc (chiếu cố)
+总之|n|tóm lại (tổng chi)
+一辈子|d|cả đời (nhất bối tử)
+总得|p|thế nào cũng phải (tổng đắc)|zǒng děi
+自立|đ|tự lập (tự lập)
+编辑|dđ|biên tập (biên tập)
+单亲|d|bố hoặc mẹ đơn thân (đơn thân)
+为难|t|khó xử (vi nan)|wéi nán
+哪怕|n|dù cho (na phạ)
+家教|d|gia sư (gia giáo)
+初中|d|cấp hai (sơ trung)
+好在|p|may mà (hảo tại)
+听话|t|ngoan, vâng lời (thính thoại)
+懂事|t|hiểu chuyện (đổng sự)
+去世|đ|qua đời (khứ thế)
+反而|p|ngược lại (phản nhi)
+伤心|t|đau lòng (thương tâm)
+成就|d|thành tựu (thành tựu)
+同事|d|đồng nghiệp (đồng sự)
+G 总之|…，总之，+ kết luận
+> "Tóm lại".
+他会唱歌、画画儿，还会做饭，总之，什么都会。|Anh ấy biết hát, vẽ, còn biết nấu ăn, tóm lại cái gì cũng biết.
+G 总得|Chủ ngữ + 总得(děi) + động từ
+> "Thế nào cũng phải".
+再忙，饭总得吃吧。|Bận mấy thì cơm cũng phải ăn chứ.
+G 哪怕…也…|哪怕 + giả thiết，也 / 都 …
+> "Dù cho … cũng …", khẩu ngữ, giống 即使…也….
+哪怕再累，她也要给孩子做饭。|Dù mệt đến đâu, cô ấy cũng nấu cơm cho con.
+G 反而|…，(chủ ngữ) + 反而 + …
+> "Ngược lại", kết quả trái với lẽ thường.
+吃了药，他的病反而更厉害了。|Uống thuốc rồi, bệnh anh ấy ngược lại càng nặng hơn.
+R Lời kể của người con cả
+编者的话：我们报纸最近开办了《百姓话题》专栏，不管您的性别、年龄和职业，都欢迎投稿。|Lời tòa soạn: Báo chúng tôi mới mở chuyên mục "Chuyện của người dân", bất kể giới tính, tuổi tác, nghề nghiệp, đều hoan nghênh gửi bài.
+我是一个农民，在家里是老大，下边还有两个弟弟和一个妹妹。|Tôi là nông dân, con cả trong nhà, dưới còn hai em trai và một em gái.
+父亲去世得早，母亲身体又不好，我高中没上完就回家种地了。|Bố mất sớm, mẹ sức khỏe lại kém, tôi học dở cấp ba đã về nhà làm ruộng.
+那时候我想，哪怕自己苦一辈子，也要让弟弟妹妹上大学。|Hồi đó tôi nghĩ, dù mình khổ cả đời cũng phải cho các em học đại học.
+好在他们都很懂事，学习也努力，现在都有了自己的工作。|May mà các em đều hiểu chuyện, học hành cũng chăm, giờ ai cũng có việc làm.
+他们要接我去城里住，我反而觉得为难：地里的活儿总得有人干啊！|Các em muốn đón tôi lên thành phố ở, tôi lại thấy khó xử: việc đồng áng thế nào cũng phải có người làm chứ!
+总之，我没有什么大成就，但是我一点儿也不后悔。|Tóm lại, tôi chẳng có thành tựu gì lớn, nhưng tôi không hối hận chút nào.
+R Lời kể của một người mẹ
+我是一个单亲妈妈，在一家公司当编辑，儿子刚上初中。|Tôi là mẹ đơn thân, làm biên tập ở một công ty, con trai vừa lên cấp hai.
+有一段时间，我天天加班，没有时间照顾他，就给他请了一个家教。|Có một thời gian ngày nào tôi cũng tăng ca, không có thời gian chăm con, bèn mời gia sư cho cháu.
+不料他的成绩反而下降了，老师说他上课睡觉，也不听话。|Không ngờ thành tích của cháu ngược lại sút đi, cô giáo nói cháu ngủ trong lớp, cũng không vâng lời.
+我伤心极了，哭着问他为什么。|Tôi đau lòng lắm, vừa khóc vừa hỏi vì sao.
+他低着头说：“妈妈，我不需要家教，我只想跟你一起吃晚饭。”|Cháu cúi đầu nói: "Mẹ ơi, con không cần gia sư, con chỉ muốn ăn tối cùng mẹ."
+从那天起，哪怕工作再忙，我也每天回家跟他一起吃饭。|Từ hôm đó, dù công việc bận đến đâu, ngày nào tôi cũng về ăn cơm cùng con.
+X listen|Nghe bài đọc, chọn đáp án
+?@R1|Vì sao người con cả bỏ học cấp ba?|học kém|*bố mất, mẹ yếu, phải về làm ruộng|đi làm ở thành phố
+?@R1|Vì sao anh thấy khó xử khi các em đón lên thành phố?|không thích các em|*việc đồng áng phải có người làm|sợ tốn tiền
+?@R2|Cậu bé thật sự cần gì?|gia sư giỏi hơn|điện thoại mới|*ăn tối cùng mẹ
+X read|Chọn từ thích hợp
+?|___只剩一天，我们也要坚持。|*哪怕|总之|好在
+?|路上出了一点儿事故，___没有人受伤。|反而|*好在|哪怕
+?|我批评了他，他不但没生气，___感谢我。|*反而|总之|总得
+?|住房、交通、工作，___，大城市的生活不容易。|好在|反而|*总之
+X write|Điền từ
+_孩子大了，总___学会自立。|得
+_哪怕下大雨，他___会来的。|也;都
+_雨不但没停，___越下越大。(ngược lại)|反而
+E Kể câu chuyện của một người bình thường mà bạn khâm phục (10–12 câu).|我最佩服的人是我的姑姑。她是一个普通的护士，丈夫去世得早，她一个人抚养两个孩子。白天她在医院上班，晚上回家还要做饭、洗衣服，哪怕再累，她也从来不抱怨。那时候家里很穷，有人劝她让孩子早点儿工作，她却说：“再苦，书总得读完。”好在两个孩子都很懂事，常常帮她做家务。如今，老大当了老师，老二上了大学。大家都说她该休息了，她反而更忙了，周末还去照顾没有孩子的老人。总之，她没有什么伟大的成就，可是在我心里，她是最了不起的人。|Người tôi khâm phục nhất là cô tôi. Cô là một y tá bình thường, chồng mất sớm, một mình nuôi hai con. Ban ngày cô làm ở bệnh viện, tối về còn nấu cơm, giặt giũ, dù mệt đến đâu cũng không bao giờ than phiền. Hồi đó nhà rất nghèo, có người khuyên cô cho con đi làm sớm, cô lại nói: "Khổ mấy thì cũng phải học cho xong." May mà hai đứa con đều hiểu chuyện, hay giúp cô việc nhà. Nay đứa lớn làm giáo viên, đứa thứ hai vào đại học. Ai cũng bảo cô nên nghỉ ngơi, cô ngược lại càng bận hơn, cuối tuần còn đi chăm người già không con cái. Tóm lại, cô chẳng có thành tựu gì vĩ đại, nhưng trong lòng tôi cô là người đáng nể nhất.

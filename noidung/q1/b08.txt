@@ -1,0 +1,84 @@
+# 8|苹果一斤多少钱|Một cân táo bao nhiêu tiền
+s: Mua hoa quả, hỏi giá, trả giá; 两, 吧, đơn vị tiền
+p: 63–69
+g: Hỏi giá và nói giá tiền
+g: Phân biệt 二 và 两
+g: Trả giá với 太…了 và 吧
+V
+买|đ|mua (mãi)
+水果|d|hoa quả (thủy quả)
+苹果|d|quả táo (bình quả)
+斤|l|cân ta Trung Quốc (0,5 kg) (cân)
+公斤|l|ki-lô-gam (công cân)
+贵|t|đắt (quý)
+了|tr|(trợ từ ngữ khí)
+吧|tr|nhé, đi (đề nghị, thương lượng)
+多少|đt|bao nhiêu (đa thiểu)
+多|t|nhiều (đa)
+少|t|ít (thiểu)
+块|l|đồng (khẩu ngữ) (khối)
+元|l|đồng, tệ (nguyên)
+毛|l|hào (mao)
+分|l|xu (phân)
+还|p|còn, vẫn (hoàn)
+别的|đt|cái khác (biệt đích)
+橘子|d|quả quýt (quất tử)
+怎么|đt|thế nào, làm sao
+卖|đ|bán (mại)
+两|s|hai (lưỡng)
+一共|p|tổng cộng (nhất cộng)
+给|đ|cho, đưa (cấp)
+找|đ|trả lại tiền thừa; tìm (trảo)
+G Hỏi giá|…一斤多少钱？ · …怎么卖？
+> Đáp: số + 块 + số + (毛). Nói gọn: 两块五 = 2,5 đồng. Viết trang trọng dùng 元, 角. Chú ý 1 斤 = 0,5 kg.
+苹果一斤多少钱？|Táo bao nhiêu tiền một cân?
+橘子怎么卖？|Quýt bán thế nào?
+一斤三块五。|3 đồng rưỡi một cân.
+G 二 và 两|两 + lượng từ · 二 trong số đếm
+> Trước lượng từ dùng <b>两</b>: 两个, 两斤, 两块. Khi đếm, đọc số và trong 十二, 二十 dùng <b>二</b>.
+我要两斤橘子。|Tôi lấy hai cân quýt.
+一共二十二块。|Tổng cộng 22 đồng.
+G 太…了|太 + tính từ + 了
+> Biểu thị mức độ cao, thường kèm cảm thán hoặc phàn nàn.
+太贵了！|Đắt quá!
+太多了！|Nhiều quá!
+G Trợ từ 吧|Câu + 吧
+> Làm lời đề nghị, thương lượng nhẹ nhàng hơn.
+两块五吧。|Hai đồng rưỡi nhé.
+你给我二十块吧。|Bạn đưa tôi 20 đồng thôi.
+D Mua hoa quả|Ở chợ hoa quả gần trường.
+卖水果的|你买什么？|Bạn mua gì?
+阿兰|我买苹果。一斤多少钱？|Tôi mua táo. Bao nhiêu tiền một cân?
+卖水果的|四块。|4 đồng.
+阿兰|太贵了，三块五吧。|Đắt quá, 3 đồng rưỡi nhé.
+卖水果的|好，你要几斤？|Được, bạn lấy mấy cân?
+阿兰|两斤。橘子怎么卖？|Hai cân. Quýt bán thế nào?
+卖水果的|两块一斤。|2 đồng một cân.
+D Tính tiền
+阿兰|我要三斤橘子。|Tôi lấy ba cân quýt.
+卖水果的|还要别的吗？|Còn lấy gì khác không?
+阿兰|不要了。一共多少钱？|Không ạ. Tổng cộng bao nhiêu tiền?
+卖水果的|一共十三块。|Tổng cộng 13 đồng.
+阿兰|给你二十。|Gửi bác 20 đồng.
+卖水果的|找你七块。|Trả lại bạn 7 đồng.
+X listen|Nghe hội thoại, chọn đáp án
+?@D1|Giá táo sau khi mặc cả là bao nhiêu một cân?|4 đồng|*3,5 đồng|2 đồng
+?@D1|A Lan mua mấy cân táo?|một|*hai|ba
+?@D2|Tổng cộng bao nhiêu tiền?|7 đồng|*13 đồng|20 đồng
+?@D2|Người bán trả lại bao nhiêu?|3 đồng|*7 đồng|13 đồng
+X listen|Nghe và chọn số tiền đúng
+?两块五|Số tiền|25|*2,5|5,2
+?十二块|Số tiền|20|2,1|*12
+?二十六块八|Số tiền|*26,8|28,6|62,8
+X read|Chọn 二 hay 两
+?|我要___斤苹果。|二|*两
+?|一共___十块。|*二|两
+?|今天星期___。|*二|两
+?|___个馒头|二|*两
+X write|Điền chữ Hán
+_苹果一斤___钱？|多少|bao nhiêu
+_太___了！|贵|đắt
+_一共八块，给你十块，___我两块。|找|trả lại
+_还要___的吗？|别|khác
+E Viết đoạn hội thoại ngắn đi mua hoa quả (hỏi giá, mặc cả, trả tiền).|A：苹果怎么卖？B：五块一斤。A：太贵了，四块吧。B：好，你要几斤？A：要两斤，给你八块。|A: Táo bán thế nào? B: 5 đồng một cân. A: Đắt quá, 4 đồng nhé. B: Được, bạn lấy mấy cân? A: Lấy hai cân, gửi bác 8 đồng.
+C <p>Ở Trung Quốc, 斤 = nửa ký. Mua "một cân" như ở Việt Nam thì phải nói 一公斤 hoặc 两斤.</p>
